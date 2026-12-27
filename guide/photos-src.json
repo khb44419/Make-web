@@ -2,28 +2,39 @@
  "final": {
   "dotonbori": "Osaka Dotonbori Ebisu Bridge.jpg",
   "hozenji": "Osaka - Osaka194.jpg",
+  "shinsaibashi": "Shinsaibashi Shopping Arcade, Shinsaibashi (43289504785).jpg",
   "kuromon": "黒門市場 2024(1).jpg",
   "yasaka": "Namba-yasaka-jinja shishibutai.jpg",
+  "cruise": "Dotonbori river cruise.JPG",
   "amemura": "American-Village -01-.jpg",
   "denden": "DendenTown-20080309-01.jpg",
+  "donki": "Ebisu Tower Ferris wheel and Don Quijote Dōtonbori store in Osaka, Japan.jpg",
   "skyb": "Worm's-eye view of the Umeda Sky Building at night 20250830.jpg",
   "ggo": "Umekita Park South Park, Rohto Heart Square Umekita, and Grand Green Osaka South Building.jpg",
   "hep": "HEP-FIVE in 201409 001.JPG",
+  "nintendo": "Nintendo TOKYO (52505483607).jpg",
+  "pokecenter": "Osaka Pokémon Center.jpg",
+  "nakazaki": "Chikaramochi Nakazaki.jpg",
   "konjaku": "Museum of Housing and Living (Osaka Kita-ku) hdsr S5 19.jpg",
   "tenjinbashi": "Ôsaka - Tenjin-bashi-suji Shôten-gai.jpg",
   "nakanoshima": "Osaka City Central Public Hall ao.jpg",
   "nakka": "NAKKA.jpg",
+  "kitahama": "Osaka Exchange.jpg",
+  "castle": "Osaka Castle Nishinomaru Garden April 2005.JPG",
   "shinsekai": "Shinsekai and Tsutenkaku at night 2019-04-12.jpg",
   "harukas": "Abeno Harukas viewed from the Nakanoshima Festival Tower in 201510 001.JPG",
   "shitennoji": "Shitenno-ji, Rokuji-do.jpg",
   "spaworld": "SpaWorld.jpg",
   "kaiyukan": "Kaiyukan Manta and Whale shark.JPG",
   "tempozan": "Osaka Seven-Seas-Mariner02n3200.jpg",
+  "solaniwa": "ORC200.jpg",
   "usj": "Super Nintendo World in Universal Studios Japan (53851790346).jpg",
+  "sumiyoshi": "Sumiyoshi-taisha, Sorihashi.jpg",
   "botanical": "Nemophila field at Nagai Botanical Garden.jpg",
   "cupnoodle": "240810 Cupnoodles Museum Osaka Ikeda Ikeda Osaka pref Japan01s3.jpg",
   "katsuoji": "Daruma Dolls at Katsuō-ji in 2024 Osaka Japan by Don Ramey Logan.jpg",
   "rinku": "Rinku premium outlets02s3200.jpg",
+  "inari": "Torii path with lantern at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg",
   "kiyomizu": "Kiyomizu-dera, Kyoto, November 2016 -02.jpg",
   "sannenzaka": "Pedestrian road with pavements and paper umbrellas, Higashiyama-ku, Kyoto, Japan, early morning.jpg",
   "gion": "Hanamikoji-dori.jpg",
@@ -34,10 +45,13 @@
   "kinkaku": "Kinkaku-ji 2015.JPG",
   "ginkaku": "Ginkakuji Kyoto03-r.jpg",
   "nijo": "20100717 Kyoto Nijo Castle Garden 2714.jpg",
+  "teamlab": "Photos at teamlab planets tokyo.jpg",
   "byodoin": "Byodoin Phoenix Hall Uji 2009.jpg",
   "nmuseum": "Nintendo Museum Entrance.jpg",
   "narapark": "Nara Japan 1.jpg",
   "todaiji": "Daibutsu-den in Todaiji Nara01bs3200.jpg",
+  "kasuga": "Nara Kasuga-taisha Lanterns & Deer 06.jpg",
+  "naramachi": "Naramachii02n4592.jpg",
   "kitano": "Kobe City Thomas House.jpg",
   "harbor": "Kobe Port Tower and Maritime Museum, November 2016.jpg",
   "porttower": "Kobe port tower and Nihonmaru replica.jpg",
@@ -57,254 +71,102 @@
   "f-kiji": "Okonomiyaki 001.jpg",
   "f-hanadako": "Homemade takoyaki 4.jpg",
   "f-timeout": "Time Out Market Osaka 2025.jpg",
+  "f-kitahamacafe": "Kitahama Retro.jpg",
+  "f-joterrace": "Cafe&pancakes gram Osaka Castle Park castle town store.jpg",
   "f-daruma": "KushikatsuDaruma01.jpg",
   "f-yaekatsu": "Kushikatsu - Shinsekai (28289215848).jpg",
   "f-naniwa": "Naniwa-Kuishinbo-Yokocho - panoramio.jpg",
   "f-kinopio": "Lunch at Kinopio's Cafe.jpg",
   "f-butterbeer": "Wizarding World of Harry Potter - Hog's Head pub beverages (5014156760).jpg",
+  "f-takomuseum": "Takoyaki in Osaka.jpg",
   "f-okutan": "Yudōfu 001.jpg",
   "f-nishikifood": "Dashimaki tamago and teapot by yajico in Ebisu, Tokyo.jpg",
   "f-arabica": "% Arabica Kyoto Arashiyama.jpg",
   "f-inarizushi": "Inari zushi in 201902 001.jpg",
+  "f-nakamura": "JP 日本 Japan 京都 Kyoto 宇治城 Uji-shi Uji Myouraku shop Nakamura Tokichi Honten Tea House cafe 綠茶甜品 Matcha cream June 2026 N13P 24.jpg",
   "f-nakatanido": "Yomogi-dango 001.jpg",
   "f-shizuka": "Azumino Kamameshi.jpg",
+  "f-roshoki": "Butaman @ LaFesta 2013.JPG",
+  "f-steakland": "Kobe steak preparation, in kobe, 02.jpg",
   "f-freundlieb": "Kobe Union Church09s5s3200.jpg",
   "f-nishimura": "Nishimura Coffee at Kitanozaka, Kobe - Dec 23, 2011.jpg",
   "f-tansan": "Mitsumori Tansan Senbei.jpg"
  },
  "candidates": {
-  "shinsaibashi": {
+  "expo70": {
    "file": [
-    "Shinsaibashi Shopping Arcade, Shinsaibashi (44195528141).jpg",
-    "Shinsaibashi Shopping Arcade, Shinsaibashi (43477565784).jpg",
-    "Shinsaibashi Shopping Arcade, Shinsaibashi (43289504785).jpg",
-    "2018 Shinsaibashi Shopping Arcade, Shinsaibashi (43477561214).jpg",
-    "Shinsaibashi-suji 201408.JPG"
-   ],
-   "cat": [
-    "Shinsaibashisuji Shopping Street"
-   ]
-  },
-  "cruise": {
-   "file": [
-    "Dotonbori river cruise.JPG",
-    "Dotonbori at night 2020-01-27 7.jpg",
-    "2021-12-11 Dōtonbori at Night.jpg",
-    "Doutombori at Night in 201408.JPG"
-   ],
-   "q": [
-    "Dotonbori cruise boat"
+    "Outside view of the Tower of the Sun in Osaka, Japan.jpg",
+    "131116 Expo Commemoration Park Suita Osaka pref Japan07o.jpg",
+    "131116 Expo Commemoration Park Suita Osaka pref Japan36o.jpg",
+    "Banpaku Kouen 2008.jpg",
+    "Expo '70 Commemorative Park 20201109 03.jpg"
    ]
   },
   "pokedx": {
    "file": [
-    "Pokemon Cafe (Shinsaibashi).jpg",
-    "Pokémon Center (Shinsaibashi) - plush dolls.jpg",
-    "Pokémon Center (Shinsaibashi) legendary birds.jpg"
-   ],
-   "cat": [
-    "Pokémon Center Osaka (Shinsaibashi)"
-   ]
-  },
-  "pokecenter": {
-   "file": [
-    "Osaka Pokémon Center.jpg"
-   ],
-   "cat": [
-    "Pokémon Center Osaka"
-   ]
-  },
-  "donki": {
-   "file": [
-    "ドンキホーテ 道頓堀.jpg",
-    "Don Quijote Dōtombori shop.jpg",
-    "Don Quijote Dotombori store.JPG"
-   ],
-   "cat": [
-    "Ebisu Tower"
-   ]
-  },
-  "nintendo": {
-   "cat": [
-    "Nintendo OSAKA"
+    "DAIMARU Shinsaibashi Store Main Building.jpg",
+    "DAIMARU Shinsaibashi.JPG",
+    "TOYS SPOT PALO DAIMARU Shinsaibashi store.jpg"
    ],
    "q": [
-    "Nintendo OSAKA store"
-   ]
-  },
-  "nakazaki": {
-   "file": [
-    "Nakazakicho - panoramio.jpg",
-    "Nakazaki-West on Miyakojima-dori.jpg",
-    "Nakazakicyo sta 01.jpg",
-    "Chikaramochi Nakazaki.jpg"
-   ],
-   "q": [
-    "Nakazakicho"
-   ]
-  },
-  "kitahama": {
-   "cat": [
-    "Kitahama, Osaka"
-   ]
-  },
-  "castle": {
-   "file": [
-    "Osaka Castle Plum Grove - Jan 18, 2026.jpg"
-   ],
-   "cat": [
-    "Plum Grove (Osaka Castle)"
-   ]
-  },
-  "solaniwa": {
-   "file": [
-    "Osaka Bay Tower (1).jpg",
-    "Osaka Bay Tower.jpg"
-   ],
-   "cat": [
-    "ORC200"
-   ]
-  },
-  "sumiyoshi": {
-   "file": [
-    "Sumiyoshi-taisha, Sorihashi.jpg"
-   ],
-   "cat": [
-    "Sorihashi of Sumiyoshi Taisha"
-   ]
-  },
-  "expo70": {
-   "cat": [
-    "Tower of the Sun"
-   ]
-  },
-  "inari": {
-   "file": [
-    "Torii path with lantern at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg",
-    "Double torii path at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg",
-    "FushimiInariTorii.jpg"
-   ],
-   "cat": [
-    "Fushimi-Inari-taisha sembon-torii"
-   ]
-  },
-  "teamlab": {
-   "file": [
-    "TEAM LAB univers k.jpg"
-   ],
-   "cat": [
-    "Digitized Forest at the World Heritage Site of Shimogamo Shrine, Kyoto"
-   ],
-   "q": [
-    "teamLab Kyoto Shimogamo"
-   ]
-  },
-  "kasuga": {
-   "file": [
-    "Kasuga-taisha, chumon-1.jpg",
-    "Lanterns at Kasuga Taisha.JPG"
-   ],
-   "q": [
-    "Kasuga-taisha lanterns"
-   ]
-  },
-  "naramachi": {
-   "file": [
-    "Naramachii01n3200.jpg",
-    "Naramachii02n4592.jpg"
-   ],
-   "cat": [
-    "Naramachi"
+    "Pokemon Center Shinsaibashi"
    ]
   },
   "f-ikayaki": {
    "file": [
-    "Ika-yaki 001.jpg",
-    "Ikayaki (7629347178).jpg",
-    "Osaka squid.jpg"
+    "阪神百貨店のいか焼きIMG 20211230 113552.jpg",
+    "Ikayaki.jpg",
+    "Hanshin Department store 2022-12-24.jpg"
+   ]
+  },
+  "nakazaki": {
+   "file": [
+    "Alleyway In Old Town Osaka (254929879).jpeg"
+   ],
+   "q": [
+    "中崎町 大阪市北区 長屋"
    ]
   },
   "f-nakazakicafe": {
    "file": [
-    "Kuroe Nurimono-kan cafe shop Kainan Wakayama pref Japan08s3.jpg"
-   ],
-   "q": [
-    "町家カフェ",
-    "kominka cafe Japan interior"
-   ]
-  },
-  "f-kitahamacafe": {
-   "file": [
-    "Kitahama-Retro.jpg",
-    "Kitahama Retro.jpg"
-   ]
-  },
-  "f-joterrace": {
-   "file": [
-    "Cafe&pancakes gram Osaka Castle Park castle town store.jpg",
-    "LAWSON Osaka Castle Park store.jpg"
+    "Cafe Printemps Interior.jpg",
+    "Togetsu Café old building with yellow lights at sunset on the river bank of Saganakanoshimacho island, Kyoto, Japan.jpg"
    ],
    "cat": [
-    "Jo-Terrace Osaka"
+    "Interiors of cafés in Japan",
+    "Cakes of Japan"
    ]
   },
   "f-sennariya": {
-   "file": [
-    "Mix juice 001.jpg"
+   "cat": [
+    "Mixed juices"
    ],
    "q": [
-    "ミックスジュース"
-   ]
-  },
-  "f-takomuseum": {
-   "file": [
-    "Takoyaki in Osaka.jpg"
-   ],
-   "cat": [
-    "Ōsaka Takoyaki Museum"
+    "mix juice Osaka",
+    "banana juice Japan"
    ]
   },
   "f-tsujiri": {
+   "file": [
+    "KyotoTsujiri.jpg"
+   ],
    "cat": [
-    "Sundaes and parfaits of Japan"
+    "Gion Tsujiri",
+    "Matcha ice cream"
    ],
    "q": [
-    "matcha parfait Kyoto"
-   ]
-  },
-  "f-nakamura": {
-   "q": [
-    "Nakamura Tokichi Honten Tea House cafe Matcha cream June 2026"
+    "green tea parfait"
    ]
   },
   "f-daibutsupudding": {
    "file": [
-    "Furano Gyunyu Purin.jpg",
-    "FURANO Gyunyu Purin.jpg"
-   ],
-   "q": [
-    "大仏プリン",
-    "プリン 瓶"
-   ],
-   "cat": [
-    "Crème caramel"
-   ]
-  },
-  "f-roshoki": {
-   "file": [
-    "Steamed Pork Buns (4122698329).jpg"
-   ],
-   "cat": [
-    "Nikuman"
-   ]
-  },
-  "f-steakland": {
-   "file": [
-    "Kobe steak preparation, in kobe, 01.jpg",
-    "Kobe steak preparation, in kobe, 02.jpg",
-    "Kobe steak preparation, in kobe, 03.jpg",
-    "JP-28 Kobe Kobe-Beef.jpg",
-    "Kobe beef (6454124161).jpg"
+    "Ouchiyama Gyunyu Pudding 3.jpg",
+    "Ouchiyama Gyunyu Pudding 1.jpg",
+    "Ouchiyama Gyunyu Pudding 2.jpg",
+    "Pudding sample by OiMax in Asakusa, Tokyo.jpg",
+    "Ezaki Glico Pucchin Pudding.jpg",
+    "FURANO Gyunyu Purin.jpg",
+    "Custard.jpg"
    ]
   }
  }

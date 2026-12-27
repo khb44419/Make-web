@@ -185,9 +185,15 @@ def make_preview(cands):
             s = max(W / im.width, H / im.height)
             im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
             x, y = (im.width - W) // 2, (im.height - H) // 2
-            cells.append((f"{key}:{n}", im.crop((x, y, x + W, y + H))))
-            if len(cells) == COLS * ROWS:
-                flush()
+            views = [(f"{key}:{n}", im.crop((x, y, x + W, y + H)))]
+            if im.height > im.width:  # 세로 사진은 잘리지 않은 모습도 보여 준다
+                whole = im.copy()
+                whole.thumbnail((W, H), Image.LANCZOS)
+                views.append((f"{key}:{n} (whole)", whole))
+            for v in views:
+                cells.append(v)
+                if len(cells) == COLS * ROWS:
+                    flush()
         dump("index.json", index)
     if cells:
         flush()

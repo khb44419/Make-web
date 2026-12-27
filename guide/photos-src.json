@@ -8,6 +8,7 @@
   "cruise": "Dotonbori river cruise.JPG",
   "amemura": "American-Village -01-.jpg",
   "denden": "DendenTown-20080309-01.jpg",
+  "pokedx": "DAIMARU Shinsaibashi Store Main Building.jpg",
   "donki": "Ebisu Tower Ferris wheel and Don Quijote Dōtonbori store in Osaka, Japan.jpg",
   "skyb": "Worm's-eye view of the Umeda Sky Building at night 20250830.jpg",
   "ggo": "Umekita Park South Park, Rohto Heart Square Umekita, and Grand Green Osaka South Building.jpg",
@@ -31,6 +32,7 @@
   "usj": "Super Nintendo World in Universal Studios Japan (53851790346).jpg",
   "sumiyoshi": "Sumiyoshi-taisha, Sorihashi.jpg",
   "botanical": "Nemophila field at Nagai Botanical Garden.jpg",
+  "expo70": "131116 Expo Commemoration Park Suita Osaka pref Japan36o.jpg",
   "cupnoodle": "240810 Cupnoodles Museum Osaka Ikeda Ikeda Osaka pref Japan01s3.jpg",
   "katsuoji": "Daruma Dolls at Katsuō-ji in 2024 Osaka Japan by Don Ramey Logan.jpg",
   "rinku": "Rinku premium outlets02s3200.jpg",
@@ -71,20 +73,25 @@
   "f-kiji": "Okonomiyaki 001.jpg",
   "f-hanadako": "Homemade takoyaki 4.jpg",
   "f-timeout": "Time Out Market Osaka 2025.jpg",
+  "f-ikayaki": "阪神百貨店のいか焼きIMG 20211230 113552.jpg",
+  "f-nakazakicafe": "220722 THE CAFE of Miyakoshiya Coffee Sapporo Hokkaido Japan03s5.jpg",
   "f-kitahamacafe": "Kitahama Retro.jpg",
   "f-joterrace": "Cafe&pancakes gram Osaka Castle Park castle town store.jpg",
   "f-daruma": "KushikatsuDaruma01.jpg",
   "f-yaekatsu": "Kushikatsu - Shinsekai (28289215848).jpg",
+  "f-sennariya": "Mix juice 001.jpg",
   "f-naniwa": "Naniwa-Kuishinbo-Yokocho - panoramio.jpg",
   "f-kinopio": "Lunch at Kinopio's Cafe.jpg",
   "f-butterbeer": "Wizarding World of Harry Potter - Hog's Head pub beverages (5014156760).jpg",
   "f-takomuseum": "Takoyaki in Osaka.jpg",
   "f-okutan": "Yudōfu 001.jpg",
+  "f-tsujiri": "KyotoTsujiri.jpg",
   "f-nishikifood": "Dashimaki tamago and teapot by yajico in Ebisu, Tokyo.jpg",
   "f-arabica": "% Arabica Kyoto Arashiyama.jpg",
   "f-inarizushi": "Inari zushi in 201902 001.jpg",
   "f-nakamura": "JP 日本 Japan 京都 Kyoto 宇治城 Uji-shi Uji Myouraku shop Nakamura Tokichi Honten Tea House cafe 綠茶甜品 Matcha cream June 2026 N13P 24.jpg",
   "f-nakatanido": "Yomogi-dango 001.jpg",
+  "f-daibutsupudding": "FURANO Gyunyu Purin.jpg",
   "f-shizuka": "Azumino Kamameshi.jpg",
   "f-roshoki": "Butaman @ LaFesta 2013.JPG",
   "f-steakland": "Kobe steak preparation, in kobe, 02.jpg",
@@ -92,82 +99,30 @@
   "f-nishimura": "Nishimura Coffee at Kitanozaka, Kobe - Dec 23, 2011.jpg",
   "f-tansan": "Mitsumori Tansan Senbei.jpg"
  },
- "candidates": {
-  "expo70": {
-   "file": [
-    "Outside view of the Tower of the Sun in Osaka, Japan.jpg",
-    "131116 Expo Commemoration Park Suita Osaka pref Japan07o.jpg",
-    "131116 Expo Commemoration Park Suita Osaka pref Japan36o.jpg",
-    "Banpaku Kouen 2008.jpg",
-    "Expo '70 Commemorative Park 20201109 03.jpg"
-   ]
-  },
-  "pokedx": {
-   "file": [
-    "DAIMARU Shinsaibashi Store Main Building.jpg",
-    "DAIMARU Shinsaibashi.JPG",
-    "TOYS SPOT PALO DAIMARU Shinsaibashi store.jpg"
-   ],
-   "q": [
-    "Pokemon Center Shinsaibashi"
-   ]
-  },
-  "f-ikayaki": {
-   "file": [
-    "阪神百貨店のいか焼きIMG 20211230 113552.jpg",
-    "Ikayaki.jpg",
-    "Hanshin Department store 2022-12-24.jpg"
-   ]
-  },
-  "nakazaki": {
-   "file": [
-    "Alleyway In Old Town Osaka (254929879).jpeg"
-   ],
-   "q": [
-    "中崎町 大阪市北区 長屋"
-   ]
-  },
-  "f-nakazakicafe": {
-   "file": [
-    "Cafe Printemps Interior.jpg",
-    "Togetsu Café old building with yellow lights at sunset on the river bank of Saganakanoshimacho island, Kyoto, Japan.jpg"
-   ],
-   "cat": [
-    "Interiors of cafés in Japan",
-    "Cakes of Japan"
-   ]
-  },
-  "f-sennariya": {
-   "cat": [
-    "Mixed juices"
-   ],
-   "q": [
-    "mix juice Osaka",
-    "banana juice Japan"
-   ]
-  },
-  "f-tsujiri": {
-   "file": [
-    "KyotoTsujiri.jpg"
-   ],
-   "cat": [
-    "Gion Tsujiri",
-    "Matcha ice cream"
-   ],
-   "q": [
-    "green tea parfait"
-   ]
-  },
-  "f-daibutsupudding": {
-   "file": [
-    "Ouchiyama Gyunyu Pudding 3.jpg",
-    "Ouchiyama Gyunyu Pudding 1.jpg",
-    "Ouchiyama Gyunyu Pudding 2.jpg",
-    "Pudding sample by OiMax in Asakusa, Tokyo.jpg",
-    "Ezaki Glico Pucchin Pudding.jpg",
-    "FURANO Gyunyu Purin.jpg",
-    "Custard.jpg"
-   ]
-  }
+ "crop": {
+  "nakazaki": [
+   0,
+   0.18,
+   1,
+   0.74
+  ],
+  "f-tsujiri": [
+   0,
+   0,
+   1,
+   0.68
+  ],
+  "f-daibutsupudding": [
+   0,
+   0,
+   1,
+   0.5
+  ],
+  "f-nakamura": [
+   0,
+   0,
+   1,
+   0.93
+  ]
  }
 }

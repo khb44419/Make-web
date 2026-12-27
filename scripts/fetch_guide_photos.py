@@ -218,7 +218,7 @@ def dump(name, data):
         json.dump(data, f, ensure_ascii=False, indent=0)
 
 
-def save_final(final):
+def save_final(final, crops={}):
     img_dir = os.path.join(GUIDE, "images")
     os.makedirs(os.path.join(img_dir, "s"), exist_ok=True)
     prev, infos = previous(), by_file(list(dict.fromkeys(final.values())), 1280)
@@ -228,8 +228,8 @@ def save_final(final):
         if not i:
             missing.append(key)
             continue
-        old = prev.get(key)
-        if not (old and old.get("file") == name and os.path.exists(big)):  # 이미 받은 사진은 다시 받지 않는다
+        old, crop = prev.get(key), crops.get(key)
+        if not (old and old.get("file") == name and old.get("crop") == crop and os.path.exists(big)):  # 이미 받은 사진은 다시 받지 않는다
             im = None
             for url in sizes(i):
                 try:
@@ -240,11 +240,13 @@ def save_final(final):
             if im is None:
                 missing.append(key)
                 continue
+            if crop:  # 보여 줄 부분만 남긴다: [왼쪽, 위, 오른쪽, 아래] 를 0~1 로
+                im = im.crop(tuple(round(c * s) for c, s in zip(crop, im.size * 2)))
             for size, path in ((1000, big), (480, os.path.join(img_dir, "s", key + ".webp"))):
                 t = im.copy()
                 t.thumbnail((size, size), Image.LANCZOS)
                 t.save(path, "WEBP", quality=74, method=6)
-        meta[key] = {k: i[k] for k in ("file", "page", "by", "lic")}
+        meta[key] = {**{k: i[k] for k in ("file", "page", "by", "lic")}, **({"crop": crop} if crop else {})}
     for d in (img_dir, os.path.join(img_dir, "s")):
         for f in os.listdir(d):
             if f.endswith(".webp") and f[:-5] not in final:
@@ -273,7 +275,7 @@ if __name__ == "__main__":
     if src.get("osm"):
         find_shops(src["osm"])
     if src.get("final"):
-        save_final(src["final"])
+        save_final(src["final"], src.get("crop", {}))
     if src.get("candidates"):
         make_preview(src["candidates"])
     if os.path.isdir(PREVIEW):

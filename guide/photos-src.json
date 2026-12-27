@@ -74,27 +74,26 @@
  },
  "candidates": {
   "shinsaibashi": {
+   "file": [
+    "Shinsaibashi Shopping Arcade, Shinsaibashi (44195528141).jpg",
+    "Shinsaibashi Shopping Arcade, Shinsaibashi (43477565784).jpg",
+    "Shinsaibashi Shopping Arcade, Shinsaibashi (43289504785).jpg",
+    "2018 Shinsaibashi Shopping Arcade, Shinsaibashi (43477561214).jpg",
+    "Shinsaibashi-suji 201408.JPG"
+   ],
    "cat": [
-    "Shinsaibashi-suji",
     "Shinsaibashisuji Shopping Street"
-   ],
-   "wiki": [
-    "心斎橋筋商店街"
-   ],
-   "q": [
-    "Shinsaibashi-suji shopping arcade"
    ]
   },
   "cruise": {
    "file": [
-    "Dotonbori river cruise.JPG"
-   ],
-   "cat": [
-    "Ebisubashi at night"
+    "Dotonbori river cruise.JPG",
+    "Dotonbori at night 2020-01-27 7.jpg",
+    "2021-12-11 Dōtonbori at Night.jpg",
+    "Doutombori at Night in 201408.JPG"
    ],
    "q": [
-    "Dotonbori cruise boat",
-    "Tombori River Cruise"
+    "Dotonbori cruise boat"
    ]
   },
   "pokedx": {
@@ -127,37 +126,26 @@
   },
   "nintendo": {
    "cat": [
-    "Nintendo Osaka",
     "Nintendo OSAKA"
    ],
    "q": [
-    "Nintendo Osaka store",
-    "Nintendo OSAKA Daimaru Umeda"
+    "Nintendo OSAKA store"
    ]
   },
   "nakazaki": {
-   "cat": [
-    "Nakazakichō",
-    "Nakazakicho",
-    "Nakazaki, Osaka",
-    "Nakazakinishi, Osaka"
-   ],
-   "wiki": [
-    "中崎町 (大阪市)",
-    "中崎西"
+   "file": [
+    "Nakazakicho - panoramio.jpg",
+    "Nakazaki-West on Miyakojima-dori.jpg",
+    "Nakazakicyo sta 01.jpg",
+    "Chikaramochi Nakazaki.jpg"
    ],
    "q": [
-    "Nakazakicho Osaka",
-    "中崎町 路地"
+    "Nakazakicho"
    ]
   },
   "kitahama": {
    "cat": [
     "Kitahama, Osaka"
-   ],
-   "q": [
-    "Kitahama Osaka river",
-    "土佐堀川 北浜"
    ]
   },
   "castle": {
@@ -166,20 +154,15 @@
    ],
    "cat": [
     "Plum Grove (Osaka Castle)"
-   ],
-   "q": [
-    "Osaka Castle keep tower",
-    "大阪城天守閣"
    ]
   },
   "solaniwa": {
-   "cat": [
-    "Solaniwa Onsen",
-    "ORC200"
+   "file": [
+    "Osaka Bay Tower (1).jpg",
+    "Osaka Bay Tower.jpg"
    ],
-   "q": [
-    "空庭温泉",
-    "露天風呂 庭園 温泉"
+   "cat": [
+    "ORC200"
    ]
   },
   "sumiyoshi": {
@@ -192,14 +175,7 @@
   },
   "expo70": {
    "cat": [
-    "Expo Commemoration Park",
     "Tower of the Sun"
-   ],
-   "wiki": [
-    "万博記念公園"
-   ],
-   "q": [
-    "Banpaku Expo Commemoration Park Osaka"
    ]
   },
   "inari": {
@@ -213,21 +189,20 @@
    ]
   },
   "teamlab": {
+   "file": [
+    "TEAM LAB univers k.jpg"
+   ],
    "cat": [
-    "TeamLab"
+    "Digitized Forest at the World Heritage Site of Shimogamo Shrine, Kyoto"
    ],
    "q": [
-    "teamLab Biovortex Kyoto",
-    "teamLab Kyoto"
+    "teamLab Kyoto Shimogamo"
    ]
   },
   "kasuga": {
    "file": [
     "Kasuga-taisha, chumon-1.jpg",
     "Lanterns at Kasuga Taisha.JPG"
-   ],
-   "cat": [
-    "Setsubun Mantoro Festival"
    ],
    "q": [
     "Kasuga-taisha lanterns"
@@ -247,28 +222,21 @@
     "Ika-yaki 001.jpg",
     "Ikayaki (7629347178).jpg",
     "Osaka squid.jpg"
-   ],
-   "cat": [
-    "Ikayaki"
    ]
   },
   "f-nakazakicafe": {
-   "cat": [
-    "Interiors of cafés in Japan",
-    "Kissaten"
+   "file": [
+    "Kuroe Nurimono-kan cafe shop Kainan Wakayama pref Japan08s3.jpg"
    ],
    "q": [
-    "kominka cafe Japan",
-    "古民家カフェ"
+    "町家カフェ",
+    "kominka cafe Japan interior"
    ]
   },
   "f-kitahamacafe": {
-   "cat": [
-    "Kitahama Retro Building"
-   ],
-   "q": [
-    "北浜レトロ",
-    "Kitahama Retro"
+   "file": [
+    "Kitahama-Retro.jpg",
+    "Kitahama Retro.jpg"
    ]
   },
   "f-joterrace": {
@@ -278,22 +246,14 @@
    ],
    "cat": [
     "Jo-Terrace Osaka"
-   ],
-   "q": [
-    "Jo-Terrace Osaka"
    ]
   },
   "f-sennariya": {
-   "cat": [
-    "Mixed juice",
-    "Kissaten"
-   ],
-   "wiki": [
-    "ミックスジュース"
+   "file": [
+    "Mix juice 001.jpg"
    ],
    "q": [
-    "mixed fruit juice glass Japan",
-    "cream soda kissaten"
+    "ミックスジュース"
    ]
   },
   "f-takomuseum": {
@@ -302,76 +262,49 @@
    ],
    "cat": [
     "Ōsaka Takoyaki Museum"
-   ],
-   "q": [
-    "takoyaki stall Osaka cooking"
    ]
   },
   "f-tsujiri": {
    "cat": [
-    "Matcha desserts",
-    "Parfaits in Japan",
-    "Matcha ice cream"
+    "Sundaes and parfaits of Japan"
    ],
    "q": [
-    "matcha parfait",
-    "抹茶パフェ"
+    "matcha parfait Kyoto"
    ]
   },
   "f-nakamura": {
-   "cat": [
-    "Nakamura Tokichi"
-   ],
    "q": [
-    "Nakamura Tokichi Honten",
-    "Uji matcha jelly"
+    "Nakamura Tokichi Honten Tea House cafe Matcha cream June 2026"
    ]
   },
   "f-daibutsupudding": {
-   "cat": [
-    "Purin",
-    "Crème caramel in Japan"
+   "file": [
+    "Furano Gyunyu Purin.jpg",
+    "FURANO Gyunyu Purin.jpg"
    ],
    "q": [
     "大仏プリン",
-    "pudding glass jar Japan",
-    "カスタードプリン"
+    "プリン 瓶"
+   ],
+   "cat": [
+    "Crème caramel"
    ]
   },
   "f-roshoki": {
-   "wiki": [
-    "老祥記"
+   "file": [
+    "Steamed Pork Buns (4122698329).jpg"
    ],
    "cat": [
-    "Nankinmachi, Kobe",
-    "Chūkaman"
-   ],
-   "q": [
-    "豚まん 神戸"
+    "Nikuman"
    ]
   },
   "f-steakland": {
    "file": [
-    "Kobe steak preparation, in kobe, 01.jpg"
-   ],
-   "cat": [
-    "Kobe beef",
-    "Teppanyaki"
-   ]
-  },
-  "f-mizuno": {
-   "q": [
-    "美津の お好み焼き",
-    "okonomiyaki Dotonbori"
-   ]
-  },
-  "f-nishimura": {
-   "cat": [
-    "Nishimura Coffee"
-   ],
-   "q": [
-    "にしむら珈琲店 神戸",
-    "Nishimura Coffee Kobe"
+    "Kobe steak preparation, in kobe, 01.jpg",
+    "Kobe steak preparation, in kobe, 02.jpg",
+    "Kobe steak preparation, in kobe, 03.jpg",
+    "JP-28 Kobe Kobe-Beef.jpg",
+    "Kobe beef (6454124161).jpg"
    ]
   }
  }

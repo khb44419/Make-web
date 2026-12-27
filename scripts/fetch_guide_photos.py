@@ -11,6 +11,7 @@ guide/photos-src.json
     → 고른 사진을 guide/images/ 에 저장하고 guide/photos.js 에 찍은 사람과 이용 조건을 적는다.
 
 위키미디어는 한꺼번에 많이 물으면 막으므로 한 번에 하나씩, 쉬어 가며 받는다.
+찾기(api.php)는 1분에 열 번쯤까지만 받아 주고, 원본 사진은 거의 막으니 미리 줄여 둔 크기(1280, 960, 500)로 받는다.
 """
 import html, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from PIL import Image, ImageDraw
@@ -23,7 +24,7 @@ COMMONS = "https://commons.wikimedia.org/w/api.php?format=json&action=query"
 JAWIKI = "https://ja.wikipedia.org/w/api.php?format=json&action=query"
 INFO = "&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|LicenseUrl"
 START, BUDGET = time.time(), 21 * 60  # 이 시간이 지나면 모은 데까지만 저장한다
-LOG, last = [], 0.0
+LOG, last = [], {}
 
 
 class Busy(Exception):
@@ -40,12 +41,11 @@ def late():
     return time.time() - START > BUDGET
 
 
-def get(url, binary=False, data=None, gap=0.9, tries=7):
-    """한 번에 하나씩 받는다. 서버가 쉬라고 하면(429) 쉬었다가 다시 묻는다."""
-    global last
+def get(url, binary=False, data=None, gap=6.0, tries=7):
+    """한 번에 하나씩 받는다. 서버가 쉬라고 하면(429) 쉬었다가 다시 묻는다. gap 은 같은 종류의 요청 사이에 쉬는 시간."""
     for i in range(tries):
-        time.sleep(max(0, last + gap - time.time()))
-        last = time.time()
+        time.sleep(max(0, last.get(binary, 0) + gap - time.time()))
+        last[binary] = time.time()
         try:
             with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=UA), timeout=100 if data else 40) as r:
                 body = r.read()
@@ -77,9 +77,9 @@ def quote(s):
     return urllib.parse.quote(s, safe="")
 
 
-def to_info(page):
+def to_info(page, least=700):
     ii = (page.get("imageinfo") or [{}])[0]
-    if ii.get("mime") not in ("image/jpeg", "image/webp") or ii.get("width", 0) < 700:
+    if ii.get("mime") not in ("image/jpeg", "image/webp") or ii.get("width", 0) < least:
         return None
     meta = ii.get("extmetadata", {})
     text = lambda k: html.unescape(re.sub(r"<[^>]+>", "", meta.get(k, {}).get("value", ""))).strip()
@@ -110,18 +110,34 @@ def category(name, limit=9):
     return usable(pages.get("query", {}).get("pages", {}).values(), limit)
 
 
-def named(names):
-    return list(by_file(names, 330).values())  # 이름으로 고른 것은 세로 사진도 보여 준다
-
-
 def by_file(names, width):
-    pages = get(f"{COMMONS}&titles={quote('|'.join('File:' + n for n in names))}{INFO}&iiurlwidth={width}")
-    return {i["file"]: i for i in map(to_info, pages.get("query", {}).get("pages", {}).values()) if i}
+    """이름을 아는 사진들. 40개씩 한꺼번에 묻는다. 세로 사진과 작은 사진도 받는다"""
+    out = {}
+    for n in range(0, len(names), 40):
+        pages = get(f"{COMMONS}&titles={quote('|'.join('File:' + x for x in names[n:n + 40]))}{INFO}&iiurlwidth={width}")
+        out.update({i["file"]: i for i in (to_info(p, 500) for p in pages.get("query", {}).get("pages", {}).values()) if i})
+    return out
 
 
-def candidates(key, c):
+def sizes(i):
+    """받을 주소를 좋은 것부터. 원본은 막히기 쉬워 맨 나중에"""
+    m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons)/(\w/\w\w)/([^/?]+)$", i["url"])
+    thumb = lambda w: f"{m[1]}/thumb/{m[2]}/{m[3]}/{w}px-{m[3]}"
+    if "/thumb/" in i["thumb"]:
+        return [i["thumb"], thumb(960)] if m else [i["thumb"]]
+    if not m:
+        return [i["url"]]
+    return [thumb(960), i["url"]] if i["w"] > 960 else [i["url"], thumb(500)] if i["w"] > 500 else [i["url"]]
+
+
+def candidates(key, c, known={}):
     found = []
-    for fn, words in ((named, [c["file"]] if c.get("file") else []), (category, c.get("cat", [])), (article, c.get("wiki", [])), (search, c.get("q", []))):
+    if c.get("file"):
+        found.append([known[n] for n in c["file"] if n in known])
+        gone = [n for n in c["file"] if n not in known]
+        if gone:
+            log(f"  - {key} 없는 이름: {gone}")
+    for fn, words in ((category, c.get("cat", [])), (article, c.get("wiki", [])), (search, c.get("q", []))):
         for w in words:
             if late():
                 break
@@ -153,11 +169,12 @@ def make_preview(cands):
             sheet.paste(im, (x, y + 18))
         sheet.save(os.path.join(PREVIEW, f"sheet-{sheets:02d}.webp"), "WEBP", quality=66)
         cells, sheets = [], sheets + 1
+    known = by_file(list(dict.fromkeys(n for c in cands.values() for n in c.get("file", []))), 330)
     for key, c in cands.items():
         if late():
             log(f"시간이 다 돼서 {key} 부터는 못 모았다")
             break
-        infos = candidates(key, c)
+        infos = candidates(key, c, known)
         index[key] = [{k: i[k] for k in ("file", "w", "h", "lic")} for i in infos]
         for n, info in enumerate(infos):
             try:
@@ -198,9 +215,7 @@ def dump(name, data):
 def save_final(final):
     img_dir = os.path.join(GUIDE, "images")
     os.makedirs(os.path.join(img_dir, "s"), exist_ok=True)
-    prev, names, infos = previous(), list(dict.fromkeys(final.values())), {}
-    for n in range(0, len(names), 40):
-        infos.update(by_file(names[n:n + 40], 1280))
+    prev, infos = previous(), by_file(list(dict.fromkeys(final.values())), 1280)
     meta, missing = {}, []
     for key, name in final.items():
         i, big = infos.get(name), os.path.join(img_dir, key + ".webp")
@@ -210,9 +225,9 @@ def save_final(final):
         old = prev.get(key)
         if not (old and old.get("file") == name and os.path.exists(big)):  # 이미 받은 사진은 다시 받지 않는다
             im = None
-            for url in dict.fromkeys([i["thumb"], i["url"]]):
+            for url in sizes(i):
                 try:
-                    im = Image.open(io.BytesIO(get(url, binary=True, gap=0.6))).convert("RGB")
+                    im = Image.open(io.BytesIO(get(url, binary=True, gap=1.0, tries=2))).convert("RGB")
                     break
                 except Exception as e:
                     log(f"  - {key}: {e}")

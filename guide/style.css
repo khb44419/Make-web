@@ -213,6 +213,7 @@ input:checked+span .ic1,input:checked+span .ic2{fill:#fff}input:checked+span .ic
 .alt{display:grid;grid-template-columns:78px minmax(0,1fr);gap:14px;align-items:center;width:100%;padding:11px 0;border-top:1px solid var(--line)}
 .alt img{width:78px;height:78px;border-radius:15px;object-fit:cover;background:#e9dfe3}.alt b{font:700 17px/1.35 var(--serif);display:block}.alt small{color:var(--mut);font-size:14px;display:block}.alt em{font-style:normal;color:var(--c);font-size:14px}
 .cr{margin-top:16px;font-size:12.5px;color:var(--mut)}.cr a{color:inherit}
+.cred{list-style:none;margin:14px 0 0;padding:0;font-size:14px;color:var(--mut)}.cred li{padding:10px 0;border-top:1px solid #eee3e7}.cred b{display:block;font-weight:400;font-size:16px;color:var(--ink)}.cred a{color:inherit}
 .toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 100px);transform:translateX(-50%);z-index:50;width:max-content;max-width:calc(100vw - 40px);display:flex;align-items:center;gap:14px;background:#2c2430;color:#fff;border-radius:16px;padding:12px 18px;font-size:15px;box-shadow:0 14px 30px -12px rgba(0,0,0,.6);animation:up .25s}
 .toast button{color:#ffc3d6;white-space:nowrap;text-decoration:underline;text-underline-offset:3px;min-height:28px}
 

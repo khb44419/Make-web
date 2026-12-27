@@ -14,6 +14,9 @@ const store = {
   set(k, v) { try { localStorage.setItem("guide." + k, JSON.stringify(v)); } catch { /* 저장이 막힌 창에서도 쓸 수 있게 둔다 */ } }
 };
 /** 받침에 맞는 조사 붙이기: josa("도톤보리", "을", "를") */
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const credit = (id, R) => { const ph = PHOTO[id]; return ph ? `<a href="${esc(ph.page)}" target="_blank" rel="noopener">${esc(ph.by || "Wikimedia Commons")}</a>${ph.lic ? ` (${esc(ph.lic)})` : ""}${R.photoNote[id] ? ` · ${R.photoNote[id]}` : ""}` : ""; }; // 사진 찍은 사람과 이용 조건
+const firstLine = s => { const i = s.indexOf("요. "); return i < 0 ? s : s.slice(0, i + 2); }; // 소개글의 첫 문장만
 function josa(word, a, b) {
   const w = word.replace(/\s*\([^)]*\)$/, ""), c = w.charCodeAt(w.length - 1) - 0xac00;
   return word + ((c >= 0 && c < 11172 ? c % 28 : /[013678]$/.test(w)) ? a : b);
@@ -257,7 +260,7 @@ function showPick(r) {
   setScene(r.id, "pick", season(R, d.start).fx); pickTab = "all"; pickGroup = "";
   app.innerHTML = `<header class="top"><a class="rnd" href="#/${r.id}" aria-label="뒤로">${ico.back}</a></header>
   <main class="sheet"><h2>꼭 가고 싶은 곳이<br>있나요?</h2><p class="lead">찜한 곳은 일정에 꼭 넣어 드려요. 안 골라도 알아서 채워 드려요.</p>
-  <div class="tabs" role="tablist"></div><div class="pills"></div><div class="grid"></div></main>
+  <div class="tabs" role="tablist"></div><div class="pills"></div><div class="grid"></div><button class="link" data-act="credit" data-id="${r.id}">사진 출처</button></main>
   <div class="dock"><div><button class="go" data-act="make"></button></div></div>`;
   drawPick();
 }
@@ -351,7 +354,7 @@ const VIEW = {
     d.items.forEach((x, i) => {
       const p = G.S[x.id], note = x.season[0];
       h += `<div class="st"><p class="leg">${i ? "" : "숙소에서 "}${E.legText(x.leg)}${x.idle > 35 ? " · 근처에서 쉬었다 가요" : ""}</p></div>
-      <div class="st">${lab(x.slot)}<div class="sw"><button class="stop" data-act="place" data-id="${p.id}">${pic(p.id, "", true)}${note ? `<em>${note.note}</em>` : ""}${x.pick ? ico.heart : ""}<span><b>${p.name}</b><small>${p.desc.split(/(?<=요\.) /)[0]}</small></span></button><button class="chg" data-act="swap" data-id="${p.id}" aria-label="${p.name} 바꾸기">바꾸기</button></div></div>`;
+      <div class="st">${lab(x.slot)}<div class="sw"><button class="stop" data-act="place" data-id="${p.id}">${pic(p.id, "", true)}${note ? `<em>${note.note}</em>` : ""}${x.pick ? ico.heart : ""}<span><b>${p.name}</b><small>${firstLine(p.desc)}</small></span></button><button class="chg" data-act="swap" data-id="${p.id}" aria-label="${p.name} 바꾸기">바꾸기</button></div></div>`;
     });
     if (d.last) h += (d.items.length ? `<div class="st"><p class="leg">${d.back.direct ? "공항까지 전철로 한 정거장이에요" : `숙소까지 ${E.legText(E.travel(R, G.S[d.ids[d.ids.length - 1]], { id: "@" + o.base, zone: o.base, pos: R.zones[o.base].pos }))}`}</p></div>` : "") + line({ am: "오전", pm: "오후", night: "저녁", none: "오후" }[o.leave], "짐을 찾아 공항으로 가요", d.back && d.back.direct ? "짐은 아침에 들고 나와서 보관함에 맡겨요" : `${B.name}에서 ${R.airport.name}까지 ${B.airportText}`);
     else if (d.items.length && d.back.leg) h += `<div class="st"><p class="leg">숙소까지 ${E.legText(d.back.leg)}</p></div>`;
@@ -374,7 +377,7 @@ const VIEW = {
     return `${far.length ? `<div class="warn">찜한 맛집 가운데 ${far.map(id => `<b>${G.S[id].name}</b>`).join(", ")} 동네는 코스에 없어요. 아래 ‘다른 동네 맛집’에서 볼 수 있어요.</div>` : ""}
       ${plan.days.map((d, i) => G.eats[i].length ? `<section class="fgrp"><h3>${NTH[i]} 날<small>${[...new Set(G.eats[i].map(f => zoneName(f.zone)))].join(", ")}</small></h3>${G.eats[i].map(f => card(f, d.date)).join("")}</section>` : "").join("")}
       ${rest.length ? `<section class="fgrp"><h3>다른 동네 맛집</h3>${Object.entries(by).map(([g, l]) => `<details class="fold"${far.some(id => l.some(f => f.id === id)) ? " open" : ""}><summary><div><span>${R.groups[g]}<small>${l.length}곳</small></span>${ico.down}</div></summary>${l.map(f => card(f)).join("")}</details>`).join("")}</section>` : ""}
-      <p class="fine">쉬는 날은 바뀔 수 있어요. 가기 전에 구글 지도에서 한 번 더 확인해 주세요.</p>`;
+      <p class="fine">쉬는 날은 바뀔 수 있어요. 가기 전에 구글 지도에서 한 번 더 확인해 주세요. 사진 가운데 일부는 같은 종류의 음식을 찍은 참고 사진이에요.</p><button class="link" data-act="credit" data-id="${R.id}">사진 출처</button>`;
   },
   spot() {
     const { plan, R } = G, dayOf = {}; plan.days.forEach((d, i) => d.ids.forEach(id => { dayOf[id] = i + 1; }));
@@ -430,13 +433,13 @@ function restText(p) {
 }
 function placePop(id) {
   const p = G.S[id], di = G.plan.days.findIndex(d => d.ids.includes(id)), dates = E.tripDates(G.plan.opts), date = di >= 0 ? dates[di] : dates.find(d => !E.closedOn(p, d)) || dates[0];
-  const h = E.hoursOn(p, date), ph = PHOTO[id], rest = restText(p), part = p.partial && E.closedOn({ closed: p.partial }, date), note = E.seasonOf(p, date).find(s => s.note), off = E.closedAll(p, dates);
+  const h = E.hoursOn(p, date), rest = restText(p), part = p.partial && E.closedOn({ closed: p.partial }, date), note = E.seasonOf(p, date).find(s => s.note), off = E.closedAll(p, dates);
   const time = p.hoursText || (h.always ? "늘 열려 있어요" : `${E.clock(h.open)}~${h.close >= 1440 ? "24:00" : E.clock(h.close)}`);
   openPop(`${pic(id, "big", true)}<h3>${p.name}</h3><p class="ja" style="margin:0">${p.ja} · ${zoneName(p.zone)}</p><p>${p.desc}</p>
     <div class="box">${off ? off : p.tip}</div>${note ? `<div class="box">${note.note}</div>` : ""}
     <dl class="info"><dt>여는 시간</dt><dd>${time}</dd>${p.yen ? `<dt>요금</dt><dd>${num(p.yen)}엔 (약 ${num(Math.round(p.yen * G.R.costs.rate / 100) * 100)}원)${p.yenNote ? `<br>${p.yenNote}` : ""}</dd>` : ""}${rest ? `<dt>쉬는 날</dt><dd>${rest}</dd>` : ""}${part ? `<dt>참고</dt><dd>${part}</dd>` : ""}<dt>머무는 시간</dt><dd>${p.full ? "하루 종일" : `${E.timeText(p.dur)}쯤`}</dd>${p.book ? `<dt>예매</dt><dd>${p.book.text}</dd>` : ""}</dl>
     <div class="acts"><a class="lbtn" href="${gmap(p.q)}" target="_blank" rel="noopener">구글 지도</a>${di >= 0 ? `<button class="lbtn" data-act="cut" data-id="${id}">빼기</button><button class="lbtn on" data-act="swap" data-id="${id}">바꾸기</button>` : off ? "" : `<button class="lbtn on" data-act="put" data-id="${id}">코스에 넣기</button>`}</div>
-    <p class="cr">${p.src ? `<a href="${p.src}" target="_blank" rel="noopener">정보를 확인한 곳</a> · ` : ""}${ph ? `사진: <a href="${ph.page}" target="_blank" rel="noopener">${ph.by || "Wikimedia Commons"}</a>${ph.lic ? ` (${ph.lic})` : ""}` : ""}</p>`, p.name);
+    <p class="cr">${p.src ? `<a href="${p.src}" target="_blank" rel="noopener">정보를 확인한 곳</a> · ` : ""}${PHOTO[id] ? `사진: ${credit(id, G.R)}` : ""}</p>`, p.name);
 }
 // ----- 바꾸기, 더 넣기 -----
 function altPop(id) {
@@ -535,6 +538,10 @@ const ACT = {
     const now = JSON.stringify(G.plan.days.map(d => d.ids.slice().sort())); let next = null;
     for (let k = 1; k < 8; k++) { next = E.plan(G.R, { ...G.plan.opts, seed: (G.plan.opts.seed || 0) + k, today: TODAY }); if (JSON.stringify(next.days.map(d => d.ids.slice().sort())) !== now) break; }
     G.tab = "course"; G.day = 0; apply(next, "새로 짜 봤어요"); toTabs();
+  },
+  credit(b) {
+    const R = DATA[b.dataset.id];
+    openPop(`<h3>사진 출처</h3><p>위키미디어 공용에 있는 사진을 크기를 줄여서 썼어요. 이름을 누르면 원본을 볼 수 있어요.</p><ul class="cred">${R.sights.concat(R.foods).filter(p => PHOTO[p.id]).map(p => `<li><b>${p.name}</b>${credit(p.id, R)}</li>`).join("")}</ul>`, "사진 출처");
   },
   async share() {
     const o = G.plan.opts, url = location.href.split("#")[0] + "#/g/" + G.code, title = `${G.r.name} ${o.nights}박 ${o.nights + 1}일 여행 가이드`;

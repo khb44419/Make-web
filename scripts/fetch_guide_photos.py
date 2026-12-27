@@ -119,10 +119,12 @@ def by_file(names, width):
     return out
 
 
-def sizes(i):
-    """받을 주소를 좋은 것부터. 원본은 막히기 쉬워 맨 나중에"""
+def sizes(i, crop=None):
+    """받을 주소를 좋은 것부터. 원본은 막히기 쉬워 맨 나중에 (잘라 쓸 작은 사진만 원본부터)"""
     m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons)/(\w/\w\w)/([^/?]+)$", i["url"])
     thumb = lambda w: f"{m[1]}/thumb/{m[2]}/{m[3]}/{w}px-{m[3]}"
+    if crop and i["w"] <= 2000:
+        return [i["url"]] + [u for u in sizes(i) if u != i["url"]]
     if "/thumb/" in i["thumb"]:
         return [i["thumb"], thumb(960)] if m else [i["thumb"]]
     if not m:
@@ -231,7 +233,12 @@ def save_final(final, crops={}):
         old, crop = prev.get(key), crops.get(key)
         if not (old and old.get("file") == name and old.get("crop") == crop and os.path.exists(big)):  # 이미 받은 사진은 다시 받지 않는다
             im = None
-            for url in sizes(i):
+            urls = sizes(i, crop)
+            for n, url in enumerate(urls * 2):  # 모두 안 되면 30초 쉬었다가 한 번 더
+                if n == len(urls):
+                    if late():
+                        break
+                    time.sleep(30)
                 try:
                     im = Image.open(io.BytesIO(get(url, binary=True, gap=1.0, tries=2))).convert("RGB")
                     break
@@ -256,6 +263,8 @@ def save_final(final, crops={}):
         f.write("var GUIDE_PHOTOS = " + json.dumps(meta, ensure_ascii=False, indent=0) + ";\n")
         f.write("if (typeof module !== 'undefined') module.exports = GUIDE_PHOTOS;\n")
     log(f"완료: {len(meta)}/{len(final)}, 못 받은 사진: {missing}")
+    if missing:  # 까닭을 볼 수 있게 기록을 남긴다
+        os.makedirs(PREVIEW, exist_ok=True)
 
 
 def previous():

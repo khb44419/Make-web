@@ -32,7 +32,7 @@
   "usj": "Super Nintendo World in Universal Studios Japan (53851790346).jpg",
   "sumiyoshi": "Sumiyoshi-taisha, Sorihashi.jpg",
   "botanical": "Nemophila field at Nagai Botanical Garden.jpg",
-  "expo70": "131116 Expo Commemoration Park Suita Osaka pref Japan36o.jpg",
+  "expo70": "Chugoku-suita IC.JPG",
   "cupnoodle": "240810 Cupnoodles Museum Osaka Ikeda Ikeda Osaka pref Japan01s3.jpg",
   "katsuoji": "Daruma Dolls at Katsuō-ji in 2024 Osaka Japan by Don Ramey Logan.jpg",
   "rinku": "Rinku premium outlets02s3200.jpg",
@@ -91,7 +91,7 @@
   "f-inarizushi": "Inari zushi in 201902 001.jpg",
   "f-nakamura": "JP 日本 Japan 京都 Kyoto 宇治城 Uji-shi Uji Myouraku shop Nakamura Tokichi Honten Tea House cafe 綠茶甜品 Matcha cream June 2026 N13P 24.jpg",
   "f-nakatanido": "Yomogi-dango 001.jpg",
-  "f-daibutsupudding": "FURANO Gyunyu Purin.jpg",
+  "f-daibutsupudding": "Ezaki Glico Pucchin Pudding.jpg",
   "f-shizuka": "Azumino Kamameshi.jpg",
   "f-roshoki": "Butaman @ LaFesta 2013.JPG",
   "f-steakland": "Kobe steak preparation, in kobe, 02.jpg",
@@ -112,17 +112,23 @@
    1,
    0.68
   ],
-  "f-daibutsupudding": [
-   0,
-   0,
-   1,
-   0.5
-  ],
   "f-nakamura": [
    0,
    0,
    1,
    0.93
+  ],
+  "expo70": [
+   0,
+   0.08,
+   0.55,
+   0.57
+  ],
+  "f-arabica": [
+   0.3,
+   0.3,
+   0.74,
+   0.76
   ]
  }
 }

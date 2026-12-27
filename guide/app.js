@@ -6,17 +6,17 @@ const E = window.Engine, DATA = window.GUIDE_DATA || {}, PHOTO = typeof GUIDE_PH
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const app = $("#app"), bg = $("#bg"), body = document.body, rootStyle = document.documentElement.style;
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
-const pad = n => String(n).padStart(2, "0"), now = new Date(), TODAY = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+const pad = n => String(n).padStart(2, "0"), today = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`, TODAY = today();
 const num = n => Math.round(n).toLocaleString("ko-KR"), man = n => (Math.round(n / 1000) / 10).toLocaleString("ko-KR"); // man: 만 원 단위 (14.5)
 const NTH = ["첫째", "둘째", "셋째", "넷째", "다섯째"];
 const store = {
   get(k, d) { try { const v = localStorage.getItem("guide." + k); return v ? JSON.parse(v) : d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem("guide." + k, JSON.stringify(v)); } catch { /* 저장이 막힌 창에서도 쓸 수 있게 둔다 */ } }
 };
-/** 받침에 맞는 조사 붙이기: josa("도톤보리", "을", "를") */
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const credit = (id, R) => { const ph = PHOTO[id]; return ph ? `<a href="${esc(ph.page)}" target="_blank" rel="noopener">${esc(ph.by || "Wikimedia Commons")}</a>${ph.lic ? ` (${esc(ph.lic)})` : ""}${R.photoNote[id] ? ` · ${R.photoNote[id]}` : ""}` : ""; }; // 사진 찍은 사람과 이용 조건
 const firstLine = s => { const i = s.indexOf("요. "); return i < 0 ? s : s.slice(0, i + 2); }; // 소개글의 첫 문장만
+/** 받침에 맞는 조사 붙이기: josa("도톤보리", "을", "를") */
 function josa(word, a, b) {
   const w = word.replace(/\s*\([^)]*\)$/, ""), c = w.charCodeAt(w.length - 1) - 0xac00;
   return word + ((c >= 0 && c < 11172 ? c % 28 : /[013678]$/.test(w)) ? a : b);
@@ -68,7 +68,7 @@ function encode(o, sets) {
     sets.map(s => s.length ? list(s) : "").join("_") || "_", list(o.picks), list(o.foodPicks), list(o.skip || []), (o.seed || 0).toString(36)].join(".");
 }
 function decode(code) {
-  const v = String(code || "").split("."), R = DATA[v[0]];
+  const v = String(code || "").split("."), R = REGIONS.some(r => r.id === v[0] && r.ready) && DATA[v[0]];
   if (!R || v.length !== 10) return null;
   const by = {}, m = v[2].match(/^([1-9])([A-Z]{3})(.)(.)(.)(.)([01])(\d)$/), d = v[1].match(/^(\d\d)(\d\d)(\d\d)$/);
   R.sights.concat(R.foods).forEach(p => { by[p.k] = p.id; });
@@ -287,7 +287,8 @@ function make(r) {
   setScene(r.id, "make", season(R, d.start).fx); scrollTo(0, 0);
   app.innerHTML = `<main class="making" role="status"><h2>${r.name} 여행을<br>그리고 있어요</h2><ul>${["쉬는 날인 곳을 빼고 있어요", "가까운 곳끼리 묶고 있어요", "해 지는 시간에 맞추고 있어요", "맛집을 곁들이고 있어요"].map(t => `<li>${ico.ok}${t}</li>`).join("")}</ul></main>`;
   setTimeout(() => {
-    const plan = E.plan(R, d), code = encode(plan.opts, plan.days.map(x => x.ids)), g = draft.editing && Saved.all().find(x => x.id === draft.editing);
+    let plan; try { plan = E.plan(R, d); } catch (e) { console.error(e); toast("일정을 만들지 못했어요. 조건을 조금 바꿔서 다시 해 보세요."); showPick(r); return; }
+    const code = encode(plan.opts, plan.days.map(x => x.ids)), g = draft.editing && Saved.all().find(x => x.id === draft.editing);
     if (g) { redone = g.code === code ? null : { code, before: g.code }; g.code = code; Saved.save(g); } // '조건 바꾸기'로 왔으면 같은 가이드를 고친다
     setTimeout(() => { if (body.dataset.mode === "make") location.hash = "#/g/" + code; }, Math.max(0, (calm.matches ? 500 : 2300) - (performance.now() - t0)));
   }, 80);
@@ -564,6 +565,8 @@ document.addEventListener("change", e => {
 });
 
 document.addEventListener("error", e => { if (e.target.tagName === "IMG" && !e.target.src.startsWith("data:")) e.target.src = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="; }, true); // 사진을 못 받으면 빈 칸으로
+
+document.addEventListener("visibilitychange", () => { if (!document.hidden && today() !== TODAY) location.reload(); }); // 날이 바뀐 뒤 다시 열면 디데이를 새로 센다
 
 const TITLE = document.title;
 function route() {

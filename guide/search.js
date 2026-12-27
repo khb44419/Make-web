@@ -104,7 +104,7 @@ function show(h, nights) {
   if (h.kind === "like") return { ...base, t: `${r.name} ${likeName(h.like)}`, d: `${likeName(h.like)} 위주로 가이드 만들기`, like: h.like };
   if (h.kind === "who" || h.kind === "mix") {
     const likes = h.likes || [], trips = h.trips || [], w = h.who && CO.find(c => c.id === h.who).with, names = likes.map(likeName).join(", ");
-    return { ...base, t: `${trips.map(g => R.groups[g]).join(" · ") || r.name}${likes.length ? " " + likes.map(likeName).join(" · ") : ""}${len}`, d: `${w ? w + " 함께" + (names ? ", " : " 가는 ") : ""}${names ? names + " 위주로 " : ""}${w || names ? "가이드 만들기" : `${r.name}에 묵으면서 하루씩 다녀오기`}`, like: likes.join(","), trip: trips.join(","), who: h.who };
+    return { ...base, t: `${trips.map(g => R.groups[g]).join(" · ") || r.name}${likes.length ? " " + likes.map(likeName).join(" · ") : ""}${len}`, d: trips.length ? `${w ? w + " 함께, " : ""}${r.name}에 묵으면서 ${names ? names + " 위주로" : "하루씩"} 다녀오기` : `${w ? w + " 함께" + (names ? ", " : " 가는 ") : ""}${names ? names + " 위주로 " : ""}가이드 만들기`, like: likes.join(","), trip: trips.join(","), who: h.who };
   }
   if (h.kind === "place") {
     const p = h.p, z = R.zones[p.zone], g = R.groups[z.group].replace(" 시내", ""), food = isFood(R, p);

@@ -30,7 +30,13 @@
       "f-daruma": "꼬치튀김", "f-yaekatsu": "꼬치튀김", "f-sennariya": "믹스주스 과일주스", "f-okutan": "두부", "f-tsujiri": "녹차 빙수", "f-arabica": "응커피 퍼센트커피", "f-inarizushi": "초밥", "f-nakamura": "녹차젤리", "f-nakatanido": "떡 모찌",
       "f-daibutsupudding": "대불푸딩 나라푸딩", "f-shizuka": "가마메시", "f-roshoki": "고기만두 만두", "f-steakland": "스테이크 와규 소고기", "f-tansan": "탄산전병 과자"
     },
-    photoNote: { nintendo: "도쿄 매장에서 찍은 사진이에요", teamlab: "도쿄 팀랩에서 찍은 사진이에요", botanical: "낮에 찍은 식물원이에요. 밤에는 빛 작품이 켜져요", "f-nishimura": "기타노자카 지점이에요" }, // 다른 곳에서 찍은 사진이면 적는다
+    photoNote: { // 다른 곳에서 찍었거나 설명이 필요한 사진. 사진 출처 옆에 나온다
+      ...Object.fromEntries("f-wanaka f-mizuno f-meoto f-kiji f-hanadako f-okutan f-nishikifood f-inarizushi f-nakatanido f-daibutsupudding f-shizuka f-roshoki".split(" ").map(id => [id, "같은 음식을 찍은 참고 사진이에요"])),
+      nintendo: "도쿄 매장에서 찍은 사진이에요", teamlab: "도쿄 팀랩에서 찍은 사진이에요", solaniwa: "온천이 들어 있는 오사카 베이 타워예요",
+      pokedx: "9층에 매장이 있는 다이마루 건물이에요", kitahama: "기타하마에 있는 오사카 거래소 건물이에요", botanical: "낮에 찍은 식물원이에요. 밤에는 빛 작품이 켜져요",
+      "f-yaekatsu": "신세카이에서 찍은 쿠시카츠예요", "f-takomuseum": "오사카에서 찍은 타코야키예요", "f-butterbeer": "미국 해리포터 마을에서 찍은 사진이에요",
+      "f-nakazakicafe": "다른 카페에서 찍은 참고 사진이에요", "f-sennariya": "다른 가게의 믹스주스예요", "f-steakland": "고베에서 찍은 철판 스테이크예요", "f-nishimura": "기타노자카 지점이에요"
+    },
     bases: {
       namba: { name: "난바", desc: "도톤보리까지 걸어가요", airportMin: 50, airportText: "난카이 라피트 약 40분", airportYen: 1520 },
       umeda: { name: "우메다", desc: "교토 · 고베 가기 편해요", airportMin: 70, airportText: "JR 관공쾌속 약 1시간 10분", airportYen: 1180 }

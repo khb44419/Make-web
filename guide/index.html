@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-title" content="여행 가이드">
 <script>
   // 새 버전이 나왔으면 한 번만 새로고침해서 최신 화면으로 바꾼다. 고칠 때마다 아래 숫자, ?v=, version.txt 를 함께 올린다.
-  const APP_VERSION = "1";
+  const APP_VERSION = "2";
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.text() : APP_VERSION).then(v => {
     let tried = null; try { tried = sessionStorage.getItem("guideReloadedFor"); } catch {}
     if (v.trim() !== APP_VERSION && tried !== v.trim()) {
@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body data-mode="home">
 <div id="bg" class="bg" aria-hidden="true"></div>
@@ -36,13 +36,13 @@
 <div id="modal" class="modal" hidden><div class="veil" data-act="close"></div><section class="pop" role="dialog" aria-modal="true" tabindex="-1"></section></div>
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <noscript>이 페이지는 자바스크립트를 켜야 볼 수 있어요.</noscript>
-<script src="regions.js?v=1"></script>
-<script src="data/osaka.js?v=1"></script>
-<script src="photos.js?v=1"></script>
-<script src="search.js?v=1"></script>
-<script src="engine.js?v=1"></script>
-<script src="scenes.js?v=1"></script>
-<script src="fx.js?v=1"></script>
-<script src="app.js?v=1"></script>
+<script src="regions.js?v=2"></script>
+<script src="data/osaka.js?v=2"></script>
+<script src="photos.js?v=2"></script>
+<script src="search.js?v=2"></script>
+<script src="engine.js?v=2"></script>
+<script src="scenes.js?v=2"></script>
+<script src="fx.js?v=2"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>

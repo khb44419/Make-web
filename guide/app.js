@@ -14,7 +14,7 @@ const store = {
   set(k, v) { try { localStorage.setItem("guide." + k, JSON.stringify(v)); } catch { /* 저장이 막힌 창에서도 쓸 수 있게 둔다 */ } }
 };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-const credit = (id, R) => { const ph = PHOTO[id]; return ph ? `<a href="${esc(ph.page)}" target="_blank" rel="noopener">${esc(ph.by || "Wikimedia Commons")}</a>${ph.lic ? ` (${esc(ph.lic)})` : ""}${R.photoNote[id] ? ` · ${R.photoNote[id]}` : ""}` : ""; }; // 사진 찍은 사람과 이용 조건
+const credit = (id, R) => { const ph = PHOTO[id]; return ph ? `<a href="${esc(ph.page)}" target="_blank" rel="noopener">${esc(ph.by || "Wikimedia Commons")}</a>${ph.lic ? ` (${esc(ph.lic)})` : ""}${ph.crop ? " · 일부만 잘라 썼어요" : ""}${R.photoNote[id] ? ` · ${R.photoNote[id]}` : ""}` : ""; }; // 사진 찍은 사람과 이용 조건
 const firstLine = s => { const i = s.indexOf("요. "); return i < 0 ? s : s.slice(0, i + 2); }; // 소개글의 첫 문장만
 /** 받침에 맞는 조사 붙이기: josa("도톤보리", "을", "를") */
 function josa(word, a, b) {
@@ -352,7 +352,7 @@ const VIEW = {
     return `${far.length ? `<div class="warn">찜한 맛집 가운데 ${far.map(id => `<b>${G.S[id].name}</b>`).join(", ")} 동네는 코스에 없어요. 아래 ‘다른 동네 맛집’에서 볼 수 있어요.</div>` : ""}
       ${plan.days.map((d, i) => G.eats[i].length ? `<section class="fgrp"><h3>${NTH[i]} 날<small>${[...new Set(G.eats[i].map(f => zoneName(f.zone)))].join(", ")}</small></h3>${G.eats[i].map(f => card(f, d.date)).join("")}</section>` : "").join("")}
       ${rest.length ? `<section class="fgrp"><h3>다른 동네 맛집</h3>${Object.entries(by).map(([g, l]) => `<details class="fold"${far.some(id => l.some(f => f.id === id)) ? " open" : ""}><summary><div><span>${R.groups[g]}<small>${l.length}곳</small></span>${ico.down}</div></summary>${l.map(f => card(f)).join("")}</details>`).join("")}</section>` : ""}
-      <p class="fine">쉬는 날은 바뀔 수 있어요. 가기 전에 구글 지도에서 한 번 더 확인해 주세요. 사진 가운데 일부는 같은 종류의 음식을 찍은 참고 사진이에요.</p><button class="link" data-act="credit" data-id="${R.id}">사진 출처</button>`;
+      <p class="fine">쉬는 날은 바뀔 수 있어요. 가기 전에 구글 지도에서 한 번 더 확인해 주세요. 같은 음식을 찍은 참고 사진도 섞여 있어요. 어느 것인지는 사진 출처에 적어 두었어요.</p><button class="link" data-act="credit" data-id="${R.id}">사진 출처</button>`;
   },
   spot() {
     const { plan, R } = G, dayOf = {}; plan.days.forEach((d, i) => d.ids.forEach(id => { dayOf[id] = i + 1; }));
@@ -524,7 +524,7 @@ const ACT = {
   },
   credit(b) {
     const R = DATA[b.dataset.id];
-    openPop(`<h3>사진 출처</h3><p>위키미디어 공용에 있는 사진을 크기를 줄여서 썼어요. 이름을 누르면 원본을 볼 수 있어요.</p><ul class="cred">${R.sights.concat(R.foods).filter(p => PHOTO[p.id]).map(p => `<li><b>${p.name}</b>${credit(p.id, R)}</li>`).join("")}</ul>`, "사진 출처");
+    openPop(`<h3>사진 출처</h3><p>위키미디어 공용에 있는 사진을 크기를 줄여서 썼어요. 일부만 잘라 쓴 사진도 있어요. 이름을 누르면 원본을 볼 수 있어요.</p><ul class="cred">${R.sights.concat(R.foods).filter(p => PHOTO[p.id]).map(p => `<li><b>${p.name}</b>${credit(p.id, R)}</li>`).join("")}</ul>`, "사진 출처");
   },
   async share() {
     const o = G.plan.opts, url = location.href.split("#")[0] + "#/g/" + G.code, title = `${G.r.name} ${o.nights}박 ${o.nights + 1}일 여행 가이드`;

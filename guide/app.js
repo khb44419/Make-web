@@ -438,7 +438,7 @@ function change(di, add, cut, text) {
 }
 
 // ----- 지도 -----
-const DAYC = ["#d42f6b", "#2a78c8", "#d9811a", "#2a9068", "#8353c9", "#5f6b75", "#a8512a"];
+const DAYC = ["#d42f6b", "#2a78c8", "#b05d06", "#1f7f5a", "#8353c9", "#5f6b75", "#44508f"];
 let mapView = null, leaflet = null;
 function needLeaflet() {
   if (window.L) return Promise.resolve();

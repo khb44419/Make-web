@@ -1,159 +1,561 @@
 {
-"dotonbori": [
+"hozenji": [
 {
-"file": "Osaka Dotonbori Ebisu Bridge.jpg",
-"w": 2997,
-"h": 1993,
+"file": "Hozenji Yokocho at night.jpg",
+"w": 5312,
+"h": 2988,
 "lic": "CC BY-SA 3.0"
 },
 {
-"file": "Dotonbori, Osaka.jpg",
-"w": 2785,
-"h": 1852,
+"file": "Hozenji Yokocho 3Harudanji Kigou DSCN2798 20120205.JPG",
+"w": 2048,
+"h": 1536,
 "lic": "CC BY-SA 3.0"
 },
 {
-"file": "Dōtonbori at night, Osaka (19551420339).jpg",
-"w": 4896,
-"h": 3264,
-"lic": "CC BY 2.0"
+"file": "Hozenji Yokocho Kambi Kigou DSCN2797 20120205.JPG",
+"w": 2048,
+"h": 1536,
+"lic": "CC BY-SA 3.0"
 },
 {
-"file": "Sign, Dōtonbori, Osaka - Apr 18, 2019.jpg",
-"w": 6016,
-"h": 4016,
-"lic": "CC BY 2.0"
-}
-],
-"hozenji": [],
-"shinsaibashi": [
+"file": "Hozenji (Osaka Chuo-ku) Temple hdsr S5 24.jpg",
+"w": 5328,
+"h": 4000,
+"lic": "CC BY 4.0"
+},
 {
-"file": "Shinsaibashi-suji 201408.JPG",
-"w": 2500,
-"h": 2500,
-"lic": "CC BY-SA 4.0"
-}
-],
-"kuromon": [
-{
-"file": "黒門市場 2024(1).jpg",
-"w": 4032,
-"h": 3024,
+"file": "Osaka - Osaka194.jpg",
+"w": 5211,
+"h": 3474,
 "lic": "CC0"
+},
+{
+"file": "Doutombori 法善寺横丁 - panoramio (1).jpg",
+"w": 1540,
+"h": 1155,
+"lic": "CC BY 3.0"
+},
+{
+"file": "Nanba, Chuo Ward, Osaka, Osaka Prefecture 542-0076, Japan - panoramio.jpg",
+"w": 2592,
+"h": 1936,
+"lic": "CC BY-SA 3.0"
 }
 ],
-"yasaka": [],
+"shinsaibashi": [],
+"yasaka": [
+{
+"file": "Gozutenno tsunahiki.jpg",
+"w": 3013,
+"h": 1966,
+"lic": "Public domain"
+},
+{
+"file": "Namba-yasaka-jinja haiden1.jpg",
+"w": 3264,
+"h": 2448,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Namba-yasaka-jinja shishibutai.jpg",
+"w": 3264,
+"h": 2448,
+"lic": "CC BY-SA 3.0"
+}
+],
 "cruise": [],
 "amemura": [
+{
+"file": "American-Village -01-.jpg",
+"w": 1024,
+"h": 768,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Amemura - panoramio.jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 3.0"
+},
+{
+"file": "American-Village -02-.jpg",
+"w": 1024,
+"h": 768,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Amemura - panoramio (1).jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 3.0"
+},
 {
 "file": "Amerikamura 2014.jpg",
 "w": 1600,
 "h": 1200,
 "lic": "CC BY-SA 4.0"
+},
+{
+"file": "Amemura - panoramio (2).jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 3.0"
+},
+{
+"file": "Amemura - panoramio - DVMG.jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 3.0"
+},
+{
+"file": "BIG STEP, Amemura - panoramio.jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 3.0"
+},
+{
+"file": "Amemura - panoramio - DVMG (2).jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 3.0"
+},
+{
+"file": "Amemura - panoramio - DVMG (1).jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 3.0"
 }
 ],
 "denden": [
+{
+"file": "DendenTown-20080309-01.jpg",
+"w": 800,
+"h": 533,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "DendenTown-20080309-02.jpg",
+"w": 800,
+"h": 534,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "DendenTown-20080309-03.jpg",
+"w": 800,
+"h": 533,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Nansan-dori east view20100320.JPG",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 3.0"
+},
 {
 "file": "Nipponbashi Osaka Japan01-r.jpg",
 "w": 4000,
 "h": 2672,
 "lic": "CC BY 2.5"
-}
-],
-"pokedx": [],
-"donki": [],
-"skyb": [],
-"ggo": [],
-"hep": [
+},
 {
-"file": "HEP in 201409.JPG",
+"file": "Nipponbashi osaka02s3200.jpg",
 "w": 3200,
-"h": 2400,
+"h": 1800,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Takashimaya-Namba-East01.jpg",
+"w": 800,
+"h": 533,
+"lic": "CC BY-SA 3.0"
+}
+],
+"pokedx": [
+{
+"file": "DAIMARU KYŌTO MISE.jpg",
+"w": 2560,
+"h": 1920,
 "lic": "CC BY-SA 4.0"
-}
-],
-"nintendo": [
-{
-"file": "Nintendo TOKYO (52505483607).jpg",
-"w": 6000,
-"h": 4000,
-"lic": "CC BY 2.0"
 },
 {
-"file": "Nintendo Tokyo (PXL 20231220 022539971).jpg",
-"w": 4080,
-"h": 3072,
-"lic": "CC BY 4.0"
+"file": "DAIMARU Shinsaibashi Store Main Building.jpg",
+"w": 2560,
+"h": 1920,
+"lic": "CC BY-SA 4.0"
 },
 {
-"file": "Nintendo TOKYO (52506445795).jpg",
-"w": 6000,
-"h": 4000,
-"lic": "CC BY 2.0"
-}
-],
-"pokecenter": [],
-"nakazaki": [
+"file": "DAIMARU Shinsaibashi Store South Building.jpg",
+"w": 2560,
+"h": 1920,
+"lic": "CC BY-SA 4.0"
+},
 {
-"file": "Osaka-subway-T19-Nakazakicho-station-platform.jpg",
-"w": 2816,
-"h": 2112,
+"file": "Daimaru Kube Lobby View 2013.jpg",
+"w": 2272,
+"h": 1704,
 "lic": "CC BY 3.0"
 },
 {
-"file": "Osaka Metro Nakazakicho Station Entrance 3.jpg",
-"w": 2542,
-"h": 1896,
-"lic": "CC BY-SA 4.0"
-},
-{
-"file": "Osaka Subway Nakazakicho St.jpg",
-"w": 1800,
-"h": 1200,
-"lic": "CC BY-SA 3.0"
-},
-{
-"file": "Nakazakicho station platform.jpg",
-"w": 4000,
-"h": 3000,
-"lic": "CC BY-SA 4.0"
-},
-{
-"file": "Nakazakicho staion exit 2.jpg",
-"w": 2964,
-"h": 2420,
-"lic": "CC BY-SA 4.0"
-},
-{
-"file": "Nakazakicho platform26.jpg",
+"file": "Daimaru Kyoto B1 2025.JPG",
 "w": 4032,
 "h": 3024,
 "lic": "CC BY 4.0"
 },
 {
-"file": "Nakazakicho station platform 2006.jpg",
-"w": 1000,
-"h": 750,
+"file": "Daimaru Kyoto Basement entrance 2025.JPG",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Daimaru Kyoto Level 1 2025.JPG",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY 4.0"
+}
+],
+"donki": [],
+"skyb": [
+{
+"file": "Night view from Umeda Sky Building (south side) 20250830.jpg",
+"w": 6000,
+"h": 3375,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Night view out of the Umeda Sky Building.jpg",
+"w": 4608,
+"h": 3456,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Nishi-Umeda.jpg",
+"w": 1600,
+"h": 900,
 "lic": "CC BY-SA 3.0"
 },
 {
-"file": "Osaka Metro Nakazaki-cho Station Entrance 3.jpg",
-"w": 2546,
-"h": 1900,
+"file": "Osaka Umeda Sky Building Aussichtsplattform 1.jpg",
+"w": 4592,
+"h": 3448,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Umeda Sky Building - panoramic view.jpg",
+"w": 9739,
+"h": 3652,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Umeda Sky building 01.jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Night in Osaka(Umeda Sky Building-South).jpg",
+"w": 3264,
+"h": 2448,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Worm's-eye view of the Umeda Sky Building at night 20250830.jpg",
+"w": 6000,
+"h": 4000,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Night in Osaka(Umeda Sky Building-East).jpg",
+"w": 3264,
+"h": 2448,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Night in Osaka(Umeda Sky Building-West).jpg",
+"w": 3264,
+"h": 2448,
+"lic": "CC BY-SA 3.0"
+}
+],
+"ggo": [
+{
+"file": "GATE LANTHANUM 2025.JPG",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Umekita Park South Park, Rohto Heart Square Umekita, and Grand Green Osaka South Building.jpg",
+"w": 3863,
+"h": 2173,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Grand Green Osaka North Level 1.jpg",
+"w": 2272,
+"h": 1704,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Umekita Park South Park, Grand Green Osaka North Building, and The North Residence.jpg",
+"w": 3807,
+"h": 2141,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Grand Green Osaka North Level 2 inside.jpg",
+"w": 2272,
+"h": 1704,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Waterfall at Umekita no Mori seen from behind, Umekita Park.jpg",
+"w": 4096,
+"h": 3072,
+"lic": "CC0"
+},
+{
+"file": "Grand Green Osaka North Tower 20250831.jpg",
+"w": 6000,
+"h": 4000,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Umekita Garden Snowland.jpg",
+"w": 2502,
+"h": 1840,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Grand Green Osaka North covered area.jpg",
+"w": 2272,
+"h": 1704,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Umekita no Mori (Umekita Forest) and Umeda skyline from Hirameki no Michi, Grand Green Osaka.jpg",
+"w": 3699,
+"h": 2080,
+"lic": "CC BY 4.0"
+}
+],
+"hep": [
+{
+"file": "HEP-FIVE in 201409 001.JPG",
+"w": 3200,
+"h": 2000,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "HEP at Night in 201408.JPG",
+"w": 3200,
+"h": 2400,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "HEP in 201409.JPG",
+"w": 3200,
+"h": 2400,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "HEP Five Ferris Wheel.jpg",
+"w": 1000,
+"h": 660,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Osaka, hep navio 01.jpg",
+"w": 5472,
+"h": 3648,
+"lic": "CC BY 3.0"
+},
+{
+"file": "TOHO CINEMAS Umeda in 201409.JPG",
+"w": 3200,
+"h": 2000,
 "lic": "CC BY-SA 4.0"
 }
 ],
-"konjaku": [],
-"tenjinbashi": [],
-"nakanoshima": [
+"pokecenter": [
 {
-"file": "Osaka City Central Public Hall ao.jpg",
-"w": 5707,
-"h": 3805,
+"file": "At Jewel Changi, Singapore 2023 66.jpg",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Nintendo (New York, New York) (31406686067).jpg",
+"w": 5152,
+"h": 3864,
+"lic": "CC BY 2.0"
+},
+{
+"file": "PokeCenTokyo-Unionroom.JPG",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Pokemon store in Tokyo Station 01.jpg",
+"w": 3648,
+"h": 2736,
 "lic": "CC0"
+},
+{
+"file": "PokemonCenterNagoya.jpg",
+"w": 2048,
+"h": 1536,
+"lic": "Public domain"
+},
+{
+"file": "PokemonCenter Sapporo.jpg",
+"w": 1280,
+"h": 960,
+"lic": "CC BY 4.0"
+},
+{
+"file": "PokemonCenterTokyo-Hamamatsucho.JPG",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Nintendo World Store, nachts 20120224.jpg",
+"w": 4608,
+"h": 3072,
+"lic": "CC BY 2.0"
+},
+{
+"file": "PokemonCenterTokyo-Nihonbashi Pikachu.JPG",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "PokemonCenter Yokohama 2022.jpg",
+"w": 4032,
+"h": 2268,
+"lic": "CC BY 4.0"
 }
 ],
-"nakka": [],
+"nakazaki": [
+{
+"file": "Nakazakinishi - panoramio.jpg",
+"w": 2048,
+"h": 1536,
+"lic": "CC BY 3.0"
+},
+{
+"file": "Nakazakinishi, Tokaido Line - panoramio.jpg",
+"w": 2048,
+"h": 1536,
+"lic": "CC BY 3.0"
+}
+],
+"konjaku": [
+{
+"file": "Osaka Museum of Housing and Living in 2013.jpg",
+"w": 2560,
+"h": 1920,
+"lic": "Attribution"
+},
+{
+"file": "Museum of Housing and Living (Osaka Kita-ku) hdsr S5 25.jpg",
+"w": 5328,
+"h": 4000,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Museum of Housing and Living (Osaka Kita-ku) hdsr S5 05.jpg",
+"w": 5328,
+"h": 4000,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Museum of Housing and Living (Osaka Kita-ku) hdsr S5 19.jpg",
+"w": 5328,
+"h": 4000,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Museum of Housing and Living (Osaka Kita-ku) hdsr S5 09.jpg",
+"w": 5328,
+"h": 4000,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Museum of Housing and Living (Osaka Kita-ku) hdsr S5 22.jpg",
+"w": 5328,
+"h": 4000,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Museum of Housing and Living (Osaka Kita-ku) hdsr S5 07.jpg",
+"w": 5328,
+"h": 4000,
+"lic": "CC BY 4.0"
+}
+],
+"tenjinbashi": [
+{
+"file": "Tenjimbashi6 on Tenjimbashisuji-Mall.JPG",
+"w": 2560,
+"h": 1920,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Ôsaka - Tenjin-bashi-suji Shôten-gai.jpg",
+"w": 4128,
+"h": 3096,
+"lic": "CC BY-SA 3.0"
+}
+],
+"nakka": [
+{
+"file": "NAKKA.jpg",
+"w": 5712,
+"h": 4284,
+"lic": "CC0"
+},
+{
+"file": "Nakanoshima Museum of Art Atrium 2025.jpg",
+"w": 2272,
+"h": 1704,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Nakanoshima Museum of Art Level 1 Access 2025.jpg",
+"w": 2272,
+"h": 1704,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Nakanoshima Museum of Art Level 2 2025.JPG",
+"w": 2272,
+"h": 1704,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Nakanoshima Museum of Art Level 2 podium access 2025.jpg",
+"w": 2272,
+"h": 1704,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Nakanoshima Museum of Art Level 4 2025.JPG",
+"w": 2272,
+"h": 1704,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Nakanoshima Museum of Art Level 4 washroom 2025.JPG",
+"w": 2272,
+"h": 1704,
+"lic": "CC BY 4.0"
+}
+],
 "kitahama": [
 {
 "file": "Osaka Exchange.jpg",
@@ -162,558 +564,1760 @@
 "lic": "CC0"
 }
 ],
-"castle": [
+"castle": [],
+"harukas": [
 {
-"file": "Osaka Castle 03bs3200.jpg",
-"w": 3200,
-"h": 2133,
-"lic": "CC BY 2.5"
+"file": "Abeno Harukas Level 16 Sky Garden 2014.jpg",
+"w": 2248,
+"h": 1673,
+"lic": "CC BY 4.0"
 },
 {
-"file": "Mejiro (249340659).jpeg",
+"file": "Abeno Harukas Level 17 Office Lobby 2014.jpg",
+"w": 2022,
+"h": 1330,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Abeno Harukas SKY GARDEN 300 2014.jpg",
 "w": 2048,
-"h": 1367,
-"lic": "CC BY-SA 3.0"
+"h": 1360,
+"lic": "CC BY 4.0"
 },
 {
-"file": "Little Bird (249247317).jpeg",
+"file": "Abeno Harukas viewed from the Nakanoshima Festival Tower in 201510 001.JPG",
+"w": 3968,
+"h": 2976,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Itami harukas 01.jpg",
+"w": 5002,
+"h": 2812,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kntetsu Department Store B1 2014.jpg",
+"w": 2031,
+"h": 1339,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Kntetsu Department Store Level 12 Oaskatsu 2014.jpg",
 "w": 2048,
-"h": 1092,
-"lic": "CC BY-SA 3.0"
-},
+"h": 1360,
+"lic": "CC BY 4.0"
+}
+],
+"shitennoji": [
 {
-"file": "Osaka Castle 02bs3200.jpg",
-"w": 4167,
-"h": 2728,
-"lic": "CC BY 2.5"
-},
-{
-"file": "At Osaka Castle.JPG",
-"w": 3008,
-"h": 2000,
-"lic": "CC BY-SA 3.0"
-},
-{
-"file": "The Siege of Osaka Castle.jpg",
-"w": 12583,
-"h": 5608,
+"file": "Arial View of Shitennō-ji.jpg",
+"w": 1268,
+"h": 846,
 "lic": "Public domain"
 },
 {
-"file": "Osaka Castle Nishinomaru Garden April 2005.JPG",
-"w": 1280,
-"h": 960,
+"file": "Cinerary urn of Ina no Ōmura.jpg",
+"w": 2230,
+"h": 2048,
 "lic": "Public domain"
 },
 {
-"file": "Osaka Castle and Gokurakubashi Bridge.jpg",
-"w": 5707,
-"h": 3805,
-"lic": "CC0"
-}
-],
-"shinsekai": [
-{
-"file": "Shinsekai and Tsutenkaku at night 2019-04-12.jpg",
-"w": 4000,
-"h": 6000,
-"lic": "CC BY 2.0"
-}
-],
-"harukas": [],
-"shitennoji": [],
-"spaworld": [
-{
-"file": "SpaWorld.jpg",
-"w": 1600,
-"h": 1200,
-"lic": "CC BY-SA 3.0"
-}
-],
-"kaiyukan": [],
-"tempozan": [],
-"solaniwa": [],
-"usj": [
-{
-"file": "Universal Studios Japan 2019,08.jpg",
-"w": 5161,
-"h": 3871,
-"lic": "CC0"
+"file": "Fan paper album Shitennoji2.JPG",
+"w": 1220,
+"h": 721,
+"lic": "Public domain"
 },
 {
-"file": "Super Nintendo World Entrance 5th Anniversary decoration at Universal Studios Japan.jpg",
+"file": "Fan paper album Shitennoji3.JPG",
+"w": 1299,
+"h": 747,
+"lic": "Public domain"
+},
+{
+"file": "Heishi Shorin Ken.jpg",
+"w": 1354,
+"h": 453,
+"lic": "Public domain"
+},
+{
+"file": "Seven stars sword Sitenoji rotated.jpg",
+"w": 2352,
+"h": 768,
+"lic": "Public domain"
+},
+{
+"file": "Shitenno-ji, Rokuji-do.jpg",
+"w": 5990,
+"h": 3960,
+"lic": "CC0"
+}
+],
+"kaiyukan": [
+{
+"file": "Kaiyukan Manta and Whale shark.JPG",
 "w": 4000,
 "h": 3000,
 "lic": "CC0"
 },
 {
-"file": "Super Nintendo World in Universal Studios Japan (53851790346).jpg",
-"w": 19992,
-"h": 9546,
-"lic": "CC BY-SA 2.0"
+"file": "KaiyukanOsakaAquariumRay.jpg",
+"w": 2500,
+"h": 1667,
+"lic": "CC BY 2.0"
 },
 {
-"file": "Super Nintendo World Entrance.jpg",
-"w": 5184,
-"h": 3456,
-"lic": "CC BY-SA 2.0"
-},
-{
-"file": "USJ Super Nintendo World overview.jpg",
+"file": "Kaiyūkan.jpg",
 "w": 4032,
 "h": 3024,
+"lic": "CC0"
+},
+{
+"file": "Whale-shark kayukan01.JPG",
+"w": 4288,
+"h": 2848,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Osaka Aquarium \"Kaiyukan\" 20190201.jpg",
+"w": 3961,
+"h": 2971,
 "lic": "CC BY-SA 4.0"
 },
 {
-"file": "Super Nintendo World Theme Park at USJ Osaka Evening Sky.jpg",
-"w": 4032,
-"h": 2538,
+"file": "Osaka Kaiyukan04s3000.jpg",
+"w": 3000,
+"h": 2000,
+"lic": "CC BY 2.5"
+},
+{
+"file": "The spectacular Whale shark (6453177275).jpg",
+"w": 3872,
+"h": 2592,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Osaka Kaiyukan01s3872.jpg",
+"w": 3872,
+"h": 2592,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Osaka Kaiyukan09s3072.jpg",
+"w": 3072,
+"h": 2048,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Two whale-sharks kayukan.JPG",
+"w": 4269,
+"h": 2454,
+"lic": "CC BY-SA 3.0"
+}
+],
+"tempozan": [],
+"solaniwa": [],
+"sumiyoshi": [
+{
+"file": "Daikai-jinja, heiden-1.jpg",
+"w": 5972,
+"h": 3930,
+"lic": "CC0"
+},
+{
+"file": "EmpressJinguInKorea.jpg",
+"w": 2876,
+"h": 1466,
+"lic": "Public domain"
+},
+{
+"file": "Hideyori Toyotomi.jpg",
+"w": 824,
+"h": 644,
+"lic": "Public domain"
+},
+{
+"file": "Japanese envoy to Tang Dynasty China ship 2010.jpg",
+"w": 2000,
+"h": 1500,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Kamikamogawa Sumiyoshi Jinja 03.JPG",
+"w": 4288,
+"h": 2848,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Osaka-zu byobu Sumiyoshi jinjja.jpg",
+"w": 800,
+"h": 533,
+"lic": "Public domain"
+},
+{
+"file": "Shogon-jodoji, hondou.jpg",
+"w": 5936,
+"h": 3878,
+"lic": "CC0"
+}
+],
+"botanical": [
+{
+"file": "Nagai Botanical Garden, Oike Pond and Bridge 001.jpg",
+"w": 5403,
+"h": 3602,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Nagai Botanical Garden Osaka Japan03-r.jpg",
+"w": 5472,
+"h": 3648,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Nagai Botanical Garden Osaka Japan08-r.jpg",
+"w": 5472,
+"h": 3648,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Nagai Botanical Garden Osaka Japan09-r.jpg",
+"w": 5472,
+"h": 3648,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Nemophila field at Nagai Botanical Garden.jpg",
+"w": 5712,
+"h": 4284,
+"lic": "CC0"
+}
+],
+"expo70": [
+{
+"file": "EXPO '70 PAVILION bekkan 2.jpg",
+"w": 4128,
+"h": 3096,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Omatsuri-hiroba stereo.jpg",
+"w": 1356,
+"h": 1164,
+"lic": "Attribution"
+},
+{
+"file": "Osaka Expo'70 Korean Pavilion.jpg",
+"w": 3072,
+"h": 2048,
 "lic": "CC BY-SA 2.0"
 },
 {
-"file": "Peach'sCastle at Universal Studios Japan 20220814.jpg",
-"w": 1684,
-"h": 1684,
-"lic": "CC0"
+"file": "太陽の塔と逗子海岸.jpg",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY-SA 4.0"
 }
 ],
-"sumiyoshi": [
-{
-"file": "Sumiyoshi-taisha, keidai-2.jpg",
-"w": 6004,
-"h": 3980,
-"lic": "CC0"
-}
-],
-"botanical": [],
-"expo70": [],
 "cupnoodle": [
 {
 "file": "240810 Cupnoodles Museum Osaka Ikeda Ikeda Osaka pref Japan01s3.jpg",
 "w": 5472,
 "h": 3648,
 "lic": "CC BY-SA 4.0"
+},
+{
+"file": "Instant ramen mus 01.jpg",
+"w": 800,
+"h": 533,
+"lic": "CC BY-SA 3.0"
 }
 ],
-"katsuoji": [
+"rinku": [
 {
-"file": "Daruma at Katsuō-ji temple overlooking Minoh, Osaka.jpg",
-"w": 3903,
-"h": 2602,
-"lic": "CC BY-SA 4.0"
-},
-{
-"file": "Katsuo-ji daruma 07.jpg",
-"w": 2272,
-"h": 1704,
-"lic": "CC BY 2.0"
-},
-{
-"file": "Daruma dolls at Katsuo-ji 20100102.jpg",
-"w": 2144,
-"h": 1424,
-"lic": "CC BY 2.0"
-},
-{
-"file": "Daruma at Katsuō-ji temple overlooking pond.jpg",
-"w": 3036,
-"h": 2301,
-"lic": "CC BY-SA 4.0"
-},
-{
-"file": "Daruma Dolls at Katsuō-ji in 2024 Osaka Japan by Don Ramey Logan.jpg",
-"w": 11648,
-"h": 8736,
-"lic": "CC BY-SA 4.0"
-},
-{
-"file": "Katsuō-ji (Minoh Osaka) Temple hdsr S5 da22.jpg",
-"w": 5328,
-"h": 4000,
-"lic": "CC BY 4.0"
-}
-],
-"rinku": [],
-"inari": [
-{
-"file": "Fushimiinari-taisha, gehaiden-1.jpg",
-"w": 6016,
-"h": 4000,
-"lic": "CC0"
-}
-],
-"kiyomizu": [],
-"sannenzaka": [
-{
-"file": "Hokanji Kyoto01n4272.jpg",
-"w": 2848,
-"h": 4272,
+"file": "Rinku premium outlets01s3200.jpg",
+"w": 3872,
+"h": 2592,
 "lic": "CC BY 2.5"
 },
 {
-"file": "Pedestrian road with pavements and paper umbrellas, Higashiyama-ku, Kyoto, Japan, early morning.jpg",
-"w": 6438,
-"h": 4292,
+"file": "Rinku premium outlets02s3200.jpg",
+"w": 3720,
+"h": 2480,
+"lic": "CC BY 2.5"
+}
+],
+"inari": [
+{
+"file": "Fushimi Inari-taisha Otabisho, Hoanden.jpg",
+"w": 5568,
+"h": 3712,
+"lic": "CC0"
+},
+{
+"file": "Fushimi Inari-taisha Otabisho, Otabiden.jpg",
+"w": 5568,
+"h": 3712,
+"lic": "CC0"
+},
+{
+"file": "Fushimi Inari-taisha Otabisho, shaden.jpg",
+"w": 5568,
+"h": 3712,
+"lic": "CC0"
+},
+{
+"file": "Fushimi Inari-taisha Otabisho, torii.jpg",
+"w": 5341,
+"h": 3555,
+"lic": "CC0"
+},
+{
+"file": "Fushimi Inari-taisha Shintô Shrine - Kumataka-sha Shintô Shrine - Inside.jpg",
+"w": 4128,
+"h": 3096,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Fushimi Inari-taisha Shintô Shrine - Naka-no-yashiro Shintô Shrine.jpg",
+"w": 4128,
+"h": 3096,
 "lic": "CC BY-SA 4.0"
 },
 {
-"file": "Gion - Nineizaka (Ninenzaka), Kyoto, Japan (48923272228).jpg",
-"w": 5601,
-"h": 3734,
+"file": "Fushimi Inari Shrine, Kyoto, Panorama, Kyoto Prefecture, Japan - panoramio.jpg",
+"w": 1024,
+"h": 928,
+"lic": "CC BY 3.0"
+}
+],
+"kiyomizu": [
+{
+"file": "Japan Kyoto KiyoMizuDera entrance DSC00604.jpg",
+"w": 2592,
+"h": 1728,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Four ladies wearing a yukata in front of the North Gate of Kiyomizu-dera temple Kyoto Japan.jpg",
+"w": 5839,
+"h": 3893,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Jyojyuin.jpg",
+"w": 1560,
+"h": 1170,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kiyomizu-dera, Kyoto, November 2016 -01.jpg",
+"w": 5852,
+"h": 3601,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kiyomizu-dera,Kita sou mon.JPG",
+"w": 4830,
+"h": 3026,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kiyomizu-dera, Kyoto, November 2016 -06.jpg",
+"w": 5756,
+"h": 3362,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kiyomizu-dera,Nioumon.JPG",
+"w": 2500,
+"h": 1731,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kiyomizu-dera, Kyoto, November 2016 -02.jpg",
+"w": 5659,
+"h": 3738,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Interior view of the Buddhist temple Amidado with a golden statue of the Buddha seated Kiyomizu-dera Kyoto Japan.jpg",
+"w": 5025,
+"h": 4020,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kiyomizu-dera3.jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY-SA 3.0"
+}
+],
+"gion": [
+{
+"file": "Gion Hanamikôji-dôri.jpg",
+"w": 4128,
+"h": 3096,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Hanamikoji-dori.jpg",
+"w": 1024,
+"h": 682,
+"lic": "CC BY 2.0"
+}
+],
+"nishiki": [
+{
+"file": "Chicken shop by Hidehiro Komatsu in Kyoto.jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Nishiki market Kyoto hdsr 2019 06 02 9999 31.jpg",
+"w": 5184,
+"h": 3456,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Confectionery shop and eel shop by Hidehiro Komatsu.jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Tsukemono shop by collinox in Nishiki Ichiba, Kyoto.jpg",
+"w": 3872,
+"h": 2592,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Fish shop by ellievanhoutte in Nishiki-ichiba, Kyoto.jpg",
+"w": 800,
+"h": 553,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Hirousu in Nishiki market, Kyoto.JPG",
+"w": 3648,
+"h": 2736,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kintoki ninjin by titanium22 in Nishiki Ichiba, Kyoto.jpg",
+"w": 3008,
+"h": 2000,
 "lic": "CC BY-SA 2.0"
 },
 {
-"file": "Gion - Nineizaka (Ninenzaka), Kyoto, Japan (48923334473).jpg",
-"w": 6000,
-"h": 4000,
-"lic": "CC BY-SA 2.0"
+"file": "Nishiki market 2024 Dec 31 various.jpeg",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY 4.0"
 },
 {
-"file": "Gion - Nineizaka (Ninenzaka), Kyoto, Japan (48923805211).jpg",
-"w": 5549,
-"h": 3699,
-"lic": "CC BY-SA 2.0"
+"file": "Kitchen knife blacksmith sharpening by EverJean in Kyoto.jpg",
+"w": 800,
+"h": 600,
+"lic": "CC BY 2.0"
 },
 {
-"file": "Gion - Nineizaka (Ninenzaka), Kyoto, Japan (48924001702).jpg",
-"w": 6000,
-"h": 4000,
-"lic": "CC BY-SA 2.0"
-},
-{
-"file": "Gion - Nineizaka (Ninenzaka), Kyoto, Japan (48923807891).jpg",
-"w": 6000,
-"h": 4000,
+"file": "Nishiki Market, Kyoto (53970899359).jpg",
+"w": 8768,
+"h": 6328,
 "lic": "CC BY-SA 2.0"
 }
 ],
-"gion": [],
-"nishiki": [],
 "arashiyama": [
+{
+"file": "2021 Sagano Bamboo forest in Arashiyama, Kyoto, Japan.jpg",
+"w": 3837,
+"h": 2622,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Aerial panorama of Arashiyama (嵐山).jpg",
+"w": 8192,
+"h": 3308,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Arashiyama, Kyoto (11298863835).jpg",
+"w": 6000,
+"h": 4000,
+"lic": "CC BY-SA 2.0"
+},
 {
 "file": "Arashiyama (8741759830).jpg",
 "w": 4928,
 "h": 3264,
 "lic": "CC BY 2.0"
-}
-],
-"tenryuji": [],
-"torokko": [],
-"kinkaku": [
-{
-"file": "Kinkaku-ji 2015.JPG",
-"w": 2500,
-"h": 1701,
-"lic": "CC BY-SA 4.0"
-}
-],
-"ginkaku": [
-{
-"file": "Ginkakuji Kyoto03-r.jpg",
-"w": 3360,
-"h": 2240,
-"lic": "CC BY 2.5"
-}
-],
-"nijo": [],
-"teamlab": [],
-"byodoin": [],
-"nmuseum": [
-{
-"file": "Nintendo Museum Entrance.jpg",
-"w": 3302,
-"h": 1960,
-"lic": "CC BY-SA 4.0"
 },
 {
-"file": "Nintendo ニンテンドーミュージアム着いた！ (55578677986).jpg",
-"w": 5712,
-"h": 4284,
-"lic": "CC BY 4.0"
-},
-{
-"file": "Nintendo Gameboy in doos, met adapter en snoer, doosje, extra accu en loep, objectnr 87577-A-F(1).JPG",
-"w": 3872,
-"h": 2592,
-"lic": "CC BY-SA 3.0"
-}
-],
-"narapark": [
-{
-"file": "Five-storied Pagoda, Kofuku-ji - Nara, Japan - DSC07497.jpg",
-"w": 4202,
-"h": 3173,
-"lic": "CC0"
-}
-],
-"todaiji": [],
-"kasuga": [],
-"naramachi": [],
-"kitano": [
-{
-"file": "Kobe City Thomas House.jpg",
-"w": 5170,
-"h": 3709,
-"lic": "CC BY-SA 4.0"
-}
-],
-"harbor": [],
-"porttower": [],
-"nankin": [],
-"herb": [],
-"arima": [
-{
-"file": "170811 Rokko-Arima Ropeway Kobe Japan00n.jpg",
-"w": 2907,
-"h": 1938,
-"lic": "CC BY 2.5"
-}
-],
-"atoa": [],
-"himeji": [],
-"f-wanaka": [
-{
-"file": "Takoyaki by yomi955.jpg",
-"w": 800,
-"h": 600,
-"lic": "CC BY 2.0"
-}
-],
-"f-mizuno": [],
-"f-kinryu": [],
-"f-551": [
-{
-"file": "Nikuman.jpg",
-"w": 960,
-"h": 1280,
-"lic": "CC BY-SA 2.0"
-},
-{
-"file": "Hourai butaman.jpg",
-"w": 965,
-"h": 724,
-"lic": "CC BY-SA 4.0"
-}
-],
-"f-rikuro": [
-{
-"file": "Soufflé-style cheesecake 001.jpg",
-"w": 3797,
-"h": 2848,
-"lic": "CC0"
-}
-],
-"f-jiyuken": [],
-"f-hokkyoku": [],
-"f-meoto": [
-{
-"file": "Japanese shiruko with rice cake.JPG",
-"w": 3072,
-"h": 2304,
-"lic": "CC BY-SA 4.0"
-}
-],
-"f-kiji": [
-{
-"file": "Okonomiyaki 001.jpg",
-"w": 6000,
-"h": 4000,
-"lic": "CC BY 2.0"
-}
-],
-"f-hanadako": [],
-"f-timeout": [],
-"f-ikayaki": [],
-"f-daruma": [
-{
-"file": "KushikatsuDaruma01.jpg",
-"w": 1200,
-"h": 900,
-"lic": "CC BY-SA 3.0"
-}
-],
-"f-yaekatsu": [
-{
-"file": "Charcoal broiled Ayu.JPG",
-"w": 3008,
-"h": 2000,
-"lic": "CC BY 2.5"
-},
-{
-"file": "JOH 8481 - Raku.jpg",
-"w": 4500,
-"h": 2994,
-"lic": "CC BY-SA 2.0"
-},
-{
-"file": "JOH 8480 - Raku.jpg",
-"w": 4500,
-"h": 2994,
-"lic": "CC BY-SA 2.0"
-},
-{
-"file": "JOH 8475 - Raku.jpg",
-"w": 4500,
-"h": 2994,
-"lic": "CC BY-SA 2.0"
-},
-{
-"file": "Kushiyaki on a plate - September 2014.jpg",
-"w": 2592,
-"h": 1936,
-"lic": "CC BY 3.0"
-},
-{
-"file": "JOH 8441 - Raku.jpg",
-"w": 4500,
-"h": 2994,
-"lic": "CC BY-SA 2.0"
-}
-],
-"f-sennariya": [],
-"f-naniwa": [
-{
-"file": "Osaka Seven-Seas-Mariner02n3200.jpg",
-"w": 3200,
-"h": 2142,
-"lic": "CC BY 2.5"
-}
-],
-"f-kinopio": [
-{
-"file": "Lunch at Kinopio's Cafe.jpg",
-"w": 5712,
-"h": 4284,
-"lic": "CC BY-SA 4.0"
-}
-],
-"f-butterbeer": [
-{
-"file": "Wizarding World of Harry Potter - Butterbeer cart (5013698123).jpg",
-"w": 1600,
-"h": 1200,
-"lic": "CC BY 2.0"
-},
-{
-"file": "Wizarding World of Harry Potter - Hogsmeade (Butterbeer vendor) (5013545239).jpg",
-"w": 1600,
-"h": 1200,
-"lic": "CC BY 2.0"
-},
-{
-"file": "Wizarding World of Harry Potter - a toast to the giant Butterbeer cart keg (5014304402).jpg",
-"w": 1600,
-"h": 1200,
-"lic": "CC BY 2.0"
-},
-{
-"file": "Wizarding World of Harry Potter - Hog's Head pub beverages (5014156760).jpg",
-"w": 1600,
-"h": 1200,
-"lic": "CC BY 2.0"
-}
-],
-"f-takomuseum": [],
-"f-joterrace": [],
-"f-okutan": [
-{
-"file": "Yudōfu 001.jpg",
-"w": 3008,
-"h": 2000,
-"lic": "CC BY 2.0"
-},
-{
-"file": "Yudofu meal set in Kyoto.jpg",
-"w": 3033,
-"h": 2253,
-"lic": "CC BY-SA 4.0"
-},
-{
-"file": "Yudofu in the morning.jpg",
-"w": 1701,
-"h": 1653,
-"lic": "CC BY 2.0"
-},
-{
-"file": "Breakfast at Tamahan Ryokan, Kyoto.jpg",
-"w": 3404,
-"h": 2004,
+"file": "Arashiyama Station.JPG",
+"w": 4592,
+"h": 3056,
 "lic": "CC BY-SA 3.0"
 },
 {
-"file": "Yudofu (13238048184).jpg",
-"w": 4104,
-"h": 2736,
-"lic": "CC BY 2.0"
+"file": "Arashiyama district Aerial photograph.1987.jpg",
+"w": 5907,
+"h": 4271,
+"lic": "Attribution"
 },
 {
-"file": "250201 Ryoan-ji Kyoto Japan42s3.jpg",
+"file": "Horinji Kyoto.jpg",
+"w": 1632,
+"h": 1224,
+"lic": "Public domain"
+}
+],
+"tenryuji": [
+{
+"file": "250208 Tenryu-ji Kyoto Japan01s3.jpg",
 "w": 5472,
 "h": 3648,
 "lic": "CC BY-SA 4.0"
 },
 {
-"file": "150207 Ryoan-ji Kyoto Japan30s3.jpg",
-"w": 6000,
-"h": 4000,
+"file": "Kiyomizu-dera in Kyoto-r.jpg",
+"w": 3264,
+"h": 2176,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Tenryuji (Kyoto) Tahoden.JPG",
+"w": 4320,
+"h": 3240,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Tenryuji Kyoto.jpg",
+"w": 3648,
+"h": 2056,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Tenryuji Kyoto02s3s4500.jpg",
+"w": 4500,
+"h": 3000,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Tenryuji Kyoto36n4500.jpg",
+"w": 4500,
+"h": 3000,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Tenryuji Kyoto37n4380.jpg",
+"w": 4380,
+"h": 2920,
+"lic": "CC BY 2.5"
+}
+],
+"torokko": [
+{
+"file": "1991-4-sagano-sk100-1.jpg",
+"w": 2592,
+"h": 1728,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "A part of D51 603 at 19th century hall at Torokko Saga station backside.jpg",
+"w": 4608,
+"h": 3456,
+"lic": "CC0"
+},
+{
+"file": "C56 98 at 19th century hall at Torokko Saga station.jpg",
+"w": 4608,
+"h": 3456,
+"lic": "CC0"
+},
+{
+"file": "C58 48 at 19th century hall at Torokko Saga station.jpg",
+"w": 4608,
+"h": 3456,
+"lic": "CC0"
+},
+{
+"file": "D5151 at Torokko Saga Station.jpg",
+"w": 3264,
+"h": 2448,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Monuments in front of 19th century hall.jpg",
+"w": 4608,
+"h": 3456,
+"lic": "CC0"
+},
+{
+"file": "SaganoTOROCCO-SK200-1.JPG",
+"w": 2592,
+"h": 1944,
+"lic": "CC BY-SA 3.0"
+}
+],
+"nijo": [
+{
+"file": "20100717 Kyoto Nijo Castle Garden 2714.jpg",
+"w": 4288,
+"h": 2848,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "At Kyoto 2024 064.jpg",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Buddhist temple in Kyoto (4).JPG",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Castello nijo 03 ohiroma ichi-no-ma.JPG",
+"w": 2076,
+"h": 1731,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Hommaru Garden of Nijo Castle.JPG",
+"w": 3264,
+"h": 2448,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Hommaru Garden of Nijo Castle 2.JPG",
+"w": 3264,
+"h": 2448,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Ishigaki of Old Nijo castle in Kyoto Gyoen.jpg",
+"w": 5653,
+"h": 3759,
+"lic": "CC0"
+}
+],
+"teamlab": [
+{
+"file": "TeamLab Borderless Azabudai Hills.jpg",
+"w": 3852,
+"h": 2889,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Photos at teamlab planets tokyo.jpg",
+"w": 4032,
+"h": 2268,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Teamlab toyosu.jpg",
+"w": 4000,
+"h": 3000,
+"lic": "CC0"
+},
+{
+"file": "TeamLab Planets Tokyo.jpg",
+"w": 4000,
+"h": 3000,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Japan 2024-04-28 (53893216325).jpg",
+"w": 6064,
+"h": 4040,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Japan 2024-04-28 (53891884372).jpg",
+"w": 6064,
+"h": 4040,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Japan 2024-04-28 (53893216070).jpg",
+"w": 6064,
+"h": 4040,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Japan 2024-04-28 (53892804916).jpg",
+"w": 6064,
+"h": 4040,
+"lic": "CC BY 2.0"
+}
+],
+"byodoin": [
+{
+"file": "10JPY.JPG",
+"w": 800,
+"h": 400,
+"lic": "Public domain"
+},
+{
+"file": "Phoenix Hall, Byodo-in, November 2016 -01.jpg",
+"w": 5377,
+"h": 2812,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "ByodoinHououZou.jpg",
+"w": 801,
+"h": 634,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Phoenix Hall, Byodo-in, November 2016 -02.jpg",
+"w": 4980,
+"h": 2849,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Byodoin Phoenix Hall Uji 2009.jpg",
+"w": 4592,
+"h": 3056,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Byōdō-in, Phoenix Hall.jpg",
+"w": 5616,
+"h": 3744,
+"lic": "CC0"
+},
+{
+"file": "Byodoin Uji Kyoto06s3s4592.jpg",
+"w": 4592,
+"h": 3056,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Byodo-in Uji01pbs2640.jpg",
+"w": 4530,
+"h": 3020,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Byodoin Uji Kyoto09n4380.jpg",
+"w": 4380,
+"h": 2920,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Phoenix Hall, Byodo-in 20160728-2.jpg",
+"w": 5184,
+"h": 3456,
 "lic": "CC BY-SA 4.0"
 }
 ],
-"f-tsujiri": [
+"narapark": [
 {
-"file": "パフェ (32494499190).jpg",
-"w": 4912,
-"h": 3264,
+"file": "Farsari, Adolfo (1841-1898) - F48 - Park, Nara.jpg",
+"w": 800,
+"h": 627,
+"lic": "Public domain"
+},
+{
+"file": "Five-storied Pagoda, Kofuku-ji - Nara, Japan - DSC07497.jpg",
+"w": 4202,
+"h": 3173,
+"lic": "CC0"
+},
+{
+"file": "Kasuga Taisha Deer Dehorning 1953-11-17.jpg",
+"w": 1187,
+"h": 824,
+"lic": "Public domain"
+},
+{
+"file": "Nara (5899116949).jpg",
+"w": 2816,
+"h": 2112,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Nara (5899117525).jpg",
+"w": 2816,
+"h": 2112,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Nara (5899118365).jpg",
+"w": 2816,
+"h": 2112,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Nara Japan 1.jpg",
+"w": 3072,
+"h": 2304,
+"lic": "CC BY-SA 3.0"
+}
+],
+"todaiji": [
+{
+"file": "200604 Model of Todaiji Kondo of its foundation.jpg",
+"w": 7360,
+"h": 4140,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Daibutsu-den in Todaiji Nara01bs3200.jpg",
+"w": 3200,
+"h": 2130,
+"lic": "CC BY 2.5"
+},
+{
+"file": "200604 Model of Todaiji Kondo rebuilt in the Kamakura period.jpg",
+"w": 7360,
+"h": 4140,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Daibutsu Grand bouddha - Tōdai-ji - Nara.jpg",
+"w": 5710,
+"h": 3807,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "200730 Model of the garan of Todaiji seen from north side.jpg",
+"w": 7360,
+"h": 4140,
+"lic": "CC0"
+},
+{
+"file": "Daibutsu Engi Emaki (Todaiji).jpg",
+"w": 1793,
+"h": 880,
+"lic": "Public domain"
+},
+{
+"file": "Furukawa Pavilion.jpg",
+"w": 3072,
+"h": 2048,
+"lic": "CC BY-SA 2.0"
+},
+{
+"file": "Big hand of Buddharupa of Vairocana in Todaiji Temple.JPG",
+"w": 3264,
+"h": 2448,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Honbokyoko Todaiji.jpg",
+"w": 1314,
+"h": 806,
+"lic": "Public domain"
+},
+{
+"file": "Daibutsu of Todaiji 2.jpg",
+"w": 1024,
+"h": 768,
+"lic": "CC BY 3.0"
+}
+],
+"kasuga": [
+{
+"file": "2018 Ichi-no-Torii of Kasuga-taisha.jpg",
+"w": 4500,
+"h": 3000,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kashiwa mimizuku koshigatana koshirae at Kasuga-taisha.jpg",
+"w": 1621,
+"h": 242,
+"lic": "Public domain"
+},
+{
+"file": "Kasuga-taisha, Enomoto-jinja, shaden.jpg",
+"w": 5554,
+"h": 3692,
+"lic": "CC0"
+},
+{
+"file": "Kasuga-taisha, Hongu-jinja, youhaijo.jpg",
+"w": 5566,
+"h": 3710,
+"lic": "CC0"
+},
+{
+"file": "Kasuga-taisha, Kii-jinja, honden.jpg",
+"w": 5566,
+"h": 3710,
+"lic": "CC0"
+},
+{
+"file": "Kasuga-taisha, Mizuya-jinja, honden.jpg",
+"w": 5544,
+"h": 3676,
+"lic": "CC0"
+},
+{
+"file": "Kasuga-taisha, Wakamiya-jinja, haiden.jpg",
+"w": 5568,
+"h": 3712,
+"lic": "CC0"
+}
+],
+"naramachi": [],
+"harbor": [
+{
+"file": "Hankyu Kobe store01s3s3660.jpg",
+"w": 3660,
+"h": 2440,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Harborland06s3200.jpg",
+"w": 3200,
+"h": 1800,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Harborland Kobe Japan01-r.jpg",
+"w": 4000,
+"h": 2672,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Harvor-land-from-Kobe-Port-Tower.jpg",
+"w": 1632,
+"h": 1224,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Kobe-meijitenno-goyotei.JPG",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Kobe Mosaic06s4s3200.jpg",
+"w": 4200,
+"h": 2800,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Kobe harbor walk02s3872.jpg",
+"w": 3872,
+"h": 2592,
+"lic": "CC BY 2.5"
+}
+],
+"porttower": [
+{
+"file": "Kobe-meriken-park.jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Kobe nakatottei07s3200.jpg",
+"w": 3200,
+"h": 1800,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Kobe port tower and Nihonmaru replica.jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Kobekaiyohakubutsukan2.JPG",
+"w": 1399,
+"h": 803,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Port Tower under renovation.jpg",
+"w": 2164,
+"h": 1623,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Port of Kobe01s3780.jpg",
+"w": 3780,
+"h": 1260,
+"lic": "CC BY 2.5"
+},
+{
+"file": "リニューアル後の神戸ポートタワー.jpg",
+"w": 4032,
+"h": 2268,
+"lic": "CC0"
+}
+],
+"nankin": [
+{
+"file": "Chinatown：神戸南京町 - panoramio.jpg",
+"w": 720,
+"h": 480,
+"lic": "CC BY 3.0"
+},
+{
+"file": "南京町・西安門 - panoramio (1).jpg",
+"w": 3648,
+"h": 2736,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "南京町・長安門 - panoramio.jpg",
+"w": 3648,
+"h": 2736,
+"lic": "CC BY-SA 3.0"
+}
+],
+"herb": [
+{
+"file": "Shin kobe ropeway05s3200.jpg",
+"w": 3200,
+"h": 1800,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Shin kobe ropeway01s3200.jpg",
+"w": 3200,
+"h": 2142,
+"lic": "CC BY 2.5"
+},
+{
+"file": "121208 Kobe-Nunobiki ropeway Kobe Hyogo pref Japan05s3.jpg",
+"w": 3999,
+"h": 2666,
+"lic": "CC BY 2.5"
+},
+{
+"file": "121208 Kobe-Nunobiki ropeway Kobe Hyogo pref Japan01s3.jpg",
+"w": 3840,
+"h": 2560,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Nunobiki Harb garden station.jpg",
+"w": 2000,
+"h": 1440,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "121208 Kobe-Nunobiki ropeway Kobe Hyogo pref Japan04s3.jpg",
+"w": 4500,
+"h": 3000,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Cable car in Kobe, Japan; May 2017.jpg",
+"w": 2581,
+"h": 1936,
 "lic": "CC BY-SA 2.0"
 }
 ],
-"f-arabica": [],
-"f-nishikifood": [],
-"f-inarizushi": [
+"arima": [
 {
-"file": "Inari zushi in 201902 001.jpg",
-"w": 3968,
-"h": 2976,
+"file": "141108 Gekkoen Yugetsusanso Arima Onsen Kobe Japan01bs3.jpg",
+"w": 4000,
+"h": 2664,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kin-no-yu Arima Onsen 2013.jpg",
+"w": 2272,
+"h": 1704,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "161112 Taikou-no-yu spa Arima Onsen Kobe Japan02s3.jpg",
+"w": 5040,
+"h": 3360,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kin-no-yu Arima Onsen03s3s.jpg",
+"w": 4290,
+"h": 2860,
+"lic": "CC BY 2.5"
+},
+{
+"file": "170811 Gin-no-yu Arima Onsen Kobe Japan01bs.jpg",
+"w": 6000,
+"h": 4000,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Kinnoyu Public Bathing in Arima Onsen.JPG",
+"w": 3133,
+"h": 2350,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "170811 Rokko-Arima Ropeway Kobe Japan00n.jpg",
+"w": 2907,
+"h": 1938,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Kinsen01.JPG",
+"w": 4752,
+"h": 3168,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "170811 Rokko-Arima Ropeway Kobe Japan03s3.jpg",
+"w": 5700,
+"h": 3800,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Kinnoyu01s1920.jpg",
+"w": 4440,
+"h": 2960,
+"lic": "CC BY 2.5"
+}
+],
+"atoa": [
+{
+"file": "Kobe Port Tower and Maritime Museum, November 2016.jpg",
+"w": 3492,
+"h": 3045,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kobe Port Museum.jpg",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kobe Port Tower, Hotel Okura Kobe, and Kobe Maritime Museum from Harborland 2019-10-27.jpg",
+"w": 6750,
+"h": 4500,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Átoa CAVE.jpg",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Átoa ELEMENTS.jpg",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Átoa MARINE NOTE.jpg",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kobe Kobe Port Tower & Maritime Museum 2.jpg",
+"w": 4559,
+"h": 3200,
 "lic": "CC BY-SA 4.0"
 }
 ],
-"f-nakamura": [],
-"f-nakatanido": [
+"himeji": [
 {
-"file": "Yomogi-dango 001.jpg",
+"file": "090411 Himeji Castle Hyogo pref Japan06s5.jpg",
+"w": 4272,
+"h": 2848,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Castillo de Himeji.jpg",
+"w": 1800,
+"h": 1200,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Castle Neuschwanstein.jpg",
+"w": 2970,
+"h": 1944,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Chateau de Chantilly garden.jpg",
+"w": 1600,
+"h": 1200,
+"lic": "Public domain"
+},
+{
+"file": "Château de Himeji02.jpg",
+"w": 2592,
+"h": 1944,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Château de Himeji03.jpg",
+"w": 2288,
+"h": 1712,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Conwy Castle.jpg",
+"w": 2048,
+"h": 1536,
+"lic": "CC BY-SA 3.0"
+}
+],
+"f-mizuno": [
+{
+"file": "Festival1.jpg",
+"w": 1476,
+"h": 1192,
+"lic": "Public domain"
+},
+{
+"file": "Hiroshimayaki-henkutsuya.jpg",
+"w": 4225,
+"h": 3409,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Mitsuhamayaki 20240604.jpg",
+"w": 4624,
+"h": 3468,
+"lic": "CC0"
+},
+{
+"file": "Modern-yaki モダン焼き DSCF3092.jpg",
+"w": 2048,
+"h": 1360,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Okonomiyaki 001.jpg",
+"w": 6000,
+"h": 4000,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Okonomiyaki by S e i in Osaka.jpg",
+"w": 2816,
+"h": 2112,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Okonomiyaki restaurant Ippuku Oct 2025.jpg",
+"w": 4080,
+"h": 3072,
+"lic": "CC BY-SA 4.0"
+}
+],
+"f-kinryu": [
+{
+"file": "Dotonbori, Osaka - DSC05719.JPG",
+"w": 4320,
+"h": 3240,
+"lic": "CC0"
+},
+{
+"file": "金龍ラーメン.jpg",
+"w": 922,
+"h": 685,
+"lic": "CC BY-SA 3.0"
+}
+],
+"f-jiyuken": [
+{
+"file": "Jiyuken curry rice 20100320.jpg",
+"w": 4288,
+"h": 2848,
+"lic": "CC BY 3.0"
+},
+{
+"file": "Jiyuken curry rice by 南宮博士 in Osaka.jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY-SA 2.0"
+},
+{
+"file": "Jiyuken curry rice by nozawana in Osaka.jpg",
+"w": 1024,
+"h": 768,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Senba-Jiyuuken curry by cruithne in Senba, Osaka.jpg",
+"w": 1024,
+"h": 768,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Senba-Jiyuuken curry in Japan by OiMax in Yokohama.jpg",
+"w": 3504,
+"h": 2336,
+"lic": "CC BY 2.0"
+},
+{
+"file": "名物カレー（自由軒）.jpg",
+"w": 6000,
+"h": 4000,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "せんば自由軒インディアンカレーとシーフード (1431529727).jpg",
+"w": 1280,
+"h": 853,
+"lic": "CC BY-SA 2.0"
+}
+],
+"f-hokkyoku": [
+{
+"file": "Omurice by Taimeiken.jpg",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Omurice restaurant by raisin bun.jpg",
+"w": 2592,
+"h": 1944,
+"lic": "CC BY-SA 2.0"
+},
+{
+"file": "Rice Omlette, Renga-Tei, Ginza (6639265687).jpg",
+"w": 3648,
+"h": 2432,
+"lic": "CC BY 2.0"
+},
+{
+"file": "The Omurice at Shiseido Parlour Ginza Restaurant.jpg",
+"w": 5282,
+"h": 3962,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "世界がヤバい オムライス (31456597778).jpg",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY 2.0"
+},
+{
+"file": "北極星 (17400366753).jpg",
+"w": 3264,
+"h": 2448,
+"lic": "CC BY-SA 2.0"
+}
+],
+"f-hanadako": [
+{
+"file": "Aebleskiver.jpg",
+"w": 800,
+"h": 600,
+"lic": "Public domain"
+},
+{
+"file": "Aizuya-Headoffice.jpg",
+"w": 1024,
+"h": 683,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Cooked Octopus.jpg",
+"w": 950,
+"h": 702,
+"lic": "CC BY-SA 2.0"
+},
+{
+"file": "Homemade takoyaki 1.jpg",
+"w": 1877,
+"h": 1408,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Homemade takoyaki 2.jpg",
+"w": 1466,
+"h": 1100,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Homemade takoyaki 3.jpg",
+"w": 1194,
+"h": 896,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Homemade takoyaki 4.jpg",
+"w": 1205,
+"h": 904,
+"lic": "CC BY 2.0"
+}
+],
+"f-timeout": [
+{
+"file": "Time Out Market Osaka 2025.jpg",
+"w": 2272,
+"h": 1704,
+"lic": "CC BY 4.0"
+},
+{
+"file": "Star Wars Celebration 2025 Japan Food Hall.jpg",
+"w": 4032,
+"h": 3024,
+"lic": "CC0"
+},
+{
+"file": "Congress of arts and science, Universal exposition, St. Louis, 1904; (1906) (14591524727).jpg",
+"w": 794,
+"h": 592,
+"lic": "No restrictions"
+},
+{
+"file": "JP 日本 Japan 京都 Kyoto mall EDION Kyoto Kawaramachi Main Store n Food Hall n crossingway June 2026 N13P 02.jpg",
+"w": 3280,
+"h": 2464,
+"lic": "CC0"
+},
+{
+"file": "JP 日本 Japan 京都 Kyoto mall EDION Kyoto Kawaramachi Main Store n Food Hall n crossing way June 2026 N13P 01.jpg",
+"w": 3280,
+"h": 2464,
+"lic": "CC0"
+},
+{
+"file": "Japanese food stand at Boiler House Food Hall.jpg",
+"w": 1280,
+"h": 960,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "JP 日本 Japan 京都 Kyoto 四条通 Shijo Dori Street building Food Hall EDION Kyoto Kawaramachi Garden morning 0933am June 2026 N13P 02.jpg",
+"w": 4080,
+"h": 3060,
+"lic": "CC0"
+},
+{
+"file": "Crowded food hall inside Hirome Market, Kochi, March 2014.jpg",
+"w": 3648,
+"h": 2736,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "JP 日本 Japan 京都 Kyoto 四条通 Shijo Dori Street building Food Hall EDION Kyoto Kawaramachi Garden morning 0933am June 2026 N13P 01.jpg",
+"w": 4080,
+"h": 3060,
+"lic": "CC0"
+}
+],
+"f-ikayaki": [
+{
+"file": "Grilled squid 001.jpg",
 "w": 3797,
 "h": 2848,
 "lic": "CC0"
 }
 ],
+"f-yaekatsu": [
+{
+"file": "KushikatsuDaruma01.jpg",
+"w": 1200,
+"h": 900,
+"lic": "CC BY-SA 3.0"
+},
+{
+"file": "Lille Moshi Moshi.jpg",
+"w": 3955,
+"h": 2799,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Kushikatsu (3603151166).jpg",
+"w": 2816,
+"h": 2112,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Miso katsu by OiMax.jpg",
+"w": 2048,
+"h": 1536,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Miso kushi katsu by ayustety in Ginza, Tokyo.jpg",
+"w": 1280,
+"h": 960,
+"lic": "CC BY-SA 2.0"
+},
+{
+"file": "Kushikatsu - Shinsekai (28289215848).jpg",
+"w": 4368,
+"h": 3276,
+"lic": "CC BY 2.0"
+},
+{
+"file": "二度付け禁止！ (24338188949).jpg",
+"w": 3840,
+"h": 2160,
+"lic": "CC BY-SA 2.0"
+},
+{
+"file": "鍬形蕙斎 原画 ほか『職人盡繪詞』第1軸,和田音五郎 模写.jpg",
+"w": 1411,
+"h": 1022,
+"lic": "Public domain"
+},
+{
+"file": "Kushikatsu Tanaka America-Mura.jpg",
+"w": 3840,
+"h": 2160,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Miso kushikatsu.JPG",
+"w": 1024,
+"h": 768,
+"lic": "CC BY-SA 3.0"
+}
+],
+"f-sennariya": [],
+"f-naniwa": [
+{
+"file": "Osaka Kaiyukan02s3872.jpg",
+"w": 3872,
+"h": 2592,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Naniwa-Kuishinbo-Yokocho - panoramio.jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 3.0"
+},
+{
+"file": "Osaka Seven-Seas-Mariner02n3200.jpg",
+"w": 3200,
+"h": 2142,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Suntory Museum03s3872.jpg",
+"w": 3872,
+"h": 2592,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Tmp01s3872.jpg",
+"w": 3072,
+"h": 2048,
+"lic": "CC BY 2.5"
+}
+],
+"f-takomuseum": [],
+"f-joterrace": [],
+"f-tsujiri": [],
+"f-arabica": [
+{
+"file": "% Arabica Kyoto Arashiyama.jpg",
+"w": 1600,
+"h": 1067,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Matcha latte in Totaro café Kyoto Japan.jpg",
+"w": 6048,
+"h": 3942,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "% Arabica Kyoto Higashiyama by Takumi Ota.jpg",
+"w": 1600,
+"h": 1067,
+"lic": "CC BY-SA 2.0"
+},
+{
+"file": "At Kyoto 2024 273.jpg",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "% Arabica Kyoto Parasophia by Takumi Ota.jpg",
+"w": 1600,
+"h": 1067,
+"lic": "CC BY-SA 2.0"
+},
+{
+"file": "ラテ百万遍 (15440587884).jpg",
+"w": 4896,
+"h": 3264,
+"lic": "CC BY 2.0"
+},
+{
+"file": "% Arabica Kyoto Arashiyama by Takumi Ota.jpg",
+"w": 1600,
+"h": 1067,
+"lic": "CC BY-SA 2.0"
+},
+{
+"file": "% Arabica Kyoto Higashiyama.jpg",
+"w": 1600,
+"h": 1067,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Arabica Arashiyama 2018-03-15.jpeg",
+"w": 2048,
+"h": 1365,
+"lic": "CC BY-SA 2.0"
+},
+{
+"file": "In de rij voor een ijsje in Kioto.jpg",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY-SA 4.0"
+}
+],
+"f-nishikifood": [
+{
+"file": "Dashimaki tamago and teapot by yajico in Ebisu, Tokyo.jpg",
+"w": 1280,
+"h": 960,
+"lic": "CC BY 2.0"
+}
+],
+"f-nakamura": [],
 "f-daibutsupudding": [],
-"f-shizuka": [],
+"f-shizuka": [
+{
+"file": "Azumino Kamameshi.jpg",
+"w": 1280,
+"h": 960,
+"lic": "Public domain"
+}
+],
 "f-roshoki": [],
-"f-freundlieb": [],
+"f-freundlieb": [
+{
+"file": "Old Freundlieb's Residence 20130429-02.jpg",
+"w": 3888,
+"h": 2592,
+"lic": "CC BY-SA 2.0"
+},
+{
+"file": "The old freundlieb residence03n4272.jpg",
+"w": 4272,
+"h": 2848,
+"lic": "CC BY 2.5"
+},
+{
+"file": "The old freundlieb residence01b.jpg",
+"w": 1024,
+"h": 768,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Starbucks-kobe-ijinkan.jpg",
+"w": 4000,
+"h": 3000,
+"lic": "CC BY 3.0"
+},
+{
+"file": "Old Freundlieb's Residence 20110322.jpg",
+"w": 4592,
+"h": 3056,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Kobe Union Church02n3200.jpg",
+"w": 3200,
+"h": 2133,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Kobe Union Church09s5s3200.jpg",
+"w": 3200,
+"h": 2133,
+"lic": "CC BY 2.5"
+},
+{
+"file": "Kobe Union Church13n4272.jpg",
+"w": 4272,
+"h": 2848,
+"lic": "CC BY 2.5"
+}
+],
 "f-steakland": [
 {
-"file": "4 Kobe Beef, Kobe Japan.jpg",
-"w": 2100,
-"h": 1399,
-"lic": "CC BY-SA 3.0"
+"file": "Teppanyaki Chicken (1935883227).jpg",
+"w": 1600,
+"h": 1200,
+"lic": "CC BY 2.0"
 }
 ],
 "f-nishimura": [
 {
-"file": "Kobe Nishimura Coffee,Nakayamate.JPG",
-"w": 1536,
-"h": 2048,
+"file": "Hanshin-Awaji earthquake 1995 342.jpg",
+"w": 3498,
+"h": 2473,
 "lic": "CC BY-SA 3.0"
+},
+{
+"file": "Nishimura Coffee at Kitanozaka, Kobe - Dec 23, 2011.jpg",
+"w": 4592,
+"h": 3056,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Nishimura Coffee Cafe Shop at Umeda Osaka.jpg",
+"w": 4320,
+"h": 3240,
+"lic": "CC BY 4.0"
 }
 ],
-"f-tansan": [
+"f-kitahamacafe": [
 {
-"file": "Mitsumori Tansan Senbei.jpg",
+"file": "Scones and tea.jpg",
+"w": 4032,
+"h": 3024,
+"lic": "CC BY-SA 4.0"
+},
+{
+"file": "Tea and scones 2.jpg",
+"w": 2048,
+"h": 1536,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Afternoon Tea (6574746175).jpg",
+"w": 2890,
+"h": 1890,
+"lic": "No restrictions"
+},
+{
+"file": "Classic Tea at the Disneyland Hotel - 28239307201.jpg",
+"w": 4482,
+"h": 2988,
+"lic": "CC BY 2.0"
+},
+{
+"file": "Afternoon tea with Sense and Sensibility at the Alamo @drafthouse (6778191429).jpg",
+"w": 2048,
+"h": 1536,
+"lic": "CC BY-SA 2.0"
+},
+{
+"file": "Devonshire tea.jpg",
 "w": 3072,
-"h": 3072,
+"h": 1897,
+"lic": "CC BY 3.0"
+},
+{
+"file": "Traditional Cream Tea - The Trellis Café 2024-05-23.jpg",
+"w": 4032,
+"h": 3024,
 "lic": "CC0"
 }
 ],
-"f-kitahamacafe": [],
 "f-nakazakicafe": []
 }

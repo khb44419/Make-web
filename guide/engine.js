@@ -148,11 +148,11 @@
   const legText = l => l.modes[0] === "걸어서" && l.modes.length === 1 && l.min <= 6 ? "걸어서 5분 안쪽" : `${l.modes.join(" · ")} 약 ${timeText(l.min)}`;
 
   // ===== 여행 날짜와 하루 시간 =====
-  // 하루 일정 빠르기: 시작·끝 시각, 편하게 볼 수 있는 양(soft)과 최대(max), 한 곳에 쓰는 시간, 머무는 시간 배율, 이동할 때마다 쉬는 시간, 이동 1분을 얼마나 싫어하는지
+  // 하루 일정 빠르기: 시작·끝 시각, 편하게 볼 수 있는 양(soft)과 최대(max), 곳 수(most), 한 곳에 쓰는 시간, 머무는 시간 배율, 이동할 때마다 쉬는 시간, 이동 1분을 얼마나 싫어하는지
   const PACE = {
-    slow: { start: 600, end: 1230, soft: 2.1, max: 3.1, per: 3.2, stretch: 1.15, rest: 15, ride: .055 },
-    mid: { start: 570, end: 1275, soft: 3, max: 4, per: 2.6, stretch: 1, rest: 10, ride: .045 },
-    full: { start: 530, end: 1320, soft: 4.6, max: 5.8, per: 1.9, stretch: .9, rest: 5, ride: .035 }
+    slow: { start: 600, end: 1230, soft: 2.1, max: 3.1, most: 3, per: 3.2, stretch: 1.15, rest: 15, ride: .055 },
+    mid: { start: 570, end: 1275, soft: 3, max: 4, most: 4, per: 2.6, stretch: 1, rest: 10, ride: .045 },
+    full: { start: 530, end: 1320, soft: 4.6, max: 5.8, most: 6, per: 1.9, stretch: .9, rest: 5, ride: .035 }
   };
   // 한 곳이 하루에서 차지하는 양. 80분짜리가 1쯤이다 (잠깐 들르는 곳은 가볍고, 수족관이나 온천은 두 곳 몫)
   const weight = p => p.full ? 9 : Math.min(1.8, .3 + p.dur / 115);
@@ -192,7 +192,7 @@
     const likes = opts.likes || [];
     if (likes.length) {
       const hit = place.cats.filter(c => likes.includes(c)).length;
-      v += hit ? (3 + (hit - 1)) * big : -1.5 * big;
+      v += hit ? (3 + (hit - 1)) * big : place.full ? -12 : -1.5; // 하루를 다 쓰는 곳은 취향에 맞을 때만
     }
     v += ((place.who || {})[opts.who] || 0) * big;
     // 표를 몇 달 전에 추첨하는 곳은 신청이 끝났을 수 있어서, 직접 찜했을 때만 넣는다
@@ -209,6 +209,7 @@
     const places = {}, P = PACE[opts.pace], base = baseOf(region, opts);
     region.sights.forEach(p => { places[p.id] = p; });
     const days = buildDays(region, opts, extra), picks = new Set((opts.picks || []).filter(id => places[id]));
+    const skip = new Set(opts.skip || []); // 직접 뺀 곳은 새로 짤 때 다시 넣지 않는다
     const rand = rng((opts.seed || 0) * 7919 + 17);
     const value = {};
     region.sights.forEach(p => { value[p.id] = baseValue(p, opts) + (opts.seed ? (rand() - .5) * 5 * (p.full ? 2.4 : 1) : 0); });
@@ -302,6 +303,7 @@
       let b = 0;
       const over = w - d.soft;
       if (over > 0 && !list.some(p => p.full)) b -= 5.5 * over * over;
+      if (list.length > P.most) b -= 9 * (list.length - P.most);
       const groups = new Set(list.map(p => region.zones[p.zone].group));
       const far = [...groups].filter(g => g !== region.home);
       if (far.length) {
@@ -312,6 +314,7 @@
         if (!tripOk(list, far[0])) b -= 6; // 멀리 가서 한 곳만 보고 오지 않게
       }
       if (d.last) list.forEach(p => { if (region.zones[p.zone].airport) b += 5; }); // 공항 가는 길에 있는 곳
+      if (d.first && d.start > 960) list.forEach(p => { if (p.dur >= 120) b -= 16; }); // 늦게 도착하는 날에 오래 걸리는 곳은 무리
       if (d.first && !opts.visited) list.forEach(p => { if (p.zone === base.zone && p.late && p.first > 7) b += 3; }); // 첫날 밤은 숙소 앞 대표 거리부터
       const cats = {};
       list.forEach(p => { cats[p.cats[0]] = (cats[p.cats[0]] || 0) + 1; });
@@ -322,6 +325,9 @@
 
     // 근교에 하루를 쓸 만한지: 두 곳 이상 보거나, 한 곳만으로도 하루가 되는 곳
     const tripOk = (list, g) => { const L = list.filter(p => region.zones[p.zone].group === g); return L.length > 1 || L.some(p => p.alone); };
+    // 직접 고른 근교는 더 엄격하게: 그 동네에서 두 곳 이상 (볼 곳이 하나뿐이거나 직접 찜한 곳이면 한 곳도 된다)
+    const inGroup = g => region.sights.filter(p => region.zones[p.zone].group === g);
+    const tripMet = (list, g) => { const L = list.filter(p => region.zones[p.zone].group === g); return L.length > 1 || L.some(p => p.full || picks.has(p.id)) || (L.length === 1 && inGroup(g).length === 1); };
     const wide = days.filter(d => !d.first && !d.last).length; // 온전히 쓰는 날
     function tripBonus(sets) {
       let b = 0;
@@ -332,7 +338,7 @@
       sets.forEach(s => { const L = s.map(id => places[id]), g = new Set(L.map(p => region.zones[p.zone].group)); g.delete(region.home); g.forEach(x => { if (tripOk(L, x)) far[x] = (far[x] || 0) + 1; }); });
       Object.values(far).forEach(n => { if (n > 1) b -= (n - 1) * 4; });
       if (opts.trips) { // 근교를 직접 골랐을 때
-        opts.trips.forEach(g => { if (far[g]) b += 40; });
+        opts.trips.forEach(g => { if (sets.some(s => tripMet(s.map(id => places[id]), g))) b += 70; });
         Object.keys(far).forEach(g => { if (!opts.trips.includes(g)) b -= 25; });
       } else if (Object.keys(far).length && wide > 1) b += wide > 2 ? 8 : 2; // 날이 넉넉하면 하루쯤은 근교로
       all.forEach(p => { if (picks.has(p.id)) b += 200; });
@@ -345,7 +351,7 @@
     /** 조합을 조금씩 바꿔 보며 가장 좋은 일정을 찾는다. 몇 번 새로 시작해서 그중 제일 나은 것을 쓴다 */
     function solve() {
       const n = days.length, pick = a => a[Math.floor(rand() * a.length)];
-      const usable = region.sights.map(p => p.id).filter(id => days.some((_, i) => info[i][id]) && (picks.has(id) || value[id] > 0));
+      const usable = region.sights.map(p => p.id).filter(id => days.some((_, i) => info[i][id]) && (picks.has(id) || (value[id] > 0 && !skip.has(id) && (!opts.trips || [region.home, ...opts.trips].includes(region.zones[places[id].zone].group)))));
       const whole = usable.filter(id => places[id].full), byGroup = {};
       usable.forEach(id => { const g = region.zones[places[id].zone].group; (byGroup[g] = byGroup[g] || []).push(id); });
       const put = (S, id) => {
@@ -382,12 +388,28 @@
         }
         return { sets, cur };
       };
+      /** 고른 근교마다 하루를 먼저 떼어 놓고 시작한다 (찜이 많으면 나중에 끼워 넣기 어렵다) */
+      const reserve = trips => {
+        const S = days.map(() => []);
+        trips.forEach(g => {
+          const free = days.map((_, i) => i).filter(i => !S[i].length && !days[i].first && !days[i].last), ids = (byGroup[g] || []).slice().sort((a, b) => value[b] - value[a]).slice(0, 9);
+          if (!free.length || !ids.length) return;
+          const i = pick(free);
+          let best = null;
+          const look = T => { const r = info[i] && T.every(id => info[i][id]) && bestOrder(i, T); if (r && tripMet(T.map(id => places[id]), g) && (!best || r.score > best.sc)) best = { sc: r.score, T }; };
+          ids.forEach((a, x) => { look([a]); ids.slice(x + 1).forEach(b => look([a, b])); });
+          if (best) { const two = best.T; ids.forEach(c => { if (!two.includes(c)) look(two.concat(c)); }); S[i] = best.T; }
+        });
+        return S;
+      };
+      const trips = opts.trips || [];
       let top = null, topScore = -Infinity;
       for (let run = 0; run < (opts.pace === "full" ? 3 : 4); run++) {
-        let sets = days.map(() => []), cur = scoreAll(sets);
+        let sets = run < 2 ? reserve(trips) : days.map(() => []), cur = scoreAll(sets);
+        if (cur === -Infinity) { sets = days.map(() => []); cur = scoreAll(sets); }
         // 찜한 곳부터, 갈 수 있는 날이 적고 오래 걸리는 순서로 자리를 잡는다
         const open = id => days.filter((_, i) => info[i][id]).length;
-        [...picks].sort((a, b) => open(a) - open(b) || places[b].dur - places[a].dur).forEach(id => { const r = put(sets, id); if (r) { sets = r.T; cur = r.sc; } });
+        [...picks].filter(id => !sets.some(s => s.includes(id))).sort((a, b) => open(a) - open(b) || places[b].dur - places[a].dur).forEach(id => { const r = put(sets, id); if (r) { sets = r.T; cur = r.sc; } });
         let best = sets, bestScore = cur;
         const N = 4000;
         for (let k = 0; k < N; k++) {
@@ -441,7 +463,8 @@
       id, why: closedAll(pl.places[id], dates) || (pl.places[id].full ? "하루를 통째로 비워야 하는 곳이라 넣지 못했어요" : "다른 곳과 시간이 겹쳐서 넣지 못했어요")
     }));
     const unmet = (opts.likes || []).filter(l => !days.some(d => d.ids.some(id => pl.places[id].cats.includes(l))));
-    return { opts: { ...opts }, days, missed, unmet };
+    const noTrip = (opts.trips || []).filter(g => !days.some(d => d.ids.some(id => region.zones[pl.places[id].zone].group === g))); // 골랐지만 못 넣은 근교
+    return { opts: { ...opts }, days, missed, unmet, noTrip };
   }
 
   /** 조건을 받아 일정을 새로 짠다 */
@@ -484,7 +507,7 @@
     return toPlan(region, plan.opts, pl, sets);
   }
 
-  const DEFAULTS = { nights: 3, arrive: "none", leave: "none", who: "couple", pace: "slow", visited: false, likes: [], picks: [], foodPicks: [], seed: 0 };
+  const DEFAULTS = { nights: 3, arrive: "none", leave: "none", who: "couple", pace: "slow", visited: false, likes: [], picks: [], foodPicks: [], skip: [], seed: 0 };
   const normalize = (region, o) => ({ ...DEFAULTS, base: Object.keys(region.bases)[0], ...o });
 
   return {

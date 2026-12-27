@@ -64,6 +64,9 @@ fs.readdirSync(path.join(root, "data")).filter(f => f.endsWith(".js")).forEach(f
     same(p.missed, [], tag + "찜 5곳 가운데 빠진 곳");
     const dayOf = id => p.days.findIndex(d => d.ids.includes(id));
     ok(dayOf("dotonbori") === 0 && dayOf("kaiyukan") === dayOf("skyb") && p.days[dayOf("usj")].ids.length === 1 && dayOf("shinsekai") === 3, tag + "손으로 만든 일정과 달라요 " + JSON.stringify(p.days.map(d => d.ids)));
+    // 찜이 많아도 고른 근교에는 하루를 쓴다
+    const q = E.plan(R, { start: "2027-02-16", nights: 3, arrive: "am", trips: ["kyoto"], picks: ["skyb", "kaiyukan", "usj", "dotonbori", "shinsekai"], today: "2026-12-27" });
+    ok(!q.noTrip.length && !q.missed.length, tag + "교토를 골랐는데 " + JSON.stringify(q.days.map(d => d.ids)));
   }
 
   // ===== 무작위 조건 =====
@@ -71,7 +74,7 @@ fs.readdirSync(path.join(root, "data")).filter(f => f.endsWith(".js")).forEach(f
   for (let k = 0; k < N; k++) {
     const nights = 1 + Math.floor(rnd() * 4), o = {
       start: E.addDays("2027-01-02", Math.floor(rnd() * 360)), nights, arrive: pick(T3), leave: pick(T3), who: pick(WHO), pace: pick(PACES), visited: rnd() < .4,
-      likes: rnd() < .3 ? [] : some(LIKES, 3), picks: rnd() < .5 ? [] : some(Object.keys(S), 1 + rnd() * nights * 2), base: pick(Object.keys(R.bases)), seed: rnd() < .5 ? 0 : 1 + Math.floor(rnd() * 90),
+      likes: rnd() < .3 ? [] : some(LIKES, 3), picks: rnd() < .5 ? [] : some(Object.keys(S).filter(id => !["usj", "dotonbori", "hozenji"].includes(id)), 1 + rnd() * nights * 2), base: pick(Object.keys(R.bases)), seed: rnd() < .5 ? 0 : 1 + Math.floor(rnd() * 90), skip: rnd() < .7 ? [] : ["usj", "dotonbori", "hozenji"].filter(id => S[id]),
       trips: rnd() < .7 ? null : some(Object.keys(R.groups).filter(g => g !== R.home), 1), today: "2026-12-27"
     };
     const at = `${tag}#${k} ${JSON.stringify(o)} `, t0 = Date.now(), p = E.plan(R, o), ms = Date.now() - t0;
@@ -88,7 +91,7 @@ fs.readdirSync(path.join(root, "data")).filter(f => f.endsWith(".js")).forEach(f
         ok(x.until <= d.end + 45, at + `${x.id} 너무 늦게 끝나요`);
         t = x.until; w++; seen[x.id] = (seen[x.id] || 0) + 1;
       });
-      ok(w <= { slow: 5, mid: 6, full: 8 }[o.pace], at + `하루에 ${w}곳`);
+      ok(w <= E.PACE[o.pace].most + (d.ids.some(id => o.picks.includes(id)) ? 2 : 0), at + `하루에 ${w}곳`);
       if (d.last && d.ids.length) ok(d.airportBy - (t + d.back.min + (d.back.direct ? 0 : R.bases[o.base].airportMin)) >= 0, at + `공항에 늦어요 ${E.clock(t)}`);
       if (!d.ids.length && !d.last && !d.first) { empty++; fail(at + `${i + 1}일째가 비었어요`); }
       const far = new Set(d.ids.map(id => R.zones[S[id].zone].group).filter(g => g !== R.home));
@@ -96,6 +99,8 @@ fs.readdirSync(path.join(root, "data")).filter(f => f.endsWith(".js")).forEach(f
       ok(far.size < 2 || o.picks.length > 1 || (R.pairs || []).some(q => [...far].every(g => q.includes(g))), at + "하루에 근교 두 곳 " + [...far]);
     });
     if (o.trips && nights > 1 && !o.picks.length) p.days.forEach(d => d.ids.forEach(id => { const g = R.zones[S[id].zone].group; ok(g === R.home || o.trips.includes(g), at + "고르지 않은 근교 " + g); }));
+    if (o.trips && !o.picks.length && nights - 1 >= o.trips.length) ok(!p.noTrip.length, at + "고른 근교에 안 가요 " + p.noTrip);
+    ok(!all.some(id => o.skip.includes(id)), at + "뺀 곳이 다시 나왔어요");
     p.missed.forEach(m => ok(m.why && !all.includes(m.id), at + "못 넣은 까닭"));
     ok(o.picks.every(id => all.includes(id) || p.missed.some(m => m.id === id)), at + "찜한 곳이 사라졌어요");
     missed += p.missed.length; unmet += p.unmet.length;

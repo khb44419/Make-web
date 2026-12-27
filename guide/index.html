@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>어디로 떠나볼까요? · 일본 여행 가이드</title>
+<meta name="description" content="지역을 검색하고 몇 가지만 고르면, 나에게 맞는 여행 코스를 만들어 드려요">
+<meta name="theme-color" content="#1f2c5c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="우리 여행 가이드가 도착했어요">
+<meta property="og:description" content="눌러서 코스, 먹거리, 지도를 한 번에 보세요">
+<meta property="og:image" content="https://khb44419.github.io/Make-web/guide/share.jpg">
+<link rel="icon" href="icon-180.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="여행 가이드">
+<script>
+  // 새 버전이 나왔으면 한 번만 새로고침해서 최신 화면으로 바꾼다. 고칠 때마다 아래 숫자, ?v=, version.txt 를 함께 올린다.
+  const APP_VERSION = "1";
+  fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.text() : APP_VERSION).then(v => {
+    let tried = null; try { tried = sessionStorage.getItem("guideReloadedFor"); } catch {}
+    if (v.trim() !== APP_VERSION && tried !== v.trim()) {
+      try { sessionStorage.setItem("guideReloadedFor", v.trim()); } catch {}
+      location.reload();
+    }
+  }).catch(() => {});
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body data-mode="home">
+<div id="bg" class="bg" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="app"></div>
+<div id="modal" class="modal" hidden><div class="veil" data-act="close"></div><section class="pop" role="dialog" aria-modal="true" tabindex="-1"></section></div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<noscript>이 페이지는 자바스크립트를 켜야 볼 수 있어요.</noscript>
+<script src="regions.js?v=1"></script>
+<script src="data/osaka.js?v=1"></script>
+<script src="photos.js?v=1"></script>
+<script src="engine.js?v=1"></script>
+<script src="scenes.js?v=1"></script>
+<script src="fx.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

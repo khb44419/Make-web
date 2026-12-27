@@ -19,7 +19,7 @@
     id: "osaka", name: "오사카", kanji: "大阪", home: "osaka", checked: "2026-12-27",
     line: "먹고 걷고 놀다 보면 밤이 와요",
     center: [34.6687, 135.5013],
-    photoNote: { nintendo: "도쿄 매장에서 찍은 사진이에요" }, // 다른 곳에서 찍은 사진이면 적는다
+    photoNote: { nintendo: "도쿄 매장에서 찍은 사진이에요", teamlab: "도쿄 팀랩에서 찍은 사진이에요", botanical: "낮에 찍은 식물원이에요. 밤에는 빛 작품이 켜져요", "f-nishimura": "기타노자카 지점이에요" }, // 다른 곳에서 찍은 사진이면 적는다
     bases: {
       namba: { name: "난바", desc: "도톤보리까지 걸어가요", airportMin: 50, airportText: "난카이 라피트 약 40분", airportYen: 1520 },
       umeda: { name: "우메다", desc: "교토 · 고베 가기 편해요", airportMin: 70, airportText: "JR 관공쾌속 약 1시간 10분", airportYen: 1180 }

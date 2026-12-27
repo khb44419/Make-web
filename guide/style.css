@@ -219,7 +219,7 @@ input:checked+span .ic1,input:checked+span .ic2{fill:#fff}input:checked+span .ic
 
 /* ===== 준비 중인 지역 ===== */
 .soon{min-height:100svh;color:#fff;padding:calc(env(safe-area-inset-top) + 12px) 22px 0}
-.soon h2{font-size:40px;margin-top:9vh;text-shadow:0 2px 18px rgba(0,0,0,.45)}.soon h2 small{font-size:20px;margin-left:8px;opacity:.9}
+.soon h2{font-size:40px;margin-top:4.5vh;text-shadow:0 2px 18px rgba(0,0,0,.45)}.soon h2 small{font-size:20px;margin-left:8px;opacity:.9}
 .soon p{font-size:17px;margin-top:6px;text-shadow:0 1px 10px rgba(0,0,0,.5)}.soon .card{margin-top:22px;background:rgba(255,255,255,.95);color:var(--ink);border-radius:20px;padding:18px 20px}.soon .card p{margin:0;text-shadow:none;font-size:16px}.soon .go{display:block;width:100%;margin-top:14px}
 
 @media (min-width:760px){

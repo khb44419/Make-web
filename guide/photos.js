@@ -48,6 +48,12 @@ var GUIDE_PHOTOS = {
 "by": "Inoue-hiro",
 "lic": "CC BY-SA 3.0"
 },
+"pokedx": {
+"file": "DAIMARU Shinsaibashi Store Main Building.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:DAIMARU_Shinsaibashi_Store_Main_Building.jpg",
+"by": "Tokumeigakarinoaoshima",
+"lic": "CC BY-SA 4.0"
+},
 "donki": {
 "file": "Ebisu Tower Ferris wheel and Don Quijote Dōtonbori store in Osaka, Japan.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_Ferris_wheel_and_Don_Quijote_D%C5%8Dtonbori_store_in_Osaka,_Japan.jpg",
@@ -88,7 +94,13 @@ var GUIDE_PHOTOS = {
 "file": "Chikaramochi Nakazaki.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Chikaramochi_Nakazaki.jpg",
 "by": "Kyoww",
-"lic": "CC BY-SA 3.0"
+"lic": "CC BY-SA 3.0",
+"crop": [
+0,
+0.18,
+1,
+0.74
+]
 },
 "konjaku": {
 "file": "Museum of Housing and Living (Osaka Kita-ku) hdsr S5 19.jpg",
@@ -185,6 +197,12 @@ var GUIDE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Nemophila_field_at_Nagai_Botanical_Garden.jpg",
 "by": "Sakai Yayoi",
 "lic": "CC0"
+},
+"expo70": {
+"file": "131116 Expo Commemoration Park Suita Osaka pref Japan36o.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:131116_Expo_Commemoration_Park_Suita_Osaka_pref_Japan36o.jpg",
+"by": "663highland",
+"lic": "CC BY 2.5"
 },
 "cupnoodle": {
 "file": "240810 Cupnoodles Museum Osaka Ikeda Ikeda Osaka pref Japan01s3.jpg",
@@ -426,6 +444,18 @@ var GUIDE_PHOTOS = {
 "by": "Fotoinjp",
 "lic": "CC BY 4.0"
 },
+"f-ikayaki": {
+"file": "阪神百貨店のいか焼きIMG 20211230 113552.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E7%A5%9E%E7%99%BE%E8%B2%A8%E5%BA%97%E3%81%AE%E3%81%84%E3%81%8B%E7%84%BC%E3%81%8DIMG_20211230_113552.jpg",
+"by": "経済特区",
+"lic": "CC BY-SA 4.0"
+},
+"f-nakazakicafe": {
+"file": "220722 THE CAFE of Miyakoshiya Coffee Sapporo Hokkaido Japan03s5.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:220722_THE_CAFE_of_Miyakoshiya_Coffee_Sapporo_Hokkaido_Japan03s5.jpg",
+"by": "663highland",
+"lic": "CC BY-SA 4.0"
+},
 "f-kitahamacafe": {
 "file": "Kitahama Retro.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Kitahama_Retro.jpg",
@@ -449,6 +479,12 @@ var GUIDE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Kushikatsu_-_Shinsekai_(28289215848).jpg",
 "by": "Ajay Suresh from New York, NY, USA",
 "lic": "CC BY 2.0"
+},
+"f-sennariya": {
+"file": "Mix juice 001.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Mix_juice_001.jpg",
+"by": "フォト蔵(Photozou) user ucb",
+"lic": "CC BY 2.1 jp"
 },
 "f-naniwa": {
 "file": "Naniwa-Kuishinbo-Yokocho - panoramio.jpg",
@@ -502,13 +538,31 @@ var GUIDE_PHOTOS = {
 "file": "JP 日本 Japan 京都 Kyoto 宇治城 Uji-shi Uji Myouraku shop Nakamura Tokichi Honten Tea House cafe 綠茶甜品 Matcha cream June 2026 N13P 24.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%AE%87%E6%B2%BB%E5%9F%8E_Uji-shi_Uji_Myouraku_shop_Nakamura_Tokichi_Honten_Tea_House_cafe_%E7%B6%A0%E8%8C%B6%E7%94%9C%E5%93%81_Matcha_cream_June_2026_N13P_24.jpg",
 "by": "HAGAT hOMSZE",
-"lic": "CC0"
+"lic": "CC0",
+"crop": [
+0,
+0,
+1,
+0.93
+]
 },
 "f-nakatanido": {
 "file": "Yomogi-dango 001.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Yomogi-dango_001.jpg",
 "by": "Ocdp",
 "lic": "CC0"
+},
+"f-daibutsupudding": {
+"file": "FURANO Gyunyu Purin.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:FURANO_Gyunyu_Purin.jpg",
+"by": "カイロス",
+"lic": "Public domain",
+"crop": [
+0,
+0,
+1,
+0.5
+]
 },
 "f-shizuka": {
 "file": "Azumino Kamameshi.jpg",

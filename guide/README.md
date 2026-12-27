@@ -10,19 +10,21 @@
 | `app.js` | 화면과 누르기. 완성된 일정은 주소 `#/g/<코드>` 안에 모두 들어 있다 (`encode`, `decode`) |
 | `engine.js` | 일정 계산만. 화면을 모른다. 쉬는 날, 여는 시간, 해 지는 시각, 이동 시간을 따져 날짜별로 나눈다 |
 | `data/osaka.js` | 지역 자료. 항목 설명은 파일 맨 위 주석에 있다 |
-| `regions.js` | 지역 목록과 검색에 쓰는 말, 하고 싶은 것(취향), 첫 화면의 "이런 여행은 어때요?" |
+| `regions.js` | 지역 목록과 검색에 쓰는 말, 하고 싶은 것(취향), 누구와, 첫 화면의 "이런 여행은 어때요?" |
+| `search.js` | 검색만. "교토 카페 2박 3일"처럼 여러 낱말, 붙여 쓴 말, 흔한 다른 표기를 알아듣는다. 화면을 모른다 |
 | `scenes.js`, `fx.js` | 지역별 움직이는 배경, 계절 효과(꽃잎, 눈, 단풍 …) |
 | `photos.js`, `images/` | 자동으로 받은 사진 (직접 고치지 않는다) |
 
 ## 새 지역 넣기
 
 1. `data/지역.js` 를 `data/osaka.js` 와 같은 모양으로 만든다. 여는 시간과 쉬는 날은 공식 홈페이지에서 확인하고 `src` 에 적는다.
+   우리나라에서 부르는 다른 이름(청수사, 응커피 …)은 `aka` 에 적으면 검색에 나온다.
 2. `photos-src.json` 에 `candidates`(후보 모으기)와 `osm`(가게 위치)을 적어 올리면 GitHub Actions 가 후보 사진을 `preview/` 에 모아 준다.
    후보는 `file`(정확한 파일 이름), `cat`(위키미디어 공용 분류), `wiki`(일본어 위키백과 글), `q`(검색어)로 찾는다. 가게와 음식은 `cat` 이 가장 잘 맞는다.
    눈으로 보고 고른 파일 이름을 `final` 에 더한 뒤 `candidates`, `osm`, `preview/` 는 지운다. `final` 에서 빠진 사진은 지워지니 다른 지역 것도 남겨 둔다.
    다른 매장이나 다른 곳에서 찍은 사진을 쓰면 자료 파일의 `photoNote` 에 적는다. 사진 출처 옆에 함께 나온다.
 3. `scenes.js` 의 그 지역 배경을 여러 장으로 나눠 움직이게 하고, `regions.js` 에서 `ready: true` 로 바꾸고, `index.html` 에 자료 파일을 더한다.
-4. 검사: `for i in 1 2 3; do node scripts/check_guide.js 60 $i & done; wait`
+4. 검사: `for i in 1 2 3; do node scripts/check_guide.js 60 $i & done; wait` 와 `node scripts/check_search.js`
 
 ## 고칠 때 지킬 것
 

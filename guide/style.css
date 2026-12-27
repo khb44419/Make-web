@@ -50,7 +50,8 @@ body[data-mode=guide]{--h:calc(352px + env(safe-area-inset-top));--sink:-58px}
 .sug button+button{border-top:1px solid var(--line)}.sug button:active{background:#fbf3f6}
 .sug b{font-weight:400;font-size:18px}.sug em{font-style:normal;color:#c02a60}.sug small{grid-column:1;color:var(--mut);font-size:14px}
 .sug i{grid-row:1/3;grid-column:2;font-style:normal;font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:2px 10px;white-space:nowrap}
-.sug p{padding:16px 18px;color:var(--mut)}
+.sug p{padding:14px 18px;color:var(--mut);font-size:16px}.sug p+button{border-top:1px solid var(--line)}
+.sug .try{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 16px}.sug .try button{display:block;width:auto;min-height:42px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;color:var(--cd)}
 .home h2{font:400 15px/1.4 'Gowun Dodum',sans-serif;margin:28px 2px 10px;text-shadow:0 1px 10px rgba(14,18,52,.5)}
 .glass{display:flex;flex-wrap:wrap;gap:8px}
 .glass button{display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:7px 16px;border-radius:999px;font-size:16px;color:#fff;background:rgba(38,40,92,.66);border:1px solid rgba(255,255,255,.4)}

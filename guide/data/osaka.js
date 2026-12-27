@@ -19,6 +19,17 @@
     id: "osaka", name: "오사카", kanji: "大阪", home: "osaka", checked: "2026-12-27",
     line: "먹고 걷고 놀다 보면 밤이 와요",
     center: [34.6687, 135.5013],
+    aka: { // 우리나라에서 부르는 다른 이름. 검색에 쓴다
+      dotonbori: "글리코상 구리코 도톰보리 도톤부리", shinsaibashi: "신사이바시", kuromon: "흑문시장", yasaka: "사자신사 사자머리", cruise: "유람선 도톤보리크루즈", amemura: "미국촌 구제거리 오렌지스트리트", denden: "피규어 오타쿠 애니메이션", pokedx: "피카츄",
+      pokecenter: "피카츄", donki: "동키호테", skyb: "공중정원 전망대", ggo: "우메키타공원", hep: "헵파이브 햅파이브", nintendo: "마리오", konjaku: "기모노체험", tenjinbashi: "텐진바시", nakanoshima: "중앙공회당", castle: "천수각 히데요시",
+      shinsekai: "통천각 쓰텐카쿠 빌리켄", harukas: "하루카스300 전망대", shitennoji: "사천왕사", spaworld: "찜질방 스파월드", kaiyukan: "해유관 아쿠아리움 고래상어", tempozan: "관람차", solaniwa: "소라니와 유카타", usj: "유니버설스튜디오 닌텐도월드 해리포터 미니언즈 마리오",
+      sumiyoshi: "스미요시대사", expo70: "만박공원 엑스포", cupnoodle: "컵라면박물관 라면박물관", katsuoji: "다루마 승미사", rinku: "프리미엄아울렛", inari: "여우신사 천본도리이 토리이", kiyomizu: "청수사", sannenzaka: "니넨자카 삼년고개 스타벅스 야사카탑",
+      gion: "하나미코지 게이샤 마이코", arashiyama: "대나무숲 치쿠린 도게츠교", tenryuji: "천룡사", torokko: "도롯코 로맨틱열차 기차", kinkaku: "킨카쿠지", ginkaku: "긴카쿠지", nijo: "이조성", byodoin: "평등원 녹차", nmuseum: "닌텐도박물관", narapark: "사슴공원 사슴",
+      todaiji: "동대사 대불", kasuga: "춘일대사", kitano: "이인관 스타벅스", harbor: "모자이크 하버랜드 관람차", nankin: "중화거리 차이나타운", herb: "허브정원 케이블카", arima: "아리마온천 금탕 은탕 료칸", atoa: "아쿠아리움", himeji: "백로성", "f-mizuno": "부침개",
+      "f-kinryu": "금룡라멘 라면", "f-551": "만두 부타만 고기만두", "f-rikuro": "치즈케익", "f-hokkyoku": "북극성", "f-meoto": "단팥죽 팥죽", "f-kiji": "모던야키", "f-hanadako": "타코야키", "f-timeout": "푸드코트", "f-ikayaki": "오징어구이",
+      "f-daruma": "꼬치튀김", "f-yaekatsu": "꼬치튀김", "f-sennariya": "믹스주스 과일주스", "f-okutan": "두부", "f-tsujiri": "녹차 빙수", "f-arabica": "응커피 퍼센트커피", "f-inarizushi": "초밥", "f-nakamura": "녹차젤리", "f-nakatanido": "떡 모찌",
+      "f-daibutsupudding": "대불푸딩 나라푸딩", "f-shizuka": "가마메시", "f-roshoki": "고기만두 만두", "f-steakland": "스테이크 와규 소고기", "f-tansan": "탄산전병 과자"
+    },
     photoNote: { nintendo: "도쿄 매장에서 찍은 사진이에요", teamlab: "도쿄 팀랩에서 찍은 사진이에요", botanical: "낮에 찍은 식물원이에요. 밤에는 빛 작품이 켜져요", "f-nishimura": "기타노자카 지점이에요" }, // 다른 곳에서 찍은 사진이면 적는다
     bases: {
       namba: { name: "난바", desc: "도톤보리까지 걸어가요", airportMin: 50, airportText: "난카이 라피트 약 40분", airportYen: 1520 },

@@ -132,34 +132,6 @@ function openPop(html, label) {
 function closePop() { const m = $("#modal"); if (m.hidden) return; m.hidden = true; body.style.overflow = ""; app.inert = false; if (backTo && backTo.isConnected) backTo.focus({ preventScroll: true }); }
 addEventListener("keydown", e => { if (e.key === "Escape") closePop(); });
 
-// ===== 검색 =====
-const CHO = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ", FIN = " ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ";
-const norm = s => s.toLowerCase().replace(/[\s·・().,~-]/g, "");
-const cho = ch => { const c = ch.charCodeAt(0) - 0xac00; return c >= 0 && c < 11172 ? CHO[Math.floor(c / 588)] : ch; };
-function at(text, q) { // 글자가 같거나, 초성만 쳤으면 초성이 같은 자리
-  for (let i = 0; i + q.length <= text.length; i++) { let j = 0; while (j < q.length && (q[j] === text[i + j] || (CHO.includes(q[j]) && cho(text[i + j]) === q[j]))) j++; if (j === q.length) return i; }
-  return -1;
-}
-function find(text, q) {
-  const t = norm(text), i = at(t, q), c = q.charCodeAt(q.length - 1) - 0xac00, f = c >= 0 && c < 11172 ? c % 28 : 0;
-  return i >= 0 || !f ? i : at(t, q.slice(0, -1) + String.fromCharCode(0xac00 + c - f) + FIN[f]); // "옷"까지 쳤을 때도 "오사카"가 나오게
-}
-function search(raw) {
-  const q = norm(raw), out = [];
-  if (!q) return out;
-  const inWords = (words, k) => words.split(" ").some(w => { const i = find(w, q); return i === 0 || (i > 0 && q.length > 1); });
-  REGIONS.forEach(r => { const i = find(r.name, q); if (i >= 0 || inWords(r.words)) out.push({ s: i === 0 ? 0 : i > 0 ? 1 : 2, t: r.name, d: r.sub, k: r.ready ? "지역" : "준비 중", go: "region", id: r.id }); });
-  WISHES.forEach(w => { if (find(w.name, q) === 0) Object.entries(w.regions).forEach(([id, d]) => { const r = REGIONS.find(x => x.id === id); out.push({ s: r.ready ? 1 : 3, t: `${r.name} ${w.name}`, d, k: r.ready ? "여행" : "준비 중", go: "region", id, like: w.like }); }); });
-  REGIONS.filter(r => r.ready).forEach(r => {
-    const R = DATA[r.id];
-    Object.entries(R.groups).forEach(([g, name]) => { if (g !== R.home && find(name, q) === 0) out.push({ s: 0, t: name, d: `${r.name}에 묵으면서 하루 다녀오기`, k: "근교", go: "region", id: r.id, trip: g }); });
-    LIKES.forEach(l => { if ((find(l.name, q) >= 0 || inWords(l.words)) && !out.some(o => o.id === r.id && o.like === l.id)) out.push({ s: 2, t: `${r.name} ${l.name}`, d: `${l.name} 위주로 가이드 만들기`, k: "여행", go: "region", id: r.id, like: l.id }); });
-    const place = (p, kind) => { const i = find(p.name, q), g = R.groups[R.zones[p.zone].group], j = i < 0 ? (norm(p.ja || p.q).includes(q) ? 1 : -1) : i; if (j >= 0) out.push({ s: (j ? 4 : 3) + (kind === "맛집" ? .5 : 0), t: p.name, d: `${g.replace(" 시내", "")}에 있는 ${kind}`, k: kind, go: "place", id: p.id, region: r.id }); };
-    R.sights.forEach(p => place(p, p.cats[0] === "shop" ? "쇼핑" : "명소")); R.foods.forEach(p => place(p, "맛집"));
-  });
-  return out.sort((a, b) => a.s - b.s).slice(0, 7);
-}
-
 // ===== 고른 조건 =====
 const FIRST = "2027-02-15";
 let draft = store.get("draft", null);
@@ -193,13 +165,15 @@ function showHome() {
     </div></main>`;
   const q = $("#q");
   q.addEventListener("input", () => suggest(q.value));
-  $(".search").addEventListener("submit", e => { e.preventDefault(); const b = $("#sug button"); if (b) b.click(); else q.focus(); });
+  $(".search").addEventListener("submit", e => { e.preventDefault(); const b = $("#sug > button"); if (b) b.click(); else q.focus(); });
 }
 function suggest(text) {
-  const box = $("#sug"), list = search(text), raw = text.trim();
+  const box = $("#sug"), raw = text.trim(), { list, words, unknown } = Search.search(text);
   box.hidden = !raw; $("#rest").hidden = !!raw;
-  const mark = t => { const i = t.toLowerCase().indexOf(raw.toLowerCase()); return i < 0 ? t : `${t.slice(0, i)}<em>${t.slice(i, i + raw.length)}</em>${t.slice(i + raw.length)}`; };
-  box.innerHTML = list.length ? list.map(x => `<button type="button" data-act="${x.go}" data-id="${x.id}"${x.like ? ` data-like="${x.like}"` : ""}${x.trip ? ` data-trip="${x.trip}"` : ""}${x.region ? ` data-region="${x.region}"` : ""}><b>${mark(x.t)}</b><small>${x.d}</small><i>${x.k}</i></button>`).join("") : `<p>아직 없는 곳이에요. 지금은 오사카, 교토, 나라, 고베를 찾아볼 수 있어요.</p>`;
+  const re = words.length && new RegExp(words.slice().sort((a, b) => b.length - a.length).map(w => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"), "gi"), mark = t => re ? t.replace(re, "<em>$&</em>") : t; // 친 말을 굵게
+  const attr = x => ["like", "trip", "who", "nights", "region"].map(k => x[k] ? ` data-${k}="${x[k]}"` : "").join(""), miss = unknown.map(w => `‘${esc(w)}’`).join(", ");
+  box.innerHTML = list.length ? (miss ? `<p>${miss}에 맞는 것은 아직 없어서, 나머지로 찾았어요.</p>` : "") + list.map(x => `<button type="button" data-act="${x.go}" data-id="${x.id}"${attr(x)}><b>${mark(x.t)}</b><small>${x.d}</small><i>${x.k}</i></button>`).join("")
+    : `<p>‘${esc(raw)}’에 맞는 것은 아직 없어요. 지금은 오사카, 교토, 나라, 고베를 찾아볼 수 있어요.</p><div class="try">${["오사카", "교토 카페", "오사카 맛집", "온천"].map(w => `<button type="button" data-act="wish" data-w="${w}">${w}</button>`).join("")}</div>`;
 }
 
 function showSoon(r) {
@@ -501,10 +475,12 @@ const ACT = {
   close: closePop,
   region(b) {
     const r = REGIONS.find(x => x.id === b.dataset.id);
-    if (r.ready) { // 검색에서 고른 취향이나 근교는 미리 골라 둔다
-      const d = draftFor(r.id), { like: l, trip: g } = b.dataset;
-      delete d.editing; if (l && !d.likes.includes(l)) d.likes = d.likes.concat(l);
-      if (g) d.trips = Object.keys(DATA[r.id].groups).filter(x => x === g || (d.trips || []).includes(x));
+    if (r.ready) { // 검색에서 고른 취향, 근교, 누구와, 며칠은 미리 골라 둔다
+      const d = draftFor(r.id), { like, trip, who, nights } = b.dataset, more = (v, old) => [...new Set((old || []).concat(v ? v.split(",") : []))];
+      delete d.editing; d.likes = more(like, d.likes);
+      if (trip) { const g = more(trip, d.trips); d.trips = Object.keys(DATA[r.id].groups).filter(x => g.includes(x)); }
+      if (who) d.who = who;
+      if (nights) d.nights = +nights;
       saveDraft();
     }
     location.hash = "#/" + r.id;

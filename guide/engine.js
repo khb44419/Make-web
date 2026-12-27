@@ -484,20 +484,23 @@
     return { ...toPlan(region, o, pl, ok), dropped };
   }
 
-  /** 한 곳을 바꾸거나(id) 한 곳을 더 넣을 때(id=null) 그날 갈 수 있는 후보 */
+  /** 한 곳을 바꾸거나(id) 한 곳을 더 넣을 때(id=null) 그날 갈 수 있는 후보. 고른 취향인데 일정에 아직 없는 것(like)을 맨 앞에 둔다 */
   function options(region, plan, di, id) {
     const pl = planner(region, { ...plan.opts, seed: 0, picks: [] }, HAND);
     const used = new Set(plan.days.flatMap(d => d.ids)), rest = plan.days[di].ids.filter(x => x !== id);
     const now = rest.length ? pl.bestOrder(di, rest) : { score: 0, ride: 0 };
+    const lack = (plan.opts.likes || []).filter(l => ![...used].some(x => x !== id && pl.places[x].cats.includes(l)));
     const out = [];
     region.sights.forEach(p => {
       if (used.has(p.id)) return;
       const r = pl.bestOrder(di, rest.concat(p.id));
       if (!r) return;
       const it = r.seq.find(x => x.id === p.id);
-      out.push({ id: p.id, score: r.score - (now ? now.score : 0), extra: r.ride - (now ? now.ride : 0), slot: slotName(it.at, pl.days[di].sun), season: seasonOf(p, pl.days[di].date).find(s => s.note) });
+      out.push({ id: p.id, score: r.score - (now ? now.score : 0), extra: r.ride - (now ? now.ride : 0), slot: slotName(it.at, pl.days[di].sun), season: seasonOf(p, pl.days[di].date).find(s => s.note), like: lack.find(l => p.cats.includes(l)) });
     });
-    return out.sort((a, b) => b.score - a.score);
+    out.sort((a, b) => b.score - a.score);
+    const first = out.filter(x => x.like).slice(0, 4);
+    return first.concat(out.filter(x => !first.includes(x)));
   }
   /** 손으로 고친 뒤 그날의 순서와 시간을 다시 맞춘다 */
   function edit(region, plan, di, ids) {

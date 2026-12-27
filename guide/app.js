@@ -361,7 +361,7 @@ const VIEW = {
     else if (d.items.length && d.back.leg) h += `<div class="st"><p class="leg">숙소까지 ${E.legText(d.back.leg)}</p></div>`;
     if (!d.items.length && !d.first && !d.last) h += `<p class="none">비어 있는 날이에요</p>`;
     const [hi, lo] = R.weather[+d.date.slice(5, 7) - 1], sun = d.sun, ev = R.events.filter(e => plan.days.some(x => E.inRange(x.date, e.from, e.to))), off = plan.days.filter(x => E.holiday(x.date));
-    const miss = plan.missed.map(m => `<b>${G.S[m.id].name}</b> ${m.why}`).concat(plan.noTrip.map(g => `<b>${R.groups[g]}</b> 하루를 비울 날이 모자라요. 찜을 줄이거나 하루를 늘려 보세요`)).concat(plan.unmet.map(l => `<b>${LIKE_NAME[l]}</b> 이번 일정에 맞는 곳을 찾지 못했어요`));
+    const miss = plan.missed.map(m => `<b>${G.S[m.id].name}</b> ${m.why}`).concat(plan.noTrip.map(g => `<b>${R.groups[g]}</b> 하루를 비울 날이 모자라요. 찜을 줄이거나 하루를 늘려 보세요`)).concat(plan.unmet.map(l => `<b>${LIKE_NAME[l]}</b> ${fillDay(l) < 0 ? "이번 일정에 맞는 곳을 찾지 못했어요. 찜을 줄이거나 하루를 늘려 보세요" : `하루가 꽉 차서 뺐어요. <button class="link" data-act="fill" data-k="${l}">그래도 넣어 보기</button>`}`));
     return `${miss.length ? `<div class="warn">이번에는 못 넣었어요<br>${miss.join("<br>")}</div>` : ""}
       <div class="days" role="tablist">${plan.days.map((x, i) => `<button role="tab" aria-selected="${i === day}" data-act="day" data-i="${i}">Day ${i + 1}<small>${E.WD[E.weekday(x.date)]}</small></button>`).join("")}</div>
       <div class="dayh"><span>${NTH[day]} 날 · ${mdw(d.date)}</span><h3>${main ? main.head : d.last ? "집으로 돌아가는 날" : "숙소에서 푹 쉬는 날"}</h3></div>${h}
@@ -447,8 +447,13 @@ function altPop(id) {
   const di = id ? G.plan.days.findIndex(d => d.ids.includes(id)) : G.day, list = E.options(G.R, G.plan, di, id).slice(0, 16);
   if (!list.length && !id) { toast("이날은 더 넣을 시간이 없어요"); return; }
   openPop(`<h3>${id ? `${G.S[id].name} 대신 갈 곳` : `${NTH[di]} 날에 더 넣을 곳`}</h3><p class="lead">${md(G.plan.days[di].date)}에 문을 열고, 시간이 맞는 곳이에요</p>
-    <div style="margin-top:14px">${list.map(x => { const p = G.S[x.id], e = Math.round(x.extra / 5) * 5; return `<button class="alt" data-act="choose" data-id="${x.id}" data-old="${id || ""}" data-day="${di}">${pic(x.id)}<span><b>${p.name}</b><small>${zoneName(p.zone)} · ${x.slot}</small><em>${x.season ? x.season.note : Math.abs(e) < 10 ? "이동 시간은 비슷해요" : e > 0 ? `이동이 ${E.timeText(e)} 늘어요` : `이동이 ${E.timeText(-e)} 줄어요`}</em></span></button>`; }).join("") || '<p class="none">바꿀 만한 곳이 없어요</p>'}</div>
+    <div style="margin-top:14px">${list.map(x => { const p = G.S[x.id], e = Math.round(x.extra / 5) * 5; return `<button class="alt" data-act="choose" data-id="${x.id}" data-old="${id || ""}" data-day="${di}">${pic(x.id)}<span><b>${p.name}</b><small>${zoneName(p.zone)} · ${x.slot}</small><em>${x.like ? `고르신 ‘${LIKE_NAME[x.like]}’에 맞아요 · ` : ""}${x.season ? x.season.note : Math.abs(e) < 10 ? "이동 시간은 비슷해요" : e > 0 ? `이동이 ${E.timeText(e)} 늘어요` : `이동이 ${E.timeText(-e)} 줄어요`}</em></span></button>`; }).join("") || '<p class="none">바꿀 만한 곳이 없어요</p>'}</div>
     ${id ? `<div class="acts"><button class="lbtn" data-act="cut" data-id="${id}">${G.S[id].name} 빼기</button></div>` : ""}`, "다른 곳 고르기");
+}
+/** 일정에 빠진 취향을 넣기에 가장 좋은 날. 없으면 -1 */
+function fillDay(l) {
+  const best = G.plan.days.map((_, i) => E.options(G.R, G.plan, i, null).find(x => x.like === l)).map((x, i) => [x ? x.score : -Infinity, i]).sort((a, b) => b[0] - a[0])[0];
+  return best && best[0] > -Infinity ? best[1] : -1;
 }
 /** 하루의 장소를 바꾼다. 직접 넣은 곳은 찜으로, 뺀 곳은 다시 추천하지 않을 곳으로 기억한다 */
 function change(di, add, cut, text) {
@@ -528,6 +533,7 @@ const ACT = {
   day(b) { G.day = +b.dataset.i; drawTab(true); if (b.dataset.top) toTabs(); else { const t = $(`.days [data-i="${G.day}"]`); if (t) t.focus({ preventScroll: true }); } },
   swap(b) { altPop(b.dataset.id); },
   add() { altPop(null); },
+  fill(b) { const i = fillDay(b.dataset.k); if (i >= 0) { G.day = i; drawTab(true); altPop(null); } },
   choose(b) { const { id, old, day } = b.dataset; change(+day, id, old, old ? `${toward(G.S[id].name)} 바꿨어요` : `${josa(G.S[id].name, "을", "를")} 넣었어요`); },
   cut(b) { const id = b.dataset.id; change(G.plan.days.findIndex(d => d.ids.includes(id)), null, id, `${josa(G.S[id].name, "을", "를")} 뺐어요`); },
   put(b) {

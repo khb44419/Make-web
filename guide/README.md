@@ -18,7 +18,9 @@
 
 1. `data/지역.js` 를 `data/osaka.js` 와 같은 모양으로 만든다. 여는 시간과 쉬는 날은 공식 홈페이지에서 확인하고 `src` 에 적는다.
 2. `photos-src.json` 에 `candidates`(후보 모으기)와 `osm`(가게 위치)을 적어 올리면 GitHub Actions 가 후보 사진을 `preview/` 에 모아 준다.
+   후보는 `file`(정확한 파일 이름), `cat`(위키미디어 공용 분류), `wiki`(일본어 위키백과 글), `q`(검색어)로 찾는다. 가게와 음식은 `cat` 이 가장 잘 맞는다.
    눈으로 보고 고른 파일 이름을 `final` 에 더한 뒤 `candidates`, `osm`, `preview/` 는 지운다. `final` 에서 빠진 사진은 지워지니 다른 지역 것도 남겨 둔다.
+   다른 매장이나 다른 곳에서 찍은 사진을 쓰면 자료 파일의 `photoNote` 에 적는다. 사진 출처 옆에 함께 나온다.
 3. `scenes.js` 의 그 지역 배경을 여러 장으로 나눠 움직이게 하고, `regions.js` 에서 `ready: true` 로 바꾸고, `index.html` 에 자료 파일을 더한다.
 4. 검사: `for i in 1 2 3; do node scripts/check_guide.js 60 $i & done; wait`
 

@@ -136,7 +136,13 @@ var GUIDE_PHOTOS = {
 "file": "Osaka Castle Nishinomaru Garden April 2005.JPG",
 "page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Nishinomaru_Garden_April_2005.JPG",
 "by": "",
-"lic": "Public domain"
+"lic": "Public domain",
+"crop": [
+0,
+0,
+1,
+0.74
+]
 },
 "shinsekai": {
 "file": "Shinsekai and Tsutenkaku at night 2019-04-12.jpg",

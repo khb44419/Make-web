@@ -199,10 +199,16 @@ var GUIDE_PHOTOS = {
 "lic": "CC0"
 },
 "expo70": {
-"file": "131116 Expo Commemoration Park Suita Osaka pref Japan36o.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:131116_Expo_Commemoration_Park_Suita_Osaka_pref_Japan36o.jpg",
-"by": "663highland",
-"lic": "CC BY 2.5"
+"file": "Chugoku-suita IC.JPG",
+"page": "https://commons.wikimedia.org/wiki/File:Chugoku-suita_IC.JPG",
+"by": "CLUB910",
+"lic": "CC BY-SA 3.0",
+"crop": [
+0,
+0.08,
+0.55,
+0.57
+]
 },
 "cupnoodle": {
 "file": "240810 Cupnoodles Museum Osaka Ikeda Ikeda Osaka pref Japan01s3.jpg",
@@ -516,6 +522,18 @@ var GUIDE_PHOTOS = {
 "by": "Flickr user cobacco(hiro kobashi)",
 "lic": "CC BY 2.0"
 },
+"f-tsujiri": {
+"file": "KyotoTsujiri.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:KyotoTsujiri.jpg",
+"by": "User: (WT-shared) Shirakawa-yobune at wts wikivoyage",
+"lic": "CC BY-SA 1.0",
+"crop": [
+0,
+0,
+1,
+0.68
+]
+},
 "f-nishikifood": {
 "file": "Dashimaki tamago and teapot by yajico in Ebisu, Tokyo.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Dashimaki_tamago_and_teapot_by_yajico_in_Ebisu,_Tokyo.jpg",
@@ -526,7 +544,13 @@ var GUIDE_PHOTOS = {
 "file": "% Arabica Kyoto Arashiyama.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:%25_Arabica_Kyoto_Arashiyama.jpg",
 "by": "Lenoopen1",
-"lic": "CC BY-SA 4.0"
+"lic": "CC BY-SA 4.0",
+"crop": [
+0.3,
+0.3,
+0.74,
+0.76
+]
 },
 "f-inarizushi": {
 "file": "Inari zushi in 201902 001.jpg",
@@ -553,16 +577,10 @@ var GUIDE_PHOTOS = {
 "lic": "CC0"
 },
 "f-daibutsupudding": {
-"file": "FURANO Gyunyu Purin.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:FURANO_Gyunyu_Purin.jpg",
-"by": "カイロス",
-"lic": "Public domain",
-"crop": [
-0,
-0,
-1,
-0.5
-]
+"file": "Ezaki Glico Pucchin Pudding.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Ezaki_Glico_Pucchin_Pudding.jpg",
+"by": "Tokumeigakarinoaoshima",
+"lic": "CC BY-SA 4.0"
 },
 "f-shizuka": {
 "file": "Azumino Kamameshi.jpg",

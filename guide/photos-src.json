@@ -1,60 +1,40 @@
 {
- "_설명": "scripts/fetch_guide_photos.py 참고. candidates 는 후보 모으기, final 은 고른 사진.",
+ "_설명": "scripts/fetch_guide_photos.py 참고. candidates 는 후보 모으기, osm 은 가게 위치, final 은 고른 사진.",
  "candidates": {
-  "dotonbori": {
-   "wiki": [
-    "道頓堀"
-   ],
-   "q": [
-    "Dotonbori Glico night",
-    "Dotonbori canal neon night"
-   ],
-   "geo": "グリコサイン 大阪"
-  },
   "hozenji": {
    "wiki": [
     "法善寺 (大阪市)"
    ],
    "q": [
     "Hozenji Yokocho",
-    "Hozenji temple Osaka Mizukake Fudo"
-   ],
-   "geo": "法善寺 大阪市中央区"
+    "Mizukake Fudo Osaka moss"
+   ]
   },
   "shinsaibashi": {
    "wiki": [
     "心斎橋筋商店街"
    ],
    "q": [
-    "Shinsaibashi-suji shopping arcade"
-   ],
-   "geo": "心斎橋筋商店街"
-  },
-  "kuromon": {
-   "wiki": [
-    "黒門市場"
-   ],
-   "q": [
-    "Kuromon Ichiba Market Osaka"
-   ],
-   "geo": "黒門市場"
+    "Shinsaibashi-suji",
+    "Shinsaibashi shopping arcade crowd"
+   ]
   },
   "yasaka": {
    "wiki": [
     "難波八阪神社"
    ],
    "q": [
-    "Namba Yasaka Shrine lion head"
-   ],
-   "geo": "難波八阪神社"
+    "Namba Yasaka Shrine",
+    "難波八阪神社 獅子殿"
+   ]
   },
   "cruise": {
    "wiki": [],
    "q": [
     "Tombori River Cruise",
-    "Dotonbori river cruise boat night"
-   ],
-   "geo": "とんぼりリバークルーズ"
+    "Dotonbori canal boat tour",
+    "とんぼりリバークルーズ"
+   ]
   },
   "amemura": {
    "wiki": [
@@ -62,48 +42,42 @@
    ],
    "q": [
     "Amerikamura Osaka",
-    "Orange Street Horie Osaka"
-   ],
-   "geo": "三角公園 アメリカ村 大阪"
+    "Amemura Osaka street"
+   ]
   },
   "denden": {
    "wiki": [
-    "でんでんタウン",
-    "日本橋 (大阪市)"
+    "でんでんタウン"
    ],
    "q": [
-    "Den Den Town Nipponbashi Osaka"
-   ],
-   "geo": "日本橋 でんでんタウン 大阪"
+    "Nipponbashi Denden Town Osaka",
+    "Den Den Town Osaka night"
+   ]
   },
   "pokedx": {
    "wiki": [
     "大丸心斎橋店"
    ],
    "q": [
-    "Pokemon Center Osaka DX",
-    "Pokemon Cafe Osaka",
-    "Daimaru Shinsaibashi"
-   ],
-   "geo": "大丸心斎橋店"
+    "Pokemon Center Osaka",
+    "Pokemon Cafe"
+   ]
   },
   "donki": {
    "wiki": [],
    "q": [
-    "Don Quijote Dotonbori Ebisu Tower",
-    "Ebisu Tower ferris wheel Dotonbori night"
-   ],
-   "geo": "ドン・キホーテ 道頓堀店"
+    "Don Quijote Dotonbori",
+    "Ebisu Tower Dotonbori ferris wheel"
+   ]
   },
   "skyb": {
    "wiki": [
     "梅田スカイビル"
    ],
    "q": [
-    "Umeda Sky Building observatory night",
-    "Umeda Sky Building"
-   ],
-   "geo": "梅田スカイビル"
+    "Umeda Sky Building night",
+    "Floating Garden Observatory Osaka"
+   ]
   },
   "ggo": {
    "wiki": [
@@ -111,24 +85,16 @@
    ],
    "q": [
     "Grand Green Osaka",
-    "Umekita Park Osaka"
-   ],
-   "geo": "うめきた公園"
+    "Umekita Park"
+   ]
   },
   "hep": {
    "wiki": [
     "HEP FIVE"
    ],
    "q": [
-    "HEP FIVE ferris wheel night"
-   ],
-   "geo": "HEP FIVE"
-  },
-  "nintendo": {
-   "wiki": [],
-   "q": [
-    "Nintendo OSAKA store",
-    "Nintendo Osaka Umeda"
+    "HEP FIVE ferris wheel",
+    "HEP Five Umeda night"
    ]
   },
   "pokecenter": {
@@ -136,19 +102,18 @@
     "ポケモンセンター"
    ],
    "q": [
-    "Pokemon Center Osaka Umeda",
-    "Pokemon Center store Japan"
+    "Pokemon Center store",
+    "Pokemon Center plush"
    ]
   },
   "nakazaki": {
-   "wiki": [
-    "中崎町"
-   ],
+   "wiki": [],
    "q": [
-    "Nakazakicho Osaka",
-    "中崎町 大阪"
-   ],
-   "geo": "中崎町駅"
+    "Nakazakicho street",
+    "Nakazakicho cafe",
+    "中崎町 路地",
+    "Nakazakinishi Osaka"
+   ]
   },
   "konjaku": {
    "wiki": [
@@ -156,96 +121,57 @@
    ],
    "q": [
     "Osaka Museum of Housing and Living"
-   ],
-   "geo": "大阪くらしの今昔館"
+   ]
   },
   "tenjinbashi": {
    "wiki": [
     "天神橋筋商店街"
    ],
    "q": [
-    "Tenjinbashisuji shopping street"
-   ],
-   "geo": "天神橋筋六丁目駅"
-  },
-  "nakanoshima": {
-   "wiki": [
-    "大阪市中央公会堂"
-   ],
-   "q": [
-    "Osaka City Central Public Hall night",
-    "Nakanoshima park Osaka rose"
-   ],
-   "geo": "大阪市中央公会堂"
+    "Tenjinbashisuji"
+   ]
   },
   "nakka": {
    "wiki": [
     "大阪中之島美術館"
    ],
    "q": [
-    "Nakanoshima Museum of Art Osaka"
-   ],
-   "geo": "大阪中之島美術館"
+    "Nakanoshima Museum of Art"
+   ]
   },
   "kitahama": {
    "wiki": [
     "北浜"
    ],
    "q": [
-    "Kitahama Osaka riverside",
-    "Tosabori River Kitahama Osaka terrace"
-   ],
-   "geo": "北浜駅 大阪"
+    "Kitahama Osaka river terrace",
+    "Nakanoshima Park rose garden Osaka"
+   ]
   },
   "castle": {
-   "wiki": [
-    "大阪城"
-   ],
+   "wiki": [],
    "q": [
-    "Osaka Castle plum blossom",
-    "Osaka Castle cherry blossom",
-    "Osaka Castle tower"
-   ],
-   "geo": "大阪城天守閣"
-  },
-  "shinsekai": {
-   "wiki": [
-    "通天閣",
-    "新世界 (大阪)"
-   ],
-   "q": [
-    "Tsutenkaku Shinsekai night",
-    "Shinsekai Osaka street Tsutenkaku"
-   ],
-   "geo": "通天閣"
+    "Osaka Castle plum grove",
+    "Osaka Castle ume",
+    "Osaka Castle night"
+   ]
   },
   "harukas": {
    "wiki": [
     "あべのハルカス"
    ],
    "q": [
-    "Abeno Harukas observatory night view",
-    "Harukas 300"
-   ],
-   "geo": "あべのハルカス"
+    "Harukas 300 observatory",
+    "View from Abeno Harukas night"
+   ]
   },
   "shitennoji": {
    "wiki": [
     "四天王寺"
    ],
    "q": [
-    "Shitennoji Osaka pagoda"
-   ],
-   "geo": "四天王寺 大阪市"
-  },
-  "spaworld": {
-   "wiki": [
-    "スパワールド"
-   ],
-   "q": [
-    "Spa World Osaka"
-   ],
-   "geo": "スパワールド 大阪"
+    "Shitenno-ji Osaka pagoda"
+   ]
   },
   "kaiyukan": {
    "wiki": [
@@ -253,9 +179,8 @@
    ],
    "q": [
     "Kaiyukan whale shark",
-    "Osaka Aquarium Kaiyukan jellyfish"
-   ],
-   "geo": "海遊館"
+    "Osaka Aquarium Kaiyukan"
+   ]
   },
   "tempozan": {
    "wiki": [
@@ -263,80 +188,51 @@
    ],
    "q": [
     "Tempozan Ferris Wheel"
-   ],
-   "geo": "天保山大観覧車"
+   ]
   },
   "solaniwa": {
    "wiki": [
-    "大阪ベイタワー"
+    "空庭温泉"
    ],
    "q": [
     "Solaniwa Onsen",
-    "空庭温泉",
-    "Osaka Bay Tower"
-   ],
-   "geo": "空庭温泉"
-  },
-  "usj": {
-   "wiki": [
-    "ユニバーサル・スタジオ・ジャパン"
-   ],
-   "q": [
-    "Super Nintendo World Universal Studios Japan",
-    "Universal Studios Japan Hogwarts Castle",
-    "Universal Studios Japan globe"
-   ],
-   "geo": "ユニバーサル・スタジオ・ジャパン"
+    "Osaka Bay Tower",
+    "footbath Japanese garden"
+   ]
   },
   "sumiyoshi": {
    "wiki": [
     "住吉大社"
    ],
    "q": [
-    "Sumiyoshi Taisha Sorihashi bridge"
-   ],
-   "geo": "住吉大社"
+    "Sumiyoshi Taisha bridge"
+   ]
   },
   "botanical": {
    "wiki": [
-    "長居植物園"
+    "大阪市立長居植物園"
    ],
    "q": [
     "teamLab Botanical Garden Osaka",
-    "Nagai Botanical Garden teamLab"
-   ],
-   "geo": "長居植物園"
+    "Nagai Botanical Garden"
+   ]
   },
   "expo70": {
    "wiki": [
     "太陽の塔"
    ],
    "q": [
-    "Tower of the Sun Expo Commemoration Park",
-    "Expo Commemoration Park plum"
-   ],
-   "geo": "太陽の塔"
+    "Tower of the Sun Osaka"
+   ]
   },
   "cupnoodle": {
    "wiki": [
-    "カップヌードルミュージアム 大阪池田",
-    "安藤百福発明記念館"
+    "カップヌードルミュージアム 大阪池田"
    ],
    "q": [
     "Cup Noodles Museum Osaka Ikeda",
-    "Momofuku Ando Instant Ramen Museum Ikeda"
-   ],
-   "geo": "カップヌードルミュージアム 大阪池田"
-  },
-  "katsuoji": {
-   "wiki": [
-    "勝尾寺"
-   ],
-   "q": [
-    "Katsuo-ji daruma Minoh",
-    "勝尾寺 だるま"
-   ],
-   "geo": "勝尾寺 箕面市"
+    "Momofuku Ando Instant Ramen Museum"
+   ]
   },
   "rinku": {
    "wiki": [
@@ -345,59 +241,42 @@
    "q": [
     "Rinku Premium Outlets",
     "Rinku Town ferris wheel"
-   ],
-   "geo": "りんくうプレミアム・アウトレット"
+   ]
   },
   "inari": {
    "wiki": [
     "伏見稲荷大社"
    ],
    "q": [
-    "Fushimi Inari Taisha senbon torii",
-    "Fushimi Inari torii path"
-   ],
-   "geo": "伏見稲荷大社"
+    "Fushimi Inari senbon torii"
+   ]
   },
   "kiyomizu": {
    "wiki": [
     "清水寺"
    ],
    "q": [
-    "Kiyomizu-dera Kyoto stage",
-    "Kiyomizu-dera winter"
-   ],
-   "geo": "清水寺 京都市"
-  },
-  "sannenzaka": {
-   "wiki": [
-    "産寧坂",
-    "法観寺"
-   ],
-   "q": [
-    "Yasaka Pagoda Kyoto street",
-    "Ninenzaka Kyoto"
-   ],
-   "geo": "産寧坂"
+    "Kiyomizu-dera stage",
+    "Kiyomizu-dera Kyoto"
+   ]
   },
   "gion": {
    "wiki": [
-    "祇園"
+    "花見小路通"
    ],
    "q": [
-    "Gion Hanamikoji Kyoto evening",
-    "Gion Shirakawa Kyoto night",
-    "Yasaka Shrine night"
-   ],
-   "geo": "花見小路通"
+    "Gion Hanamikoji",
+    "Gion Shirakawa Kyoto",
+    "Yasaka Shrine Kyoto night"
+   ]
   },
   "nishiki": {
    "wiki": [
     "錦市場"
    ],
    "q": [
-    "Nishiki Market Kyoto"
-   ],
-   "geo": "錦市場"
+    "Nishiki Market"
+   ]
   },
   "arashiyama": {
    "wiki": [
@@ -405,89 +284,49 @@
    ],
    "q": [
     "Arashiyama bamboo grove",
-    "Togetsukyo bridge Arashiyama"
-   ],
-   "geo": "渡月橋"
+    "Sagano bamboo forest"
+   ]
   },
   "tenryuji": {
    "wiki": [
     "天龍寺"
    ],
    "q": [
-    "Tenryu-ji Sogenchi garden"
-   ],
-   "geo": "天龍寺 京都市"
+    "Tenryu-ji garden pond"
+   ]
   },
   "torokko": {
    "wiki": [
     "嵯峨野観光鉄道"
    ],
    "q": [
-    "Sagano Scenic Railway train",
-    "Sagano Romantic Train"
-   ],
-   "geo": "トロッコ嵯峨駅"
-  },
-  "kinkaku": {
-   "wiki": [
-    "鹿苑寺"
-   ],
-   "q": [
-    "Kinkaku-ji Kyoto pond",
-    "Kinkaku-ji snow"
-   ],
-   "geo": "鹿苑寺"
-  },
-  "ginkaku": {
-   "wiki": [
-    "慈照寺",
-    "哲学の道"
-   ],
-   "q": [
-    "Ginkaku-ji Kyoto garden",
-    "Philosopher's Path Kyoto"
-   ],
-   "geo": "慈照寺"
+    "Sagano Scenic Railway"
+   ]
   },
   "nijo": {
    "wiki": [
     "二条城"
    ],
    "q": [
-    "Nijo Castle Karamon",
-    "Nijo Castle Ninomaru Palace"
-   ],
-   "geo": "二条城"
+    "Nijo Castle Karamon"
+   ]
   },
   "teamlab": {
    "wiki": [
     "チームラボ"
    ],
    "q": [
-    "teamLab Biovortex Kyoto",
-    "teamLab installation lights",
-    "teamLab Borderless"
-   ],
-   "geo": "チームラボ バイオヴォルテックス 京都"
+    "teamLab Borderless",
+    "teamLab Planets"
+   ]
   },
   "byodoin": {
    "wiki": [
     "平等院"
    ],
    "q": [
-    "Byodo-in Phoenix Hall Uji"
-   ],
-   "geo": "平等院"
-  },
-  "nmuseum": {
-   "wiki": [
-    "ニンテンドーミュージアム"
-   ],
-   "q": [
-    "Nintendo Museum Uji",
-    "Nintendo Museum Kyoto"
-   ],
-   "geo": "ニンテンドーミュージアム"
+    "Byodo-in Phoenix Hall"
+   ]
   },
   "narapark": {
    "wiki": [
@@ -495,9 +334,8 @@
    ],
    "q": [
     "Nara Park deer",
-    "Nara deer bowing"
-   ],
-   "geo": "奈良公園"
+    "Nara deer"
+   ]
   },
   "todaiji": {
    "wiki": [
@@ -505,9 +343,8 @@
    ],
    "q": [
     "Todai-ji Great Buddha Hall",
-    "Todai-ji Daibutsu"
-   ],
-   "geo": "東大寺大仏殿"
+    "Daibutsu Todaiji"
+   ]
   },
   "kasuga": {
    "wiki": [
@@ -515,29 +352,15 @@
    ],
    "q": [
     "Kasuga-taisha lanterns"
-   ],
-   "geo": "春日大社"
+   ]
   },
   "naramachi": {
    "wiki": [
-    "ならまち",
     "奈良町"
    ],
    "q": [
-    "Naramachi Nara street",
-    "Naramachi traditional house"
-   ],
-   "geo": "ならまち 奈良市"
-  },
-  "kitano": {
-   "wiki": [
-    "風見鶏の館"
-   ],
-   "q": [
-    "Kitano Ijinkan Weathercock House Kobe",
-    "Kazamidori no Yakata"
-   ],
-   "geo": "風見鶏の館"
+    "Naramachi"
+   ]
   },
   "harbor": {
    "wiki": [
@@ -545,120 +368,78 @@
    ],
    "q": [
     "Kobe Harborland night",
-    "Kobe Meriken Park night Port Tower"
-   ],
-   "geo": "神戸ハーバーランド umie モザイク"
+    "Meriken Park Kobe night"
+   ]
   },
   "porttower": {
    "wiki": [
     "神戸ポートタワー"
    ],
    "q": [
-    "Kobe Port Tower night"
-   ],
-   "geo": "神戸ポートタワー"
+    "Kobe Port Tower"
+   ]
   },
   "nankin": {
    "wiki": [
-    "南京町 (神戸市)",
-    "南京町"
+    "南京町 (神戸市)"
    ],
    "q": [
-    "Nankinmachi Kobe Chinatown"
-   ],
-   "geo": "南京町 神戸市"
+    "Nankinmachi Kobe"
+   ]
   },
   "herb": {
    "wiki": [
     "神戸布引ハーブ園"
    ],
    "q": [
-    "Nunobiki Herb Garden Kobe",
+    "Nunobiki Herb Garden",
     "Shin-Kobe Ropeway"
-   ],
-   "geo": "神戸布引ハーブ園"
+   ]
   },
   "arima": {
    "wiki": [
     "有馬温泉"
    ],
    "q": [
-    "Arima Onsen Kin no Yu",
-    "Arima Onsen town street"
-   ],
-   "geo": "有馬温泉 金の湯"
+    "Arima Onsen street",
+    "Kin no Yu Arima"
+   ]
   },
   "atoa": {
    "wiki": [
-    "Átoa",
     "神戸ポートミュージアム"
    ],
    "q": [
-    "atoa Kobe aquarium",
-    "Kobe Port Museum atoa"
-   ],
-   "geo": "神戸ポートミュージアム"
+    "atoa Kobe",
+    "Kobe Port Museum",
+    "jellyfish aquarium Japan"
+   ]
   },
   "himeji": {
    "wiki": [
     "姫路城"
    ],
    "q": [
-    "Himeji Castle",
-    "Himeji Castle cherry blossom"
-   ],
-   "geo": "姫路城"
-  },
-  "f-wanaka": {
-   "wiki": [
-    "たこ焼き"
-   ],
-   "q": [
-    "takoyaki Osaka Wanaka",
-    "takoyaki"
-   ],
-   "geo": "たこ焼道楽わなか 千日前本店"
+    "Himeji Castle"
+   ]
   },
   "f-mizuno": {
    "wiki": [
     "お好み焼き"
    ],
    "q": [
-    "okonomiyaki Mizuno Osaka",
-    "okonomiyaki Osaka"
-   ],
-   "geo": "美津の 道頓堀"
+    "okonomiyaki Osaka",
+    "okonomiyaki teppan"
+   ]
   },
   "f-kinryu": {
    "wiki": [
     "金龍ラーメン"
    ],
    "q": [
-    "Kinryu Ramen Dotonbori",
-    "tonkotsu ramen"
-   ],
-   "geo": "金龍ラーメン 道頓堀店"
-  },
-  "f-551": {
-   "wiki": [
-    "551蓬莱",
-    "豚まん"
-   ],
-   "q": [
-    "551 Horai butaman",
-    "nikuman steamed bun Japan"
-   ],
-   "geo": "551蓬莱 本店"
-  },
-  "f-rikuro": {
-   "wiki": [
-    "りくろーおじさんの店"
-   ],
-   "q": [
-    "Rikuro Ojisan cheesecake",
-    "Japanese cheesecake souffle"
-   ],
-   "geo": "りくろーおじさんの店 なんば本店"
+    "Kinryu Ramen Osaka",
+    "Dotonbori ramen"
+   ]
   },
   "f-jiyuken": {
    "wiki": [
@@ -666,97 +447,60 @@
    ],
    "q": [
     "Jiyuken curry Osaka",
-    "Japanese curry raw egg"
-   ],
-   "geo": "自由軒 難波本店"
+    "dry curry raw egg Japan"
+   ]
   },
   "f-hokkyoku": {
    "wiki": [
-    "オムライス",
-    "北極星 (飲食店)"
+    "オムライス"
    ],
    "q": [
-    "Hokkyokusei omurice",
-    "omurice Japan"
-   ],
-   "geo": "北極星 心斎橋本店"
-  },
-  "f-meoto": {
-   "wiki": [
-    "夫婦善哉",
-    "汁粉"
-   ],
-   "q": [
-    "Meoto Zenzai Hozenji",
-    "zenzai red bean soup mochi"
-   ],
-   "geo": "夫婦善哉 法善寺"
-  },
-  "f-kiji": {
-   "wiki": [
-    "モダン焼き"
-   ],
-   "q": [
-    "modanyaki",
-    "okonomiyaki yakisoba Osaka Kiji"
-   ],
-   "geo": "きじ 梅田スカイビル 滝見小路"
+    "omurice",
+    "Hokkyokusei"
+   ]
   },
   "f-hanadako": {
-   "wiki": [],
+   "wiki": [
+    "たこ焼き"
+   ],
    "q": [
     "negi takoyaki",
-    "takoyaki green onion mayonnaise",
-    "takoyaki boat"
-   ],
-   "geo": "はなだこ 新梅田食道街"
+    "takoyaki Osaka"
+   ]
   },
   "f-timeout": {
    "wiki": [],
    "q": [
     "Time Out Market Osaka",
-    "food hall Osaka"
-   ],
-   "geo": "タイムアウトマーケット大阪"
+    "food hall Japan",
+    "Osaka food court"
+   ]
   },
   "f-ikayaki": {
    "wiki": [
     "いか焼き"
    ],
    "q": [
-    "ikayaki Hanshin Umeda",
     "ikayaki Osaka"
-   ],
-   "geo": "阪神梅田本店"
+   ]
   },
-  "f-daruma": {
+  "f-yaekatsu": {
    "wiki": [
     "串カツ"
    ],
    "q": [
-    "Kushikatsu Daruma Shinsekai",
-    "kushikatsu Osaka"
-   ],
-   "geo": "串かつだるま 新世界総本店"
-  },
-  "f-yaekatsu": {
-   "wiki": [],
-   "q": [
-    "kushikatsu Shinsekai",
-    "kushiage skewers Japan"
-   ],
-   "geo": "八重勝 新世界"
+    "kushikatsu",
+    "kushikatsu Shinsekai Osaka"
+   ]
   },
   "f-sennariya": {
    "wiki": [
     "ミックスジュース"
    ],
    "q": [
-    "mixed juice Osaka coffee",
-    "Sennariya coffee Shinsekai",
-    "kissaten Japan cream soda"
-   ],
-   "geo": "千成屋珈琲"
+    "mixed juice Osaka",
+    "kissaten Osaka"
+   ]
   },
   "f-naniwa": {
    "wiki": [
@@ -765,130 +509,74 @@
    "q": [
     "Naniwa Kuishinbo Yokocho",
     "Tempozan Marketplace"
-   ],
-   "geo": "天保山マーケットプレース"
-  },
-  "f-kinopio": {
-   "wiki": [
-    "スーパー・ニンテンドー・ワールド"
-   ],
-   "q": [
-    "Kinopio's Cafe Super Nintendo World",
-    "Super Nintendo World food"
-   ]
-  },
-  "f-butterbeer": {
-   "wiki": [
-    "バタービール"
-   ],
-   "q": [
-    "butterbeer Universal Studios Japan",
-    "Butterbeer Wizarding World"
    ]
   },
   "f-takomuseum": {
    "wiki": [
-    "ユニバーサル・シティウォーク大阪"
+    "大阪たこ焼きミュージアム"
    ],
    "q": [
     "Osaka Takoyaki Museum",
-    "Universal CityWalk Osaka"
-   ],
-   "geo": "ユニバーサル・シティウォーク大阪"
+    "Universal CityWalk Osaka",
+    "takoyaki cooking"
+   ]
   },
   "f-joterrace": {
    "wiki": [],
    "q": [
     "Jo-Terrace Osaka",
-    "JO-TERRACE OSAKA castle park"
-   ],
-   "geo": "ジョーテラス・オオサカ"
-  },
-  "f-okutan": {
-   "wiki": [
-    "湯豆腐"
-   ],
-   "q": [
-    "yudofu Kyoto",
-    "Okutan tofu Kyoto"
-   ],
-   "geo": "奥丹清水"
+    "Osaka Castle Park cafe"
+   ]
   },
   "f-tsujiri": {
-   "wiki": [
-    "パフェ"
-   ],
+   "wiki": [],
    "q": [
-    "matcha parfait Kyoto",
-    "matcha parfait"
-   ],
-   "geo": "祇園辻利 祇園本店"
+    "matcha parfait",
+    "Gion Tsujiri",
+    "抹茶パフェ"
+   ]
   },
   "f-arabica": {
    "wiki": [],
    "q": [
-    "% Arabica Kyoto Arashiyama",
-    "Arabica coffee Kyoto Higashiyama"
-   ],
-   "geo": "%アラビカ 京都 嵐山"
+    "% Arabica Kyoto",
+    "Arabica Kyoto coffee",
+    "latte art Kyoto"
+   ]
   },
   "f-nishikifood": {
-   "wiki": [],
-   "q": [
-    "Nishiki Market food tako tamago",
-    "Nishiki Market skewer",
-    "Kyoto dashimaki tamago"
-   ],
-   "geo": "三木鶏卵 錦市場"
-  },
-  "f-inarizushi": {
    "wiki": [
-    "稲荷寿司"
+    "だし巻き卵"
    ],
    "q": [
-    "inarizushi",
-    "Fushimi Inari food stall"
-   ],
-   "geo": "祢ざめ家 伏見"
+    "dashimaki tamago",
+    "Nishiki Market food"
+   ]
   },
   "f-nakamura": {
    "wiki": [],
    "q": [
-    "Nakamura Tokichi Uji",
-    "matcha jelly dessert Uji",
-    "matcha dessert Kyoto"
-   ],
-   "geo": "中村藤吉本店 宇治"
-  },
-  "f-nakatanido": {
-   "wiki": [
-    "草餅"
-   ],
-   "q": [
-    "Nakatanidou mochi Nara",
-    "yomogi mochi Nara pounding"
-   ],
-   "geo": "中谷堂 奈良"
+    "Nakamura Tokichi",
+    "matcha jelly",
+    "Uji matcha sweets"
+   ]
   },
   "f-daibutsupudding": {
    "wiki": [
     "プリン"
    ],
    "q": [
-    "custard pudding glass jar Japan",
-    "Daibutsu Pudding Nara"
-   ],
-   "geo": "夢風ひろば 奈良"
+    "custard pudding Japan caramel",
+    "purin dessert"
+   ]
   },
   "f-shizuka": {
    "wiki": [
     "釜飯"
    ],
    "q": [
-    "kamameshi",
-    "kamameshi Nara"
-   ],
-   "geo": "志津香 奈良"
+    "kamameshi"
+   ]
   },
   "f-roshoki": {
    "wiki": [
@@ -896,64 +584,89 @@
    ],
    "q": [
     "Roshoki Kobe",
-    "butaman Kobe Nankinmachi"
-   ],
-   "geo": "老祥記"
+    "butaman Kobe"
+   ]
   },
   "f-freundlieb": {
    "wiki": [
     "フロインドリーブ"
    ],
    "q": [
-    "Freundlieb Kobe church cafe"
-   ],
-   "geo": "フロインドリーブ 神戸"
+    "Freundlieb Kobe"
+   ]
   },
   "f-steakland": {
    "wiki": [
-    "神戸ビーフ"
+    "鉄板焼き"
    ],
    "q": [
     "Kobe beef teppanyaki",
     "Kobe beef steak"
-   ],
-   "geo": "ステーキランド 神戸"
+   ]
   },
   "f-nishimura": {
    "wiki": [
     "にしむら珈琲店"
    ],
    "q": [
-    "Nishimura Coffee Kobe"
-   ],
-   "geo": "にしむら珈琲店 中山手本店"
-  },
-  "f-tansan": {
-   "wiki": [
-    "炭酸せんべい"
-   ],
-   "q": [
-    "tansan senbei Arima",
-    "Arima Onsen senbei"
-   ],
-   "geo": "三津森 有馬"
+    "Nishimura Coffee Kobe",
+    "siphon coffee Japan"
+   ]
   },
   "f-kitahamacafe": {
-   "wiki": [],
-   "q": [
-    "Kitahama Retro building Osaka",
-    "cafe terrace river Osaka",
-    "coffee cafe Osaka"
+   "wiki": [
+    "北浜レトロビルヂング"
    ],
-   "geo": "北浜レトロ"
+   "q": [
+    "Kitahama Retro",
+    "afternoon tea scones"
+   ]
   },
   "f-nakazakicafe": {
    "wiki": [],
    "q": [
-    "Nakazakicho cafe",
-    "retro cafe Japan kominka",
-    "cafe latte cake Japan"
+    "kominka cafe",
+    "古民家カフェ",
+    "cafe Osaka interior"
    ]
   }
- }
+ },
+ "osm": [
+  {
+   "names": "わなか|551|りくろー|自由軒|夫婦善哉|きじ|はなだこ|タイムアウト|Time Out|串かつだるま|だるま 新世界|千成屋|ジョー.?テラス|JO-TERRACE|Nintendo OSAKA|ニンテンドー.?オーサカ|ポケモン|大丸|ドン.キホーテ|三角公園|御津公園|グリコ|オタロード|北極星|八重勝|空庭温泉",
+   "box": [
+    34.6,
+    135.42,
+    34.72,
+    135.54
+   ]
+  },
+  {
+   "names": "奥丹|辻利|アラビカ|ARABICA|Arabica|三木鶏卵|チームラボ|teamLab|竹林の小径|千本鳥居|清水の舞台|八坂の塔|法観寺",
+   "box": [
+    34.95,
+    135.65,
+    35.05,
+    135.8
+   ]
+  },
+  {
+   "names": "にしむら|ステーキランド|金の湯|三津森|BE KOBE|老祥記|アトア",
+   "box": [
+    34.67,
+    135.16,
+    34.81,
+    135.26
+   ]
+  },
+  {
+   "names": "東大寺|大仏殿|中谷堂|志津香|大仏プリン|夢風ひろば|格子の家",
+   "box": [
+    34.67,
+    135.82,
+    34.7,
+    135.86
+   ]
+  }
+ ]
 }

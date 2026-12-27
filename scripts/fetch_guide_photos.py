@@ -3,38 +3,60 @@
 첫 화면 사이트의 사진(images/, photos.js)과는 완전히 별개다.
 
 guide/photos-src.json
-- "candidates": {키: {"wiki": [일본어 위키백과 제목], "q": [위키미디어 공용 검색어], "geo": 지도 검색어}}
+- "candidates": {키: {"wiki": [일본어 위키백과 제목], "q": [위키미디어 공용 검색어]}}
     → 후보 사진을 모아 guide/preview/ 에 한눈에 보는 표로 저장한다. 사람이 보고 고른다.
+- "osm": [{"names": "이름|이름", "box": [남, 서, 북, 동]}]
+    → 오픈스트리트맵에서 가게 위치를 찾아 guide/preview/osm.json 에 적는다.
 - "final": {키: "위키미디어 공용 파일 이름"}
     → 고른 사진을 guide/images/ 에 저장하고 guide/photos.js 에 찍은 사람과 이용 조건을 적는다.
+
+위키미디어는 한꺼번에 많이 물으면 막으므로 한 번에 하나씩, 쉬어 가며 받는다.
 """
 import html, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
-from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw
 
 UA = {"User-Agent": "TripGuidePhotoPicker/1.0 (personal trip planner; python-urllib)"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GUIDE = os.path.join(ROOT, "guide")
+PREVIEW = os.path.join(GUIDE, "preview")
 COMMONS = "https://commons.wikimedia.org/w/api.php?format=json&action=query"
 JAWIKI = "https://ja.wikipedia.org/w/api.php?format=json&action=query"
 INFO = "&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|LicenseUrl"
+START, BUDGET = time.time(), 21 * 60  # 이 시간이 지나면 모은 데까지만 저장한다
+LOG, last = [], 0.0
 
 
-def get(url, binary=False, tries=5):
+def log(text):
+    line = f"{time.time() - START:6.0f}s {text}"
+    LOG.append(line)
+    print(line, flush=True)
+
+
+def late():
+    return time.time() - START > BUDGET
+
+
+def get(url, binary=False, data=None, gap=0.9, tries=7):
+    """한 번에 하나씩 받는다. 서버가 쉬라고 하면(429) 쉬었다가 다시 묻는다."""
+    global last
     for i in range(tries):
+        time.sleep(max(0, last + gap - time.time()))
+        last = time.time()
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
-                data = r.read()
-            return data if binary else json.loads(data)
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=UA), timeout=100 if data else 40) as r:
+                body = r.read()
+            return body if binary else json.loads(body)
         except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 502, 503, 504) and i < tries - 1:
-                time.sleep(3 * (i + 1))
-                continue
-            raise
-        except (urllib.error.URLError, TimeoutError):
-            if i == tries - 1:
+            if e.code not in (429, 500, 502, 503, 504) or i == tries - 1 or late():
                 raise
-            time.sleep(2 * (i + 1))
+            after = e.headers.get("Retry-After", "")
+            wait = min(70, int(after) if after.isdigit() else 6 * (i + 1))
+            log(f"    {e.code}: {wait}초 쉬기 ({url[8:60]})")
+            time.sleep(wait)
+        except (urllib.error.URLError, TimeoutError):
+            if i == tries - 1 or late():
+                raise
+            time.sleep(3 * (i + 1))
 
 
 def quote(s):
@@ -52,11 +74,20 @@ def to_info(page):
             "by": re.sub(r"\s+", " ", text("Artist"))[:80], "lic": text("LicenseShortName")}
 
 
-def search(query, limit=6):
-    pages = get(f"{COMMONS}&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch={quote('filetype:bitmap ' + query)}{INFO}&iiurlwidth=330")
-    pages = sorted(pages.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
-    out = [i for i in map(to_info, pages) if i and i["w"] >= i["h"]]
+def usable(pages, limit):
+    out = [i for i in map(to_info, pages) if i and i["w"] >= i["h"] * 1.05 and not re.search(r"logo|map|icon|diagram|route", i["file"], re.I)]
     return out[:limit]
+
+
+def search(query, limit=7):
+    pages = get(f"{COMMONS}&generator=search&gsrnamespace=6&gsrlimit=24&gsrsearch={quote('filetype:bitmap ' + query)}{INFO}&iiurlwidth=330")
+    return usable(sorted(pages.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0)), limit)
+
+
+def article(title, limit=7):
+    """일본어 위키백과 글에 실린 사진 (위키미디어 공용에 있는 것만)."""
+    pages = get(f"{JAWIKI}&redirects=1&generator=images&gimlimit=40&titles={quote(title)}{INFO}&iiurlwidth=330")
+    return usable([p for p in pages.get("query", {}).get("pages", {}).values() if p.get("imagerepository") == "shared"], limit)
 
 
 def by_file(names, width):
@@ -64,134 +95,120 @@ def by_file(names, width):
     return {i["file"]: i for i in map(to_info, pages.get("query", {}).get("pages", {}).values()) if i}
 
 
-def wiki(title):
-    """일본어 위키백과 문서의 대표 사진 이름과 좌표."""
-    pages = get(f"{JAWIKI}&redirects=1&prop=pageimages|coordinates&piprop=name&titles={quote(title)}").get("query", {}).get("pages", {})
-    page = next(iter(pages.values()), {})
-    c = (page.get("coordinates") or [None])[0]
-    return page.get("pageimage"), ([round(c["lat"], 5), round(c["lon"], 5)] if c else None)
-
-
-def geocode(q):
-    """OpenStreetMap 에서 가게 위치 찾기 (1초에 한 번만)."""
-    time.sleep(1.2)
-    rows = get(f"https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&countrycodes=jp&q={quote(q)}")
-    return [[round(float(r["lat"]), 5), round(float(r["lon"]), 5), r.get("type", ""), r.get("display_name", "")[:90]] for r in rows]
-
-
-def candidates(item):
-    key, c = item
-    found, geo = [], None
-    for t in c.get("wiki", []):
-        try:
-            name, pos = wiki(t)
-            geo = geo or pos
-            if name:
-                found += [i for i in by_file([name.replace("_", " ")], 330).values()]
-        except Exception as e:
-            print(f"  - {key} wiki:{t}: {e}")
-    for q in c.get("q", []):
-        try:
-            found += search(q)
-        except Exception as e:
-            print(f"  - {key} q:{q}: {e}")
+def candidates(key, c):
+    found = []
+    for fn, words in ((article, c.get("wiki", [])), (search, c.get("q", []))):
+        for w in words:
+            if late():
+                break
+            try:
+                found.append(fn(w))
+            except Exception as e:
+                log(f"  - {key} {w}: {e}")
     seen, out = set(), []
-    for i in found:
-        if i["file"] in seen or re.search(r"logo|map|icon|diagram", i["file"], re.I):
-            continue
-        seen.add(i["file"])
-        out.append(i)
-    return key, out[:8], geo
+    for n in range(7):  # 검색어마다 번갈아 하나씩
+        for one in found:
+            if n < len(one) and one[n]["file"] not in seen:
+                seen.add(one[n]["file"])
+                out.append(one[n])
+    return out[:10]
+
+
+W, H, COLS, ROWS = 236, 158, 8, 6
 
 
 def make_preview(cands):
-    out_dir = os.path.join(GUIDE, "preview")
-    os.makedirs(out_dir, exist_ok=True)
-    for f in os.listdir(out_dir):
-        os.remove(os.path.join(out_dir, f))
-    with ThreadPoolExecutor(4) as ex:
-        rows = list(ex.map(candidates, cands.items()))
-    index, geo = {}, {}
-    W, H, COLS, PER = 236, 158, 8, 7
-    def thumb(info):
-        try:
-            im = Image.open(io.BytesIO(get(info["thumb"], binary=True))).convert("RGB")
-        except Exception as e:
-            print(f"  - {info['file']}: {e}")
-            return None
-        s = max(W / im.width, H / im.height)
-        im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
-        x, y = (im.width - W) // 2, (im.height - H) // 2
-        return im.crop((x, y, x + W, y + H))
-    for n in range(0, len(rows), PER):
-        part = rows[n:n + PER]
-        sheet = Image.new("RGB", (W * COLS, (H + 20) * len(part)), "white")
+    cells, index, sheets = [], {}, 0
+    def flush():
+        nonlocal cells, sheets
+        sheet = Image.new("RGB", (W * COLS, (H + 18) * ((len(cells) + COLS - 1) // COLS)), "white")
         draw = ImageDraw.Draw(sheet)
-        for r, (key, infos, pos) in enumerate(part):
-            index[key] = [{k: i[k] for k in ("file", "w", "h", "lic")} for i in infos]
-            geo[key] = {"wiki": pos}
-            draw.text((6, r * (H + 20) + 4), f"{key}  (0-{len(infos) - 1})", fill="black")
-            with ThreadPoolExecutor(4) as ex:
-                for c, im in enumerate(ex.map(thumb, infos)):
-                    if im:
-                        sheet.paste(im, (c * W, r * (H + 20) + 20))
-        sheet.save(os.path.join(out_dir, f"sheet-{n // PER:02d}.webp"), "WEBP", quality=62)
+        for i, (label, im) in enumerate(cells):
+            x, y = i % COLS * W, i // COLS * (H + 18)
+            draw.text((x + 4, y + 3), label, fill="black")
+            sheet.paste(im, (x, y + 18))
+        sheet.save(os.path.join(PREVIEW, f"sheet-{sheets:02d}.webp"), "WEBP", quality=66)
+        cells, sheets = [], sheets + 1
     for key, c in cands.items():
-        if c.get("geo"):
+        if late():
+            log(f"시간이 다 돼서 {key} 부터는 못 모았다")
+            break
+        infos = candidates(key, c)
+        index[key] = [{k: i[k] for k in ("file", "w", "h", "lic")} for i in infos]
+        for n, info in enumerate(infos):
             try:
-                geo[key]["osm"] = geocode(c["geo"])
+                im = Image.open(io.BytesIO(get(info["thumb"], binary=True, gap=0.35))).convert("RGB")
             except Exception as e:
-                print(f"  - {key} geo: {e}")
-    dump = lambda name, data: json.dump(data, open(os.path.join(out_dir, name), "w", encoding="utf8"), ensure_ascii=False, indent=0)
-    dump("index.json", index)
-    dump("geo.json", geo)
-    print(f"후보: {len(index)}곳, 사진 없는 곳: {[k for k, v in index.items() if not v]}")
+                log(f"  - {key}:{n}: {e}")
+                continue
+            s = max(W / im.width, H / im.height)
+            im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+            x, y = (im.width - W) // 2, (im.height - H) // 2
+            cells.append((f"{key}:{n}", im.crop((x, y, x + W, y + H))))
+            if len(cells) == COLS * ROWS:
+                flush()
+        dump("index.json", index)
+    if cells:
+        flush()
+    log(f"후보: {len(index)}곳, 사진 없는 곳: {[k for k, v in index.items() if not v]}")
+
+
+def find_shops(rows):
+    parts = "".join(f'nwr["name"~"{r["names"]}"]({",".join(map(str, r["box"]))});' for r in rows)
+    body = ("data=" + quote(f"[out:json][timeout:90];({parts});out center tags;")).encode()
+    for host in ("overpass-api.de", "overpass.kumi.systems", "overpass.private.coffee"):
+        try:
+            found = get(f"https://{host}/api/interpreter", data=body, tries=3)["elements"]
+            keep = ("name", "branch", "shop", "amenity", "tourism", "addr:block_number", "addr:quarter", "addr:neighbourhood")
+            dump("osm.json", [[round(e.get("lat") or e["center"]["lat"], 5), round(e.get("lon") or e["center"]["lon"], 5)] + [f"{k}={e['tags'][k]}" for k in keep if k in e["tags"]] for e in found])
+            return log(f"가게 위치: {len(found)}곳 ({host})")
+        except Exception as e:
+            log(f"  - {host}: {e}")
+
+
+def dump(name, data):
+    with open(os.path.join(PREVIEW, name), "w", encoding="utf8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=0)
 
 
 def save_final(final):
     img_dir = os.path.join(GUIDE, "images")
     os.makedirs(os.path.join(img_dir, "s"), exist_ok=True)
-    names, infos = list(dict.fromkeys(final.values())), {}
+    prev, names, infos = previous(), list(dict.fromkeys(final.values())), {}
     for n in range(0, len(names), 40):
         infos.update(by_file(names[n:n + 40], 1280))
     meta, missing = {}, []
-    def one(item):
-        key, name = item
-        i = infos.get(name)
+    for key, name in final.items():
+        i, big = infos.get(name), os.path.join(img_dir, key + ".webp")
         if not i:
-            return key, None
-        big = os.path.join(img_dir, key + ".webp")
-        old = PREV.get(key)
+            missing.append(key)
+            continue
+        old = prev.get(key)
         if not (old and old.get("file") == name and os.path.exists(big)):  # 이미 받은 사진은 다시 받지 않는다
             im = None
             for url in dict.fromkeys([i["thumb"], i["url"]]):
                 try:
-                    im = Image.open(io.BytesIO(get(url, binary=True))).convert("RGB")
+                    im = Image.open(io.BytesIO(get(url, binary=True, gap=0.6))).convert("RGB")
                     break
                 except Exception as e:
-                    print(f"  - {key}: {e}")
+                    log(f"  - {key}: {e}")
             if im is None:
-                return key, None
+                missing.append(key)
+                continue
             for size, path in ((1000, big), (480, os.path.join(img_dir, "s", key + ".webp"))):
                 t = im.copy()
                 t.thumbnail((size, size), Image.LANCZOS)
                 t.save(path, "WEBP", quality=74, method=6)
-        return key, {k: i[k] for k in ("file", "page", "by", "lic")}
-    with ThreadPoolExecutor(4) as ex:
-        for key, m in ex.map(one, final.items()):
-            if m:
-                meta[key] = m
-            else:
-                missing.append(key)
+        meta[key] = {k: i[k] for k in ("file", "page", "by", "lic")}
     for d in (img_dir, os.path.join(img_dir, "s")):
         for f in os.listdir(d):
-            if f.endswith(".webp") and f[:-5] not in meta:
+            if f.endswith(".webp") and f[:-5] not in final:
                 os.remove(os.path.join(d, f))
     with open(os.path.join(GUIDE, "photos.js"), "w", encoding="utf8") as f:
         f.write("// scripts/fetch_guide_photos.py 가 자동으로 만든 파일 (직접 고치지 마세요)\n")
         f.write("var GUIDE_PHOTOS = " + json.dumps(meta, ensure_ascii=False, indent=0) + ";\n")
         f.write("if (typeof module !== 'undefined') module.exports = GUIDE_PHOTOS;\n")
-    print(f"완료: {len(meta)}/{len(final)}, 못 받은 사진: {missing}")
+    log(f"완료: {len(meta)}/{len(final)}, 못 받은 사진: {missing}")
 
 
 def previous():
@@ -202,12 +219,18 @@ def previous():
         return {}
 
 
-PREV = previous()
-
 if __name__ == "__main__":
     src = json.load(open(os.path.join(GUIDE, "photos-src.json"), encoding="utf8"))
+    if src.get("candidates") or src.get("osm"):
+        os.makedirs(PREVIEW, exist_ok=True)
+        for old_file in os.listdir(PREVIEW):
+            os.remove(os.path.join(PREVIEW, old_file))
+    if src.get("osm"):
+        find_shops(src["osm"])
     if src.get("candidates"):
         make_preview(src["candidates"])
     if src.get("final"):
         save_final(src["final"])
+    if os.path.isdir(PREVIEW):
+        dump("log.json", LOG)
     sys.exit(0)

@@ -1,672 +1,378 @@
 {
- "_설명": "scripts/fetch_guide_photos.py 참고. candidates 는 후보 모으기, osm 은 가게 위치, final 은 고른 사진.",
+ "final": {
+  "dotonbori": "Osaka Dotonbori Ebisu Bridge.jpg",
+  "hozenji": "Osaka - Osaka194.jpg",
+  "kuromon": "黒門市場 2024(1).jpg",
+  "yasaka": "Namba-yasaka-jinja shishibutai.jpg",
+  "amemura": "American-Village -01-.jpg",
+  "denden": "DendenTown-20080309-01.jpg",
+  "skyb": "Worm's-eye view of the Umeda Sky Building at night 20250830.jpg",
+  "ggo": "Umekita Park South Park, Rohto Heart Square Umekita, and Grand Green Osaka South Building.jpg",
+  "hep": "HEP-FIVE in 201409 001.JPG",
+  "konjaku": "Museum of Housing and Living (Osaka Kita-ku) hdsr S5 19.jpg",
+  "tenjinbashi": "Ôsaka - Tenjin-bashi-suji Shôten-gai.jpg",
+  "nakanoshima": "Osaka City Central Public Hall ao.jpg",
+  "nakka": "NAKKA.jpg",
+  "shinsekai": "Shinsekai and Tsutenkaku at night 2019-04-12.jpg",
+  "harukas": "Abeno Harukas viewed from the Nakanoshima Festival Tower in 201510 001.JPG",
+  "shitennoji": "Shitenno-ji, Rokuji-do.jpg",
+  "spaworld": "SpaWorld.jpg",
+  "kaiyukan": "Kaiyukan Manta and Whale shark.JPG",
+  "tempozan": "Osaka Seven-Seas-Mariner02n3200.jpg",
+  "usj": "Super Nintendo World in Universal Studios Japan (53851790346).jpg",
+  "botanical": "Nemophila field at Nagai Botanical Garden.jpg",
+  "cupnoodle": "240810 Cupnoodles Museum Osaka Ikeda Ikeda Osaka pref Japan01s3.jpg",
+  "katsuoji": "Daruma Dolls at Katsuō-ji in 2024 Osaka Japan by Don Ramey Logan.jpg",
+  "rinku": "Rinku premium outlets02s3200.jpg",
+  "kiyomizu": "Kiyomizu-dera, Kyoto, November 2016 -02.jpg",
+  "sannenzaka": "Pedestrian road with pavements and paper umbrellas, Higashiyama-ku, Kyoto, Japan, early morning.jpg",
+  "gion": "Hanamikoji-dori.jpg",
+  "nishiki": "Nishiki market 2024 Dec 31 various.jpeg",
+  "arashiyama": "2021 Sagano Bamboo forest in Arashiyama, Kyoto, Japan.jpg",
+  "tenryuji": "Tenryuji Kyoto02s3s4500.jpg",
+  "torokko": "SaganoTOROCCO-SK200-1.JPG",
+  "kinkaku": "Kinkaku-ji 2015.JPG",
+  "ginkaku": "Ginkakuji Kyoto03-r.jpg",
+  "nijo": "20100717 Kyoto Nijo Castle Garden 2714.jpg",
+  "byodoin": "Byodoin Phoenix Hall Uji 2009.jpg",
+  "nmuseum": "Nintendo Museum Entrance.jpg",
+  "narapark": "Nara Japan 1.jpg",
+  "todaiji": "Daibutsu-den in Todaiji Nara01bs3200.jpg",
+  "kitano": "Kobe City Thomas House.jpg",
+  "harbor": "Kobe Port Tower and Maritime Museum, November 2016.jpg",
+  "porttower": "Kobe port tower and Nihonmaru replica.jpg",
+  "nankin": "Chinatown：神戸南京町 - panoramio.jpg",
+  "herb": "121208 Kobe-Nunobiki ropeway Kobe Hyogo pref Japan01s3.jpg",
+  "arima": "Kin-no-yu Arima Onsen03s3s.jpg",
+  "atoa": "Átoa CAVE.jpg",
+  "himeji": "Château de Himeji02.jpg",
+  "f-wanaka": "Takoyaki by yomi955.jpg",
+  "f-mizuno": "Modern-yaki モダン焼き DSCF3092.jpg",
+  "f-kinryu": "Dotonbori, Osaka - DSC05719.JPG",
+  "f-551": "Hourai butaman.jpg",
+  "f-rikuro": "Soufflé-style cheesecake 001.jpg",
+  "f-jiyuken": "名物カレー（自由軒）.jpg",
+  "f-hokkyoku": "北極星 (17400366753).jpg",
+  "f-meoto": "Japanese shiruko with rice cake.JPG",
+  "f-kiji": "Okonomiyaki 001.jpg",
+  "f-hanadako": "Homemade takoyaki 4.jpg",
+  "f-timeout": "Time Out Market Osaka 2025.jpg",
+  "f-daruma": "KushikatsuDaruma01.jpg",
+  "f-yaekatsu": "Kushikatsu - Shinsekai (28289215848).jpg",
+  "f-naniwa": "Naniwa-Kuishinbo-Yokocho - panoramio.jpg",
+  "f-kinopio": "Lunch at Kinopio's Cafe.jpg",
+  "f-butterbeer": "Wizarding World of Harry Potter - Hog's Head pub beverages (5014156760).jpg",
+  "f-okutan": "Yudōfu 001.jpg",
+  "f-nishikifood": "Dashimaki tamago and teapot by yajico in Ebisu, Tokyo.jpg",
+  "f-arabica": "% Arabica Kyoto Arashiyama.jpg",
+  "f-inarizushi": "Inari zushi in 201902 001.jpg",
+  "f-nakatanido": "Yomogi-dango 001.jpg",
+  "f-shizuka": "Azumino Kamameshi.jpg",
+  "f-freundlieb": "Kobe Union Church09s5s3200.jpg",
+  "f-nishimura": "Nishimura Coffee at Kitanozaka, Kobe - Dec 23, 2011.jpg",
+  "f-tansan": "Mitsumori Tansan Senbei.jpg"
+ },
  "candidates": {
-  "hozenji": {
-   "wiki": [
-    "法善寺 (大阪市)"
-   ],
-   "q": [
-    "Hozenji Yokocho",
-    "Mizukake Fudo Osaka moss"
-   ]
-  },
   "shinsaibashi": {
+   "cat": [
+    "Shinsaibashi-suji",
+    "Shinsaibashisuji Shopping Street"
+   ],
    "wiki": [
     "心斎橋筋商店街"
    ],
    "q": [
-    "Shinsaibashi-suji",
-    "Shinsaibashi shopping arcade crowd"
-   ]
-  },
-  "yasaka": {
-   "wiki": [
-    "難波八阪神社"
-   ],
-   "q": [
-    "Namba Yasaka Shrine",
-    "難波八阪神社 獅子殿"
+    "Shinsaibashi-suji shopping arcade"
    ]
   },
   "cruise": {
-   "wiki": [],
-   "q": [
-    "Tombori River Cruise",
-    "Dotonbori canal boat tour",
-    "とんぼりリバークルーズ"
-   ]
-  },
-  "amemura": {
-   "wiki": [
-    "アメリカ村"
+   "file": [
+    "Dotonbori river cruise.JPG"
+   ],
+   "cat": [
+    "Ebisubashi at night"
    ],
    "q": [
-    "Amerikamura Osaka",
-    "Amemura Osaka street"
-   ]
-  },
-  "denden": {
-   "wiki": [
-    "でんでんタウン"
-   ],
-   "q": [
-    "Nipponbashi Denden Town Osaka",
-    "Den Den Town Osaka night"
+    "Dotonbori cruise boat",
+    "Tombori River Cruise"
    ]
   },
   "pokedx": {
-   "wiki": [
-    "大丸心斎橋店"
+   "file": [
+    "Pokemon Cafe (Shinsaibashi).jpg",
+    "Pokémon Center (Shinsaibashi) - plush dolls.jpg",
+    "Pokémon Center (Shinsaibashi) legendary birds.jpg"
    ],
-   "q": [
-    "Pokemon Center Osaka",
-    "Pokemon Cafe"
-   ]
-  },
-  "donki": {
-   "wiki": [],
-   "q": [
-    "Don Quijote Dotonbori",
-    "Ebisu Tower Dotonbori ferris wheel"
-   ]
-  },
-  "skyb": {
-   "wiki": [
-    "梅田スカイビル"
-   ],
-   "q": [
-    "Umeda Sky Building night",
-    "Floating Garden Observatory Osaka"
-   ]
-  },
-  "ggo": {
-   "wiki": [
-    "グラングリーン大阪"
-   ],
-   "q": [
-    "Grand Green Osaka",
-    "Umekita Park"
-   ]
-  },
-  "hep": {
-   "wiki": [
-    "HEP FIVE"
-   ],
-   "q": [
-    "HEP FIVE ferris wheel",
-    "HEP Five Umeda night"
+   "cat": [
+    "Pokémon Center Osaka (Shinsaibashi)"
    ]
   },
   "pokecenter": {
-   "wiki": [
-    "ポケモンセンター"
+   "file": [
+    "Osaka Pokémon Center.jpg"
+   ],
+   "cat": [
+    "Pokémon Center Osaka"
+   ]
+  },
+  "donki": {
+   "file": [
+    "ドンキホーテ 道頓堀.jpg",
+    "Don Quijote Dōtombori shop.jpg",
+    "Don Quijote Dotombori store.JPG"
+   ],
+   "cat": [
+    "Ebisu Tower"
+   ]
+  },
+  "nintendo": {
+   "cat": [
+    "Nintendo Osaka",
+    "Nintendo OSAKA"
    ],
    "q": [
-    "Pokemon Center store",
-    "Pokemon Center plush"
+    "Nintendo Osaka store",
+    "Nintendo OSAKA Daimaru Umeda"
    ]
   },
   "nakazaki": {
-   "wiki": [],
-   "q": [
-    "Nakazakicho street",
-    "Nakazakicho cafe",
-    "中崎町 路地",
-    "Nakazakinishi Osaka"
-   ]
-  },
-  "konjaku": {
+   "cat": [
+    "Nakazakichō",
+    "Nakazakicho",
+    "Nakazaki, Osaka",
+    "Nakazakinishi, Osaka"
+   ],
    "wiki": [
-    "大阪市立住まいのミュージアム"
+    "中崎町 (大阪市)",
+    "中崎西"
    ],
    "q": [
-    "Osaka Museum of Housing and Living"
-   ]
-  },
-  "tenjinbashi": {
-   "wiki": [
-    "天神橋筋商店街"
-   ],
-   "q": [
-    "Tenjinbashisuji"
-   ]
-  },
-  "nakka": {
-   "wiki": [
-    "大阪中之島美術館"
-   ],
-   "q": [
-    "Nakanoshima Museum of Art"
+    "Nakazakicho Osaka",
+    "中崎町 路地"
    ]
   },
   "kitahama": {
-   "wiki": [
-    "北浜"
+   "cat": [
+    "Kitahama, Osaka"
    ],
    "q": [
-    "Kitahama Osaka river terrace",
-    "Nakanoshima Park rose garden Osaka"
+    "Kitahama Osaka river",
+    "土佐堀川 北浜"
    ]
   },
   "castle": {
-   "wiki": [],
-   "q": [
-    "Osaka Castle plum grove",
-    "Osaka Castle ume",
-    "Osaka Castle night"
-   ]
-  },
-  "harukas": {
-   "wiki": [
-    "あべのハルカス"
+   "file": [
+    "Osaka Castle Plum Grove - Jan 18, 2026.jpg"
+   ],
+   "cat": [
+    "Plum Grove (Osaka Castle)"
    ],
    "q": [
-    "Harukas 300 observatory",
-    "View from Abeno Harukas night"
-   ]
-  },
-  "shitennoji": {
-   "wiki": [
-    "四天王寺"
-   ],
-   "q": [
-    "Shitenno-ji Osaka pagoda"
-   ]
-  },
-  "kaiyukan": {
-   "wiki": [
-    "海遊館"
-   ],
-   "q": [
-    "Kaiyukan whale shark",
-    "Osaka Aquarium Kaiyukan"
-   ]
-  },
-  "tempozan": {
-   "wiki": [
-    "天保山大観覧車"
-   ],
-   "q": [
-    "Tempozan Ferris Wheel"
+    "Osaka Castle keep tower",
+    "大阪城天守閣"
    ]
   },
   "solaniwa": {
-   "wiki": [
-    "空庭温泉"
+   "cat": [
+    "Solaniwa Onsen",
+    "ORC200"
    ],
    "q": [
-    "Solaniwa Onsen",
-    "Osaka Bay Tower",
-    "footbath Japanese garden"
+    "空庭温泉",
+    "露天風呂 庭園 温泉"
    ]
   },
   "sumiyoshi": {
-   "wiki": [
-    "住吉大社"
+   "file": [
+    "Sumiyoshi-taisha, Sorihashi.jpg"
    ],
-   "q": [
-    "Sumiyoshi Taisha bridge"
-   ]
-  },
-  "botanical": {
-   "wiki": [
-    "大阪市立長居植物園"
-   ],
-   "q": [
-    "teamLab Botanical Garden Osaka",
-    "Nagai Botanical Garden"
+   "cat": [
+    "Sorihashi of Sumiyoshi Taisha"
    ]
   },
   "expo70": {
+   "cat": [
+    "Expo Commemoration Park",
+    "Tower of the Sun"
+   ],
    "wiki": [
-    "太陽の塔"
+    "万博記念公園"
    ],
    "q": [
-    "Tower of the Sun Osaka"
-   ]
-  },
-  "cupnoodle": {
-   "wiki": [
-    "カップヌードルミュージアム 大阪池田"
-   ],
-   "q": [
-    "Cup Noodles Museum Osaka Ikeda",
-    "Momofuku Ando Instant Ramen Museum"
-   ]
-  },
-  "rinku": {
-   "wiki": [
-    "りんくうプレミアム・アウトレット"
-   ],
-   "q": [
-    "Rinku Premium Outlets",
-    "Rinku Town ferris wheel"
+    "Banpaku Expo Commemoration Park Osaka"
    ]
   },
   "inari": {
-   "wiki": [
-    "伏見稲荷大社"
+   "file": [
+    "Torii path with lantern at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg",
+    "Double torii path at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg",
+    "FushimiInariTorii.jpg"
    ],
-   "q": [
-    "Fushimi Inari senbon torii"
-   ]
-  },
-  "kiyomizu": {
-   "wiki": [
-    "清水寺"
-   ],
-   "q": [
-    "Kiyomizu-dera stage",
-    "Kiyomizu-dera Kyoto"
-   ]
-  },
-  "gion": {
-   "wiki": [
-    "花見小路通"
-   ],
-   "q": [
-    "Gion Hanamikoji",
-    "Gion Shirakawa Kyoto",
-    "Yasaka Shrine Kyoto night"
-   ]
-  },
-  "nishiki": {
-   "wiki": [
-    "錦市場"
-   ],
-   "q": [
-    "Nishiki Market"
-   ]
-  },
-  "arashiyama": {
-   "wiki": [
-    "嵐山"
-   ],
-   "q": [
-    "Arashiyama bamboo grove",
-    "Sagano bamboo forest"
-   ]
-  },
-  "tenryuji": {
-   "wiki": [
-    "天龍寺"
-   ],
-   "q": [
-    "Tenryu-ji garden pond"
-   ]
-  },
-  "torokko": {
-   "wiki": [
-    "嵯峨野観光鉄道"
-   ],
-   "q": [
-    "Sagano Scenic Railway"
-   ]
-  },
-  "nijo": {
-   "wiki": [
-    "二条城"
-   ],
-   "q": [
-    "Nijo Castle Karamon"
+   "cat": [
+    "Fushimi-Inari-taisha sembon-torii"
    ]
   },
   "teamlab": {
-   "wiki": [
-    "チームラボ"
+   "cat": [
+    "TeamLab"
    ],
    "q": [
-    "teamLab Borderless",
-    "teamLab Planets"
-   ]
-  },
-  "byodoin": {
-   "wiki": [
-    "平等院"
-   ],
-   "q": [
-    "Byodo-in Phoenix Hall"
-   ]
-  },
-  "narapark": {
-   "wiki": [
-    "奈良公園"
-   ],
-   "q": [
-    "Nara Park deer",
-    "Nara deer"
-   ]
-  },
-  "todaiji": {
-   "wiki": [
-    "東大寺"
-   ],
-   "q": [
-    "Todai-ji Great Buddha Hall",
-    "Daibutsu Todaiji"
+    "teamLab Biovortex Kyoto",
+    "teamLab Kyoto"
    ]
   },
   "kasuga": {
-   "wiki": [
-    "春日大社"
+   "file": [
+    "Kasuga-taisha, chumon-1.jpg",
+    "Lanterns at Kasuga Taisha.JPG"
+   ],
+   "cat": [
+    "Setsubun Mantoro Festival"
    ],
    "q": [
     "Kasuga-taisha lanterns"
    ]
   },
   "naramachi": {
-   "wiki": [
-    "奈良町"
+   "file": [
+    "Naramachii01n3200.jpg",
+    "Naramachii02n4592.jpg"
    ],
-   "q": [
+   "cat": [
     "Naramachi"
    ]
   },
-  "harbor": {
-   "wiki": [
-    "神戸ハーバーランド"
-   ],
-   "q": [
-    "Kobe Harborland night",
-    "Meriken Park Kobe night"
-   ]
-  },
-  "porttower": {
-   "wiki": [
-    "神戸ポートタワー"
-   ],
-   "q": [
-    "Kobe Port Tower"
-   ]
-  },
-  "nankin": {
-   "wiki": [
-    "南京町 (神戸市)"
-   ],
-   "q": [
-    "Nankinmachi Kobe"
-   ]
-  },
-  "herb": {
-   "wiki": [
-    "神戸布引ハーブ園"
-   ],
-   "q": [
-    "Nunobiki Herb Garden",
-    "Shin-Kobe Ropeway"
-   ]
-  },
-  "arima": {
-   "wiki": [
-    "有馬温泉"
-   ],
-   "q": [
-    "Arima Onsen street",
-    "Kin no Yu Arima"
-   ]
-  },
-  "atoa": {
-   "wiki": [
-    "神戸ポートミュージアム"
-   ],
-   "q": [
-    "atoa Kobe",
-    "Kobe Port Museum",
-    "jellyfish aquarium Japan"
-   ]
-  },
-  "himeji": {
-   "wiki": [
-    "姫路城"
-   ],
-   "q": [
-    "Himeji Castle"
-   ]
-  },
-  "f-mizuno": {
-   "wiki": [
-    "お好み焼き"
-   ],
-   "q": [
-    "okonomiyaki Osaka",
-    "okonomiyaki teppan"
-   ]
-  },
-  "f-kinryu": {
-   "wiki": [
-    "金龍ラーメン"
-   ],
-   "q": [
-    "Kinryu Ramen Osaka",
-    "Dotonbori ramen"
-   ]
-  },
-  "f-jiyuken": {
-   "wiki": [
-    "自由軒"
-   ],
-   "q": [
-    "Jiyuken curry Osaka",
-    "dry curry raw egg Japan"
-   ]
-  },
-  "f-hokkyoku": {
-   "wiki": [
-    "オムライス"
-   ],
-   "q": [
-    "omurice",
-    "Hokkyokusei"
-   ]
-  },
-  "f-hanadako": {
-   "wiki": [
-    "たこ焼き"
-   ],
-   "q": [
-    "negi takoyaki",
-    "takoyaki Osaka"
-   ]
-  },
-  "f-timeout": {
-   "wiki": [],
-   "q": [
-    "Time Out Market Osaka",
-    "food hall Japan",
-    "Osaka food court"
-   ]
-  },
   "f-ikayaki": {
-   "wiki": [
-    "いか焼き"
+   "file": [
+    "Ika-yaki 001.jpg",
+    "Ikayaki (7629347178).jpg",
+    "Osaka squid.jpg"
    ],
-   "q": [
-    "ikayaki Osaka"
+   "cat": [
+    "Ikayaki"
    ]
   },
-  "f-yaekatsu": {
-   "wiki": [
-    "串カツ"
+  "f-nakazakicafe": {
+   "cat": [
+    "Interiors of cafés in Japan",
+    "Kissaten"
    ],
    "q": [
-    "kushikatsu",
-    "kushikatsu Shinsekai Osaka"
+    "kominka cafe Japan",
+    "古民家カフェ"
+   ]
+  },
+  "f-kitahamacafe": {
+   "cat": [
+    "Kitahama Retro Building"
+   ],
+   "q": [
+    "北浜レトロ",
+    "Kitahama Retro"
+   ]
+  },
+  "f-joterrace": {
+   "file": [
+    "Cafe&pancakes gram Osaka Castle Park castle town store.jpg",
+    "LAWSON Osaka Castle Park store.jpg"
+   ],
+   "cat": [
+    "Jo-Terrace Osaka"
+   ],
+   "q": [
+    "Jo-Terrace Osaka"
    ]
   },
   "f-sennariya": {
+   "cat": [
+    "Mixed juice",
+    "Kissaten"
+   ],
    "wiki": [
     "ミックスジュース"
    ],
    "q": [
-    "mixed juice Osaka",
-    "kissaten Osaka"
-   ]
-  },
-  "f-naniwa": {
-   "wiki": [
-    "天保山マーケットプレース"
-   ],
-   "q": [
-    "Naniwa Kuishinbo Yokocho",
-    "Tempozan Marketplace"
+    "mixed fruit juice glass Japan",
+    "cream soda kissaten"
    ]
   },
   "f-takomuseum": {
-   "wiki": [
-    "大阪たこ焼きミュージアム"
+   "file": [
+    "Takoyaki in Osaka.jpg"
+   ],
+   "cat": [
+    "Ōsaka Takoyaki Museum"
    ],
    "q": [
-    "Osaka Takoyaki Museum",
-    "Universal CityWalk Osaka",
-    "takoyaki cooking"
-   ]
-  },
-  "f-joterrace": {
-   "wiki": [],
-   "q": [
-    "Jo-Terrace Osaka",
-    "Osaka Castle Park cafe"
+    "takoyaki stall Osaka cooking"
    ]
   },
   "f-tsujiri": {
-   "wiki": [],
+   "cat": [
+    "Matcha desserts",
+    "Parfaits in Japan",
+    "Matcha ice cream"
+   ],
    "q": [
     "matcha parfait",
-    "Gion Tsujiri",
     "抹茶パフェ"
    ]
   },
-  "f-arabica": {
-   "wiki": [],
-   "q": [
-    "% Arabica Kyoto",
-    "Arabica Kyoto coffee",
-    "latte art Kyoto"
-   ]
-  },
-  "f-nishikifood": {
-   "wiki": [
-    "だし巻き卵"
+  "f-nakamura": {
+   "cat": [
+    "Nakamura Tokichi"
    ],
    "q": [
-    "dashimaki tamago",
-    "Nishiki Market food"
-   ]
-  },
-  "f-nakamura": {
-   "wiki": [],
-   "q": [
-    "Nakamura Tokichi",
-    "matcha jelly",
-    "Uji matcha sweets"
+    "Nakamura Tokichi Honten",
+    "Uji matcha jelly"
    ]
   },
   "f-daibutsupudding": {
-   "wiki": [
-    "プリン"
+   "cat": [
+    "Purin",
+    "Crème caramel in Japan"
    ],
    "q": [
-    "custard pudding Japan caramel",
-    "purin dessert"
-   ]
-  },
-  "f-shizuka": {
-   "wiki": [
-    "釜飯"
-   ],
-   "q": [
-    "kamameshi"
+    "大仏プリン",
+    "pudding glass jar Japan",
+    "カスタードプリン"
    ]
   },
   "f-roshoki": {
    "wiki": [
     "老祥記"
    ],
-   "q": [
-    "Roshoki Kobe",
-    "butaman Kobe"
-   ]
-  },
-  "f-freundlieb": {
-   "wiki": [
-    "フロインドリーブ"
+   "cat": [
+    "Nankinmachi, Kobe",
+    "Chūkaman"
    ],
    "q": [
-    "Freundlieb Kobe"
+    "豚まん 神戸"
    ]
   },
   "f-steakland": {
-   "wiki": [
-    "鉄板焼き"
+   "file": [
+    "Kobe steak preparation, in kobe, 01.jpg"
    ],
+   "cat": [
+    "Kobe beef",
+    "Teppanyaki"
+   ]
+  },
+  "f-mizuno": {
    "q": [
-    "Kobe beef teppanyaki",
-    "Kobe beef steak"
+    "美津の お好み焼き",
+    "okonomiyaki Dotonbori"
    ]
   },
   "f-nishimura": {
-   "wiki": [
-    "にしむら珈琲店"
+   "cat": [
+    "Nishimura Coffee"
    ],
    "q": [
-    "Nishimura Coffee Kobe",
-    "siphon coffee Japan"
-   ]
-  },
-  "f-kitahamacafe": {
-   "wiki": [
-    "北浜レトロビルヂング"
-   ],
-   "q": [
-    "Kitahama Retro",
-    "afternoon tea scones"
-   ]
-  },
-  "f-nakazakicafe": {
-   "wiki": [],
-   "q": [
-    "kominka cafe",
-    "古民家カフェ",
-    "cafe Osaka interior"
+    "にしむら珈琲店 神戸",
+    "Nishimura Coffee Kobe"
    ]
   }
- },
- "osm": [
-  {
-   "names": "わなか|551|りくろー|自由軒|夫婦善哉|きじ|はなだこ|タイムアウト|Time Out|串かつだるま|だるま 新世界|千成屋|ジョー.?テラス|JO-TERRACE|Nintendo OSAKA|ニンテンドー.?オーサカ|ポケモン|大丸|ドン.キホーテ|三角公園|御津公園|グリコ|オタロード|北極星|八重勝|空庭温泉",
-   "box": [
-    34.6,
-    135.42,
-    34.72,
-    135.54
-   ]
-  },
-  {
-   "names": "奥丹|辻利|アラビカ|ARABICA|Arabica|三木鶏卵|チームラボ|teamLab|竹林の小径|千本鳥居|清水の舞台|八坂の塔|法観寺",
-   "box": [
-    34.95,
-    135.65,
-    35.05,
-    135.8
-   ]
-  },
-  {
-   "names": "にしむら|ステーキランド|金の湯|三津森|BE KOBE|老祥記|アトア",
-   "box": [
-    34.67,
-    135.16,
-    34.81,
-    135.26
-   ]
-  },
-  {
-   "names": "東大寺|大仏殿|中谷堂|志津香|大仏プリン|夢風ひろば|格子の家",
-   "box": [
-    34.67,
-    135.82,
-    34.7,
-    135.86
-   ]
-  }
- ]
+ }
 }

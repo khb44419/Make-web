@@ -3,7 +3,7 @@
 첫 화면 사이트의 사진(images/, photos.js)과는 완전히 별개다.
 
 guide/photos-src.json
-- "candidates": {키: {"wiki": [일본어 위키백과 제목], "q": [위키미디어 공용 검색어]}}
+- "candidates": {키: {"file": [공용 파일 이름], "cat": [공용 분류 이름], "wiki": [일본어 위키백과 제목], "q": [공용 검색어]}}
     → 후보 사진을 모아 guide/preview/ 에 한눈에 보는 표로 저장한다. 사람이 보고 고른다.
 - "osm": [{"names": "이름|이름", "box": [남, 서, 북, 동]}]
     → 오픈스트리트맵에서 가게 위치를 찾아 guide/preview/osm.json 에 적는다.
@@ -26,6 +26,10 @@ START, BUDGET = time.time(), 21 * 60  # 이 시간이 지나면 모은 데까지
 LOG, last = [], 0.0
 
 
+class Busy(Exception):
+    pass
+
+
 def log(text):
     line = f"{time.time() - START:6.0f}s {text}"
     LOG.append(line)
@@ -45,7 +49,12 @@ def get(url, binary=False, data=None, gap=0.9, tries=7):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=UA), timeout=100 if data else 40) as r:
                 body = r.read()
-            return body if binary else json.loads(body)
+            if binary:
+                return body
+            out = json.loads(body)
+            if "error" in out:  # 바쁠 때는 200 으로 답하면서 내용에만 오류를 적어 보낸다
+                raise Busy(out["error"].get("code", "?"))
+            return out
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504) or i == tries - 1 or late():
                 raise
@@ -53,6 +62,11 @@ def get(url, binary=False, data=None, gap=0.9, tries=7):
             wait = min(70, int(after) if after.isdigit() else 6 * (i + 1))
             log(f"    {e.code}: {wait}초 쉬기 ({url[8:60]})")
             time.sleep(wait)
+        except Busy as e:
+            if i == tries - 1 or late():
+                raise
+            log(f"    {e}: {6 * (i + 1)}초 쉬기")
+            time.sleep(6 * (i + 1))
         except (urllib.error.URLError, TimeoutError):
             if i == tries - 1 or late():
                 raise
@@ -90,6 +104,16 @@ def article(title, limit=7):
     return usable([p for p in pages.get("query", {}).get("pages", {}).values() if p.get("imagerepository") == "shared"], limit)
 
 
+def category(name, limit=9):
+    """위키미디어 공용 분류에 들어 있는 사진."""
+    pages = get(f"{COMMONS}&generator=categorymembers&gcmtype=file&gcmlimit=40&gcmtitle={quote('Category:' + name)}{INFO}&iiurlwidth=330")
+    return usable(pages.get("query", {}).get("pages", {}).values(), limit)
+
+
+def named(names):
+    return list(by_file(names, 330).values())  # 이름으로 고른 것은 세로 사진도 보여 준다
+
+
 def by_file(names, width):
     pages = get(f"{COMMONS}&titles={quote('|'.join('File:' + n for n in names))}{INFO}&iiurlwidth={width}")
     return {i["file"]: i for i in map(to_info, pages.get("query", {}).get("pages", {}).values()) if i}
@@ -97,7 +121,7 @@ def by_file(names, width):
 
 def candidates(key, c):
     found = []
-    for fn, words in ((article, c.get("wiki", [])), (search, c.get("q", []))):
+    for fn, words in ((named, [c["file"]] if c.get("file") else []), (category, c.get("cat", [])), (article, c.get("wiki", [])), (search, c.get("q", []))):
         for w in words:
             if late():
                 break
@@ -227,10 +251,10 @@ if __name__ == "__main__":
             os.remove(os.path.join(PREVIEW, old_file))
     if src.get("osm"):
         find_shops(src["osm"])
-    if src.get("candidates"):
-        make_preview(src["candidates"])
     if src.get("final"):
         save_final(src["final"])
+    if src.get("candidates"):
+        make_preview(src["candidates"])
     if os.path.isdir(PREVIEW):
         dump("log.json", LOG)
     sys.exit(0)

@@ -149,6 +149,7 @@ function search(raw) {
   WISHES.forEach(w => { if (find(w.name, q) === 0) Object.entries(w.regions).forEach(([id, d]) => { const r = REGIONS.find(x => x.id === id); out.push({ s: r.ready ? 1 : 3, t: `${r.name} ${w.name}`, d, k: r.ready ? "여행" : "준비 중", go: "region", id, like: w.like }); }); });
   REGIONS.filter(r => r.ready).forEach(r => {
     const R = DATA[r.id];
+    Object.entries(R.groups).forEach(([g, name]) => { if (g !== R.home && find(name, q) === 0) out.push({ s: 0, t: name, d: `${r.name}에 묵으면서 하루 다녀오기`, k: "근교", go: "region", id: r.id, trip: g }); });
     LIKES.forEach(l => { if ((find(l.name, q) >= 0 || inWords(l.words)) && !out.some(o => o.id === r.id && o.like === l.id)) out.push({ s: 2, t: `${r.name} ${l.name}`, d: `${l.name} 위주로 가이드 만들기`, k: "여행", go: "region", id: r.id, like: l.id }); });
     const place = (p, kind) => { const i = find(p.name, q), g = R.groups[R.zones[p.zone].group], j = i < 0 ? (norm(p.ja || p.q).includes(q) ? 1 : -1) : i; if (j >= 0) out.push({ s: (j ? 4 : 3) + (kind === "맛집" ? .5 : 0), t: p.name, d: `${g.replace(" 시내", "")}에 있는 ${kind}`, k: kind, go: "place", id: p.id, region: r.id }); };
     R.sights.forEach(p => place(p, p.cats[0] === "shop" ? "쇼핑" : "명소")); R.foods.forEach(p => place(p, "맛집"));
@@ -195,7 +196,7 @@ function suggest(text) {
   const box = $("#sug"), list = search(text), raw = text.trim();
   box.hidden = !raw; $("#rest").hidden = !!raw;
   const mark = t => { const i = t.toLowerCase().indexOf(raw.toLowerCase()); return i < 0 ? t : `${t.slice(0, i)}<em>${t.slice(i, i + raw.length)}</em>${t.slice(i + raw.length)}`; };
-  box.innerHTML = list.length ? list.map(x => `<button type="button" data-act="${x.go}" data-id="${x.id}"${x.like ? ` data-like="${x.like}"` : ""}${x.region ? ` data-region="${x.region}"` : ""}><b>${mark(x.t)}</b><small>${x.d}</small><i>${x.k}</i></button>`).join("") : `<p>아직 없는 곳이에요. 지금은 오사카, 교토, 나라, 고베를 찾아볼 수 있어요.</p>`;
+  box.innerHTML = list.length ? list.map(x => `<button type="button" data-act="${x.go}" data-id="${x.id}"${x.like ? ` data-like="${x.like}"` : ""}${x.trip ? ` data-trip="${x.trip}"` : ""}${x.region ? ` data-region="${x.region}"` : ""}><b>${mark(x.t)}</b><small>${x.d}</small><i>${x.k}</i></button>`).join("") : `<p>아직 없는 곳이에요. 지금은 오사카, 교토, 나라, 고베를 찾아볼 수 있어요.</p>`;
 }
 
 function showSoon(r) {
@@ -372,7 +373,7 @@ const VIEW = {
     const by = {}; rest.forEach(f => { const g = R.zones[f.zone].group; (by[g] = by[g] || []).push(f); });
     return `${far.length ? `<div class="warn">찜한 맛집 가운데 ${far.map(id => `<b>${G.S[id].name}</b>`).join(", ")} 동네는 코스에 없어요. 아래 ‘다른 동네 맛집’에서 볼 수 있어요.</div>` : ""}
       ${plan.days.map((d, i) => G.eats[i].length ? `<section class="fgrp"><h3>${NTH[i]} 날<small>${[...new Set(G.eats[i].map(f => zoneName(f.zone)))].join(", ")}</small></h3>${G.eats[i].map(f => card(f, d.date)).join("")}</section>` : "").join("")}
-      ${rest.length ? `<section class="fgrp"><h3>다른 동네 맛집</h3>${Object.entries(by).map(([g, l]) => `<details class="fold"${far.some(id => l.some(f => f.id === id)) ? " open" : ""}><summary><span>${R.groups[g]}<small>${l.length}곳</small></span>${ico.down}</summary>${l.map(f => card(f)).join("")}</details>`).join("")}</section>` : ""}
+      ${rest.length ? `<section class="fgrp"><h3>다른 동네 맛집</h3>${Object.entries(by).map(([g, l]) => `<details class="fold"${far.some(id => l.some(f => f.id === id)) ? " open" : ""}><summary><div><span>${R.groups[g]}<small>${l.length}곳</small></span>${ico.down}</div></summary>${l.map(f => card(f)).join("")}</details>`).join("")}</section>` : ""}
       <p class="fine">쉬는 날은 바뀔 수 있어요. 가기 전에 구글 지도에서 한 번 더 확인해 주세요.</p>`;
   },
   spot() {
@@ -424,8 +425,8 @@ const VIEW = {
 
 // ----- 장소 자세히 -----
 function restText(p) {
-  const t = r => { if (r.why) return r.why; if (r.w !== undefined) return `${r.nth ? "매달 " + r.nth.map(n => NTH[n - 1]).join("·") + " " : "매주 "}${E.WD[r.w]}요일${r.shift ? " (공휴일이면 다음 평일)" : r.hol ? " (공휴일에는 열어요)" : ""}`; const f = s => { const [m, d] = s.slice(-5).split("-").map(Number); return `${m}월 ${d}일`; }; return r.on ? r.on.map(f).join(", ") : `${f(r.from)}~${f(r.to)}`; };
-  return (p.closed || []).filter(r => !(r.to || (r.on || []).slice(-1)[0] || "9").match(/^20/) || (r.to || r.on.slice(-1)[0]) >= G.plan.opts.start).map(t).join(", ");
+  const t = r => { if (r.say || r.why) return r.say || r.why; if (r.w !== undefined) return `${r.nth ? "매달 " + r.nth.map(n => NTH[n - 1]).join("·") + " " : "매주 "}${E.WD[r.w]}요일${r.shift ? " (공휴일이면 다음 평일)" : r.hol ? " (공휴일에는 열어요)" : ""}`; const f = s => { const [m, d] = s.slice(-5).split("-").map(Number); return `${m}월 ${d}일`; }; return r.on ? r.on.map(f).join(", ") : `${f(r.from)}~${f(r.to)}`; };
+  return (p.closed || []).filter(r => !(r.to || (r.on || []).slice(-1)[0] || "9").match(/^20/) || (r.to || r.on.slice(-1)[0]) >= G.plan.opts.start).map(t).join("<br>");
 }
 function placePop(id) {
   const p = G.S[id], di = G.plan.days.findIndex(d => d.ids.includes(id)), dates = E.tripDates(G.plan.opts), date = di >= 0 ? dates[di] : dates.find(d => !E.closedOn(p, d)) || dates[0];
@@ -433,7 +434,7 @@ function placePop(id) {
   const time = p.hoursText || (h.always ? "늘 열려 있어요" : `${E.clock(h.open)}~${h.close >= 1440 ? "24:00" : E.clock(h.close)}`);
   openPop(`${pic(id, "big", true)}<h3>${p.name}</h3><p class="ja" style="margin:0">${p.ja} · ${zoneName(p.zone)}</p><p>${p.desc}</p>
     <div class="box">${off ? off : p.tip}</div>${note ? `<div class="box">${note.note}</div>` : ""}
-    <dl class="info"><dt>여는 시간</dt><dd>${time}</dd>${p.yen ? `<dt>요금</dt><dd>${num(p.yen)}엔 (약 ${num(Math.round(p.yen * G.R.costs.rate / 100) * 100)}원)${p.yenNote ? `<br>${p.yenNote}` : ""}</dd>` : ""}${rest ? `<dt>쉬는 날</dt><dd>${rest}</dd>` : ""}${part ? `<dt>이날은</dt><dd>${part}</dd>` : ""}<dt>머무는 때</dt><dd>${p.full ? "하루 종일" : `${E.timeText(p.dur)}쯤`}</dd>${p.book ? `<dt>예매</dt><dd>${p.book.text}</dd>` : ""}</dl>
+    <dl class="info"><dt>여는 시간</dt><dd>${time}</dd>${p.yen ? `<dt>요금</dt><dd>${num(p.yen)}엔 (약 ${num(Math.round(p.yen * G.R.costs.rate / 100) * 100)}원)${p.yenNote ? `<br>${p.yenNote}` : ""}</dd>` : ""}${rest ? `<dt>쉬는 날</dt><dd>${rest}</dd>` : ""}${part ? `<dt>참고</dt><dd>${part}</dd>` : ""}<dt>머무는 시간</dt><dd>${p.full ? "하루 종일" : `${E.timeText(p.dur)}쯤`}</dd>${p.book ? `<dt>예매</dt><dd>${p.book.text}</dd>` : ""}</dl>
     <div class="acts"><a class="lbtn" href="${gmap(p.q)}" target="_blank" rel="noopener">구글 지도</a>${di >= 0 ? `<button class="lbtn" data-act="cut" data-id="${id}">빼기</button><button class="lbtn on" data-act="swap" data-id="${id}">바꾸기</button>` : off ? "" : `<button class="lbtn on" data-act="put" data-id="${id}">코스에 넣기</button>`}</div>
     <p class="cr">${p.src ? `<a href="${p.src}" target="_blank" rel="noopener">정보를 확인한 곳</a> · ` : ""}${ph ? `사진: <a href="${ph.page}" target="_blank" rel="noopener">${ph.by || "Wikimedia Commons"}</a>${ph.lic ? ` (${ph.lic})` : ""}` : ""}</p>`, p.name);
 }
@@ -491,7 +492,12 @@ const ACT = {
   close: closePop,
   region(b) {
     const r = REGIONS.find(x => x.id === b.dataset.id);
-    if (r.ready) { const d = draftFor(r.id), l = b.dataset.like; delete d.editing; if (l && !d.likes.includes(l)) d.likes = d.likes.concat(l); saveDraft(); }
+    if (r.ready) { // 검색에서 고른 취향이나 근교는 미리 골라 둔다
+      const d = draftFor(r.id), { like: l, trip: g } = b.dataset;
+      delete d.editing; if (l && !d.likes.includes(l)) d.likes = d.likes.concat(l);
+      if (g) d.trips = Object.keys(DATA[r.id].groups).filter(x => x === g || (d.trips || []).includes(x));
+      saveDraft();
+    }
     location.hash = "#/" + r.id;
   },
   place(b) {

@@ -172,7 +172,7 @@ input:checked+span .ic1,input:checked+span .ic2{fill:#fff}input:checked+span .ic
 .fd h4{font-size:17px}.fd h4 span{font:400 13px 'Gowun Dodum',sans-serif;color:var(--c);margin-left:6px;white-space:nowrap}
 .fd p{font-size:14.5px;color:#574d59;line-height:1.5}.fd .rest{color:#a3203f}
 .fold{border-bottom:1px solid var(--line)}.fold:first-of-type{border-top:1px solid var(--line)}
-.fold summary{display:flex;align-items:center;justify-content:space-between;min-height:56px;cursor:pointer;list-style:none;font:700 17px var(--serif)}.fold summary::-webkit-details-marker{display:none}
+.fold summary{cursor:pointer;list-style:none;font:700 17px var(--serif)}.fold summary div{display:flex;align-items:center;justify-content:space-between;min-height:56px}.fold summary::-webkit-details-marker{display:none}
 .fold summary small{font:400 14px 'Gowun Dodum',sans-serif;color:var(--mut);margin-left:8px}.fold summary svg{color:var(--c);transition:transform .2s}.fold[open] summary svg{transform:rotate(180deg)}
 .fgrp h3{font-size:20px;margin:26px 0 10px}.fgrp h3 small{font:400 14px 'Gowun Dodum',sans-serif;color:var(--mut);margin-left:8px}
 

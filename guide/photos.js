@@ -12,6 +12,12 @@ var GUIDE_PHOTOS = {
 "by": "lumoplank",
 "lic": "CC0"
 },
+"shinsaibashi": {
+"file": "Shinsaibashi Shopping Arcade, Shinsaibashi (43289504785).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Shopping_Arcade,_Shinsaibashi_(43289504785).jpg",
+"by": "Fabio Achilli from Milano, Italy",
+"lic": "CC BY 2.0"
+},
 "kuromon": {
 "file": "黒門市場 2024(1).jpg",
 "page": "https://commons.wikimedia.org/wiki/File:%E9%BB%92%E9%96%80%E5%B8%82%E5%A0%B4_2024(1).jpg",
@@ -24,6 +30,12 @@ var GUIDE_PHOTOS = {
 "by": "KENPEI",
 "lic": "CC BY-SA 3.0"
 },
+"cruise": {
+"file": "Dotonbori river cruise.JPG",
+"page": "https://commons.wikimedia.org/wiki/File:Dotonbori_river_cruise.JPG",
+"by": "Tokumeigakarinoaoshima",
+"lic": "CC0"
+},
 "amemura": {
 "file": "American-Village -01-.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:American-Village_-01-.jpg",
@@ -35,6 +47,12 @@ var GUIDE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:DendenTown-20080309-01.jpg",
 "by": "Inoue-hiro",
 "lic": "CC BY-SA 3.0"
+},
+"donki": {
+"file": "Ebisu Tower Ferris wheel and Don Quijote Dōtonbori store in Osaka, Japan.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_Ferris_wheel_and_Don_Quijote_D%C5%8Dtonbori_store_in_Osaka,_Japan.jpg",
+"by": "Wiki.cullin",
+"lic": "CC0"
 },
 "skyb": {
 "file": "Worm's-eye view of the Umeda Sky Building at night 20250830.jpg",
@@ -53,6 +71,24 @@ var GUIDE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:HEP-FIVE_in_201409_001.JPG",
 "by": "Mc681",
 "lic": "CC BY-SA 4.0"
+},
+"nintendo": {
+"file": "Nintendo TOKYO (52505483607).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Nintendo_TOKYO_(52505483607).jpg",
+"by": "Dick Thomas Johnson from Tokyo, Japan",
+"lic": "CC BY 2.0"
+},
+"pokecenter": {
+"file": "Osaka Pokémon Center.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Osaka_Pok%C3%A9mon_Center.jpg",
+"by": "Aaron Lai",
+"lic": "CC BY 2.0"
+},
+"nakazaki": {
+"file": "Chikaramochi Nakazaki.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Chikaramochi_Nakazaki.jpg",
+"by": "Kyoww",
+"lic": "CC BY-SA 3.0"
 },
 "konjaku": {
 "file": "Museum of Housing and Living (Osaka Kita-ku) hdsr S5 19.jpg",
@@ -77,6 +113,18 @@ var GUIDE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:NAKKA.jpg",
 "by": "Sakai Yayoi",
 "lic": "CC0"
+},
+"kitahama": {
+"file": "Osaka Exchange.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Osaka_Exchange.jpg",
+"by": "Sakai Yayoi",
+"lic": "CC0"
+},
+"castle": {
+"file": "Osaka Castle Nishinomaru Garden April 2005.JPG",
+"page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Nishinomaru_Garden_April_2005.JPG",
+"by": "",
+"lic": "Public domain"
 },
 "shinsekai": {
 "file": "Shinsekai and Tsutenkaku at night 2019-04-12.jpg",
@@ -114,11 +162,23 @@ var GUIDE_PHOTOS = {
 "by": "663highland",
 "lic": "CC BY 2.5"
 },
+"solaniwa": {
+"file": "ORC200.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:ORC200.jpg",
+"by": "W236 at Japanese Wikipedia",
+"lic": "CC BY 3.0"
+},
 "usj": {
 "file": "Super Nintendo World in Universal Studios Japan (53851790346).jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Super_Nintendo_World_in_Universal_Studios_Japan_(53851790346).jpg",
 "by": "Sergiy Galyonkin from Raleigh, USA",
 "lic": "CC BY-SA 2.0"
+},
+"sumiyoshi": {
+"file": "Sumiyoshi-taisha, Sorihashi.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Sumiyoshi-taisha,_Sorihashi.jpg",
+"by": "Saigen Jiro",
+"lic": "CC0"
 },
 "botanical": {
 "file": "Nemophila field at Nagai Botanical Garden.jpg",
@@ -143,6 +203,12 @@ var GUIDE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Rinku_premium_outlets02s3200.jpg",
 "by": "663highland",
 "lic": "CC BY 2.5"
+},
+"inari": {
+"file": "Torii path with lantern at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
+"by": "Basile Morin",
+"lic": "CC BY-SA 4.0"
 },
 "kiyomizu": {
 "file": "Kiyomizu-dera, Kyoto, November 2016 -02.jpg",
@@ -204,6 +270,12 @@ var GUIDE_PHOTOS = {
 "by": "Jakub Hałun",
 "lic": "CC BY-SA 4.0"
 },
+"teamlab": {
+"file": "Photos at teamlab planets tokyo.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Photos_at_teamlab_planets_tokyo.jpg",
+"by": "Sasa0403",
+"lic": "CC BY-SA 4.0"
+},
 "byodoin": {
 "file": "Byodoin Phoenix Hall Uji 2009.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Byodoin_Phoenix_Hall_Uji_2009.jpg",
@@ -225,6 +297,18 @@ var GUIDE_PHOTOS = {
 "todaiji": {
 "file": "Daibutsu-den in Todaiji Nara01bs3200.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Daibutsu-den_in_Todaiji_Nara01bs3200.jpg",
+"by": "663highland",
+"lic": "CC BY 2.5"
+},
+"kasuga": {
+"file": "Nara Kasuga-taisha Lanterns & Deer 06.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Nara_Kasuga-taisha_Lanterns_%26_Deer_06.jpg",
+"by": "Zairon",
+"lic": "CC BY 4.0"
+},
+"naramachi": {
+"file": "Naramachii02n4592.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Naramachii02n4592.jpg",
 "by": "663highland",
 "lic": "CC BY 2.5"
 },
@@ -342,6 +426,18 @@ var GUIDE_PHOTOS = {
 "by": "Fotoinjp",
 "lic": "CC BY 4.0"
 },
+"f-kitahamacafe": {
+"file": "Kitahama Retro.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Kitahama_Retro.jpg",
+"by": "Ty19080914",
+"lic": "CC BY-SA 4.0"
+},
+"f-joterrace": {
+"file": "Cafe&pancakes gram Osaka Castle Park castle town store.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Cafe%26pancakes_gram_Osaka_Castle_Park_castle_town_store.jpg",
+"by": "Tokumeigakarinoaoshima",
+"lic": "CC BY-SA 4.0"
+},
 "f-daruma": {
 "file": "KushikatsuDaruma01.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:KushikatsuDaruma01.jpg",
@@ -372,6 +468,12 @@ var GUIDE_PHOTOS = {
 "by": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
 "lic": "CC BY 2.0"
 },
+"f-takomuseum": {
+"file": "Takoyaki in Osaka.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Takoyaki_in_Osaka.jpg",
+"by": "ZhengZhou",
+"lic": "CC BY-SA 4.0"
+},
 "f-okutan": {
 "file": "Yudōfu 001.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Yud%C5%8Dfu_001.jpg",
@@ -396,6 +498,12 @@ var GUIDE_PHOTOS = {
 "by": "Mc681",
 "lic": "CC BY-SA 4.0"
 },
+"f-nakamura": {
+"file": "JP 日本 Japan 京都 Kyoto 宇治城 Uji-shi Uji Myouraku shop Nakamura Tokichi Honten Tea House cafe 綠茶甜品 Matcha cream June 2026 N13P 24.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%AE%87%E6%B2%BB%E5%9F%8E_Uji-shi_Uji_Myouraku_shop_Nakamura_Tokichi_Honten_Tea_House_cafe_%E7%B6%A0%E8%8C%B6%E7%94%9C%E5%93%81_Matcha_cream_June_2026_N13P_24.jpg",
+"by": "HAGAT hOMSZE",
+"lic": "CC0"
+},
 "f-nakatanido": {
 "file": "Yomogi-dango 001.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Yomogi-dango_001.jpg",
@@ -407,6 +515,18 @@ var GUIDE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Azumino_Kamameshi.jpg",
 "by": "Miyuki Meinaka",
 "lic": "Public domain"
+},
+"f-roshoki": {
+"file": "Butaman @ LaFesta 2013.JPG",
+"page": "https://commons.wikimedia.org/wiki/File:Butaman_@_LaFesta_2013.JPG",
+"by": "Chiyako92",
+"lic": "CC BY-SA 3.0"
+},
+"f-steakland": {
+"file": "Kobe steak preparation, in kobe, 02.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Kobe_steak_preparation,_in_kobe,_02.jpg",
+"by": "sailko",
+"lic": "CC BY-SA 3.0"
 },
 "f-freundlieb": {
 "file": "Kobe Union Church09s5s3200.jpg",

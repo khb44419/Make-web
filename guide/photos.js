@@ -402,6 +402,12 @@ var GUIDE_PHOTOS = {
 "by": "Ocdp",
 "lic": "CC0"
 },
+"f-shizuka": {
+"file": "Azumino Kamameshi.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Azumino_Kamameshi.jpg",
+"by": "Miyuki Meinaka",
+"lic": "Public domain"
+},
 "f-freundlieb": {
 "file": "Kobe Union Church09s5s3200.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Kobe_Union_Church09s5s3200.jpg",
